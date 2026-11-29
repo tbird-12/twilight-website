@@ -58,7 +58,7 @@ export default function QualityCareCards({ items }: QualityCareCardsProps) {
                 </div>
               </div>
               <div className="qc-card-explore-row">
-                <span className="qc-card-explore">Show details for {item.title}</span>
+                <span className="qc-card-explore">Show details</span>
                 <span
                   className={`qc-card-chevron${isOpen ? ' qc-card-chevron--open' : ''}`}
                   aria-hidden="true"
@@ -92,7 +92,7 @@ export default function QualityCareCards({ items }: QualityCareCardsProps) {
                   data-astro-prefetch="viewport"
                   tabIndex={isOpen ? 0 : -1}
                 >
-                  Learn about {item.title}
+                  Learn more
                   <svg
                     width="13"
                     height="13"

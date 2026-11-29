@@ -11,6 +11,9 @@ import {
   FAX_NUMBER_FORMATTED,
   MAIN_OFFICE_ADDRESS_SINGLE_LINE,
   MAIN_OFFICE_MAP_LINK,
+  REFERRAL_LINK,
+  SIGN_IN_LINK,
+  WIDGET_LINK,
 } from "../data/resource";
 import { siteConfig } from "../data/siteConfig";
 import { Icon } from "astro-icon/components";
@@ -19,7 +22,7 @@ const year = new Date().getFullYear();
 
 const links = [
   {
-    title: "Resources",
+    title: "Practice",
     items: [
       { name: "About", href: "/about/twilight-psychology/" },
       { name: "Blog", href: "/blog/" },
@@ -29,13 +32,23 @@ const links = [
     ],
   },
   {
+    title: "Resources",
+    items: [
+      { name: "Am I Masking Test", href: "/resources/masking-inventory/" },  
+      { name: "Current Waitlist", href: "/resources/waitlist/" },
+      { name: "Referral Form", href: REFERRAL_LINK },
+      { name: "Client Portal", href: SIGN_IN_LINK },
+      { name: "Request Appointment", href: WIDGET_LINK }
+    ]
+  },
+  {
     title: "Services",
     items: [
       { name: "ADHD Assessments", href: "/services/adhd-testing/" },
       { name: "Autism Evaluations", href: "/services/autism-testing/" },
       { name: "Talk Therapy", href: "/services/therapy/" },
       { name: "Medication Management", href: "/services/medication-management/" },
-      { name: "Group Therapy", href: "/services/therapy/group-therapy/" },
+      { name: "Couples Counseling", href: "/services/therapy/couples-counseling/" },
     ],
   },
   {
@@ -64,56 +77,74 @@ const links = [
     />
   </picture>
   <div class="relative z-10 mx-auto w-full max-w-6xl">
-    <!-- Brand section - centered at top -->
-    <div class="text-center mb-12 lg:mb-16">
-      <a href="/" class="inline-flex items-center gap-2 mb-5 group">
-        <Image
-          src={logoImage}
-          alt="Twilight Psychology Logo"
-          width={80}
-          height={80}
-          format="webp"
-          loading="lazy"
-          decoding="async"
-          class="h-20 w-auto"
-        />
-        <span class="font-serif font-black text-site-text group-hover:text-cta transition-colors text-lg sm:text-xl">
-          Twilight Psychology
-        </span>
-      </a>
+    <!-- Brand and contact columns -->
+    <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-8 md:gap-12 mb-12 lg:mb-16 text-center">
+      <div class="md:text-left">
+        <a href="/" class="inline-flex items-center gap-2 mb-5 group">
+          <Image
+            src={logoImage}
+            alt="Twilight Psychology Logo"
+            width={80}
+            height={80}
+            format="webp"
+            loading="lazy"
+            decoding="async"
+            class="h-20 w-auto"
+          />
+          <span class="font-serif font-black text-site-text group-hover:text-cta transition-colors text-lg sm:text-xl">
+            Twilight Psychology
+          </span>
+        </a>
 
-      <p class="text-sm md:text-base text-site-sub mb-5 leading-relaxed max-w-md mx-auto">
-        Specialized psychological evaluations, psychiatric medication
-        management, and evidence-based therapy.
-      </p>
+        <p class="text-sm md:text-base text-site-sub leading-relaxed max-w-md mx-auto md:mx-0 mb-5">
+          Specialized psychological evaluations, psychiatric medication
+          management, and evidence-based therapy.
+        </p>
 
-      <a
-        href={MAIN_OFFICE_MAP_LINK}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="footer-link block mb-6 text-base"
-      >
-        {MAIN_OFFICE_ADDRESS_SINGLE_LINE}
-      </a>
+        <a
+          href={MAIN_OFFICE_MAP_LINK}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-link block text-base mb-4"
+        >
+          {MAIN_OFFICE_ADDRESS_SINGLE_LINE}
+        </a>
 
-      <div class="flex gap-3 justify-center">
-        {
-          siteConfig.socialProfiles.map((social) => (
-            <a
-              href={social.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-site-sub theme-hover-surface-2 focus:outline-none focus:ring-4 focus:ring-cta/30 rounded-lg text-sm p-2.5 inline-flex items-center"
-              aria-label={social.label}
-            >
-              <Icon name={social.icon} class="w-5 h-5" style="color: var(--color-icon);" />
-            </a>
-          ))
-        }
+        <div class="flex gap-3 justify-center md:justify-start">
+          {
+            siteConfig.socialProfiles.map((social) => (
+              <a
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-site-sub theme-hover-surface-2 focus:outline-none focus:ring-4 focus:ring-cta/30 rounded-lg text-sm p-2.5 inline-flex items-center"
+                aria-label={social.label}
+              >
+                <Icon name={social.icon} class="w-5 h-5" style="color: var(--color-icon);" />
+              </a>
+            ))
+          }
+        </div>
+      </div>
+
+      <div class="text-left text-sm md:text-base text-site-sub space-y-4">
+        <div class="space-y-2">
+          <p>P: <a href={`tel:${PHONE_NUMBER}`} class="footer-link" aria-label={`Call Twilight Psychology at ${PHONE_NUMBER_FORMATTED}`}>{PHONE_NUMBER_FORMATTED}</a></p>
+          <p>F: <a href={`fax:${FAX_NUMBER}`} class="footer-link" aria-label={`Fax Twilight Psychology at ${FAX_NUMBER_FORMATTED}`}>{FAX_NUMBER_FORMATTED}</a></p>
+          <p>E: <a href={`mailto:${EMAIL_ADDRESS}`} class="footer-link" aria-label="Email the Twilight Psychology office">{EMAIL_ADDRESS}</a></p>
+        </div>
+
+        <div class="space-y-1">
+          <p class="font-semibold text-site-text">Clinical Hours:</p>
+          <p>Mon &ndash; Fri: 9 AM &ndash; 7 PM</p>
+          <p>Sat &ndash; Sun: By appointment</p>
+        </div>
       </div>
     </div>
 
-    <!-- Link columns and contact -->
+    <div class="footer-heading text-center mb-10 lg:mb-12">Quick Links</div>
+
+    <!-- Link columns -->
     <div class="grid grid-cols-12 gap-x-8 gap-y-12 md:gap-x-10 lg:gap-x-12 lg:gap-y-16">
       <!-- Link columns -->
       {
@@ -130,24 +161,6 @@ const links = [
           </div>
         ))
       }
-
-      <!-- Contact -->
-      <div class="col-span-12 md:col-span-4 lg:col-span-3">
-        <div class="footer-heading">Contact</div>
-        <div class="text-sm md:text-base text-site-sub space-y-4">
-          <div class="space-y-2">
-            <p>P: <a href={`tel:${PHONE_NUMBER}`} class="footer-link" aria-label={`Call Twilight Psychology at ${PHONE_NUMBER_FORMATTED}`}>{PHONE_NUMBER_FORMATTED}</a></p>
-            <p>F: <a href={`fax:${FAX_NUMBER}`} class="footer-link">{FAX_NUMBER_FORMATTED}</a></p>
-            <p>E: <a href={`mailto:${EMAIL_ADDRESS}`} class="footer-link">{EMAIL_ADDRESS}</a></p>
-          </div>
-          <div>
-            <p class="font-semibold text-site-text">Hours</p>
-            <p>Mon &ndash; Fri: 9 AM &ndash; 7 PM</p>
-            <p>Sat &ndash; Sun: By appointment</p>
-          </div>
-        </div>
-      </div>
-
     </div>
 
     <!-- Bottom bar -->
