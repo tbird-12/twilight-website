@@ -144,7 +144,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
                 href={`/specialties/${node.slug}/`}
                 className="sc-node-anchor"
                 style={{ left: `${pos.x}%`, top: `${pos.y}%` }}
-                aria-label={`Learn about ${node.name}`}
+                aria-label={`Explore ${node.name} in Kentucky`}
                 data-astro-prefetch="viewport"
                 onMouseEnter={() => setHovered(node.direction)}
                 onMouseLeave={() => setHovered(null)}
@@ -173,7 +173,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
         </div>
 
         {/* RIGHT: All 8 specialties — always visible, always clickable */}
-        <div className="sc-list" role="list" aria-label="Specialty evaluations">
+        <div className="sc-list" role="group" aria-label="Specialty evaluations">
           {nodes.map((node) => {
             const isHighlighted = highlighted === node.direction;
             return (
@@ -181,9 +181,8 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
                 key={node.direction}
                 href={`/specialties/${node.slug}/`}
                 className={`sc-list-item${isHighlighted ? ' sc-list-item--active' : ''}`}
-                aria-label={`Learn about ${node.name} evaluation`}
+                aria-label={`Explore ${node.name} in Kentucky`}
                 data-astro-prefetch="viewport"
-                role="listitem"
                 onMouseEnter={() => setHovered(node.direction)}
                 onMouseLeave={() => setHovered(null)}
                 onFocus={() => setHovered(node.direction)}
@@ -298,13 +297,15 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
         <a
           className="sc-feature-card"
           href={`/specialties/${activeNode.slug}/`}
-          aria-label={`Learn about ${activeNode.name} evaluation`}
+          aria-label={`Explore ${activeNode.name} in Kentucky`}
           data-astro-prefetch="viewport"
         >
           <span className="sc-feature-dir" style={{ color: ACCENT_COLOR }}>{active}</span>
           <h3 className="sc-feature-name">{activeNode.name}</h3>
           <p className="sc-feature-desc">{activeNode.desc}</p>
-          <span className="sc-feature-cta" aria-hidden="true">Learn more →</span>
+          <span className="sc-feature-cta" aria-hidden="true">
+            Explore {activeNode.name} →
+          </span>
         </a>
       </div>
 
@@ -320,7 +321,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
             aria-label="View self-pay evaluation rates"
             data-astro-prefetch="viewport"
           >
-            View rates →
+            View self-pay evaluation rates →
           </a>
           <a
             href="/specialties/"
@@ -328,7 +329,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
             aria-label="View all specialty evaluations"
             data-astro-prefetch="viewport"
           >
-            All specialties →
+            Explore all specialty evaluations →
           </a>
         </div>
       </div>

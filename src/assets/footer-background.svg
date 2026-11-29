@@ -26,14 +26,9 @@
       <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
     </radialGradient>
 
-    <filter id="moonGlow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="5"/>
-    </filter>
-
-    <mask id="desktopMoonCrescent" maskUnits="userSpaceOnUse" x="150" y="145" width="40" height="40">
-      <circle cx="170" cy="165" r="15" fill="white"/>
-      <circle cx="177" cy="161" r="14" fill="black"/>
-    </mask>
+    <clipPath id="desktopMoonDisk">
+      <circle cx="170" cy="165" r="20"/>
+    </clipPath>
   </defs>
 
   <!-- Soft ambient glow bleeds rightward without placing stars over footer text -->
@@ -42,13 +37,10 @@
   <!-- All celestial elements are clipped to the upper-left corner via the mask -->
   <g mask="url(#cornerMask)">
 
-    <!-- Full earthlit moon disk with a bright Da Vinci-glow crescent -->
+    <!-- Softly shaded gibbous moon -->
     <g>
-      <circle cx="170" cy="165" r="27" fill="#c7d2fe" opacity="0.42" filter="url(#moonGlow)"/>
-      <circle cx="170" cy="165" r="15" fill="#b8c7df" opacity="0.46"/>
-      <circle cx="170" cy="165" r="13.5" fill="#dce8f5" opacity="0.18"/>
-      <circle cx="170" cy="165" r="15" fill="#f8fafc" opacity="0.82" mask="url(#desktopMoonCrescent)"/>
-      <circle cx="170" cy="165" r="16.5" fill="#e0e7ff" opacity="0.5" mask="url(#desktopMoonCrescent)" filter="url(#moonGlow)"/>
+      <circle cx="170" cy="165" r="20" fill="#e2e8f0" opacity="0.88"/>
+      <circle cx="194" cy="163" r="20" fill="#64748b" opacity="0.5" clip-path="url(#desktopMoonDisk)"/>
     </g>
 
     <!-- Star cluster — upper-left quadrant only -->

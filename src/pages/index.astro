@@ -31,7 +31,7 @@ const services = [
     kicker: "ADHD · Autism · Personality ",
     desc: `Specialty-depth evaluations for ADHD, autism, personality, and complex diagnostic questions — for children, teens, and adults. Self-pay reports typically delivered within ${SELF_PAY_REPORT_TURNAROUND_DAYS} days.`,
     icon: "lucide:brain",
-    link: "/services/psychological-evaluations",
+    link: "/services/psychological-evaluations/",
     cardClass: "homepage-service-card--feature",
   },
   {
@@ -39,7 +39,7 @@ const services = [
     kicker: "IEP, 504 & school advocacy",
     desc: "The comprehensive private evaluation most practices refer out, including IQ, achievement, and processing testing for learning differences, giftedness, and twice-exceptional profiles.",
     icon: "lucide:graduation-cap",
-    link: "/specialties/psychoeducational-evaluations",
+    link: "/specialties/psychoeducational-evaluations/",
     cardClass: "homepage-service-card--tall",
   },
   {
@@ -47,21 +47,21 @@ const services = [
     kicker: "Ages 3–99 · Insurance accepted",
     desc: "Evidence-based, neuro-affirming therapy for ages 3–99 with broad insurance participation — often the natural next step after an evaluation.",
     icon: "lucide:heart-handshake",
-    link: "/services/therapy",
+    link: "/services/therapy/",
   },
   {
     title: "Medication Management",
     kicker: "Short wait · Insurance accepted",
     desc: "Individualized psychiatric care through our two in-house Nurse Practitioners — stimulant prescriptions for ADHD included when clinically appropriate. Insurance widely accepted.",
     icon: "lucide:stethoscope",
-    link: "/services/medication-management",
+    link: "/services/medication-management/",
   },
   {
     title: "Group Therapy",
     kicker: "Adult & Teen Groups · In-Person",
     desc: "Neuro-affirming group therapy in Lexington, adult skills group focused on parasocial relationships, and a teen social skills group built around D&D. Insurance accepted.",
     icon: "lucide:users",
-    link: "/services/therapy/group-therapy",
+    link: "/services/therapy/group-therapy/",
     cardClass: "homepage-service-card--wide",
   },
   {
@@ -69,7 +69,7 @@ const services = [
     kicker: "Adults · Self-pay · Opening Dec 2027",
     desc: "Neuro-affirming couples counseling for adults with Danielle Morgan, LCSW — focused on communication, intimacy, conflict resolution, and affirming care for LGBTQIA+ and non-traditional relationships.",
     icon: "lucide:users-2",
-    link: "/services/therapy/couples-counseling",
+    link: "/services/therapy/couples-counseling/",
   },
 ];
 
@@ -78,43 +78,43 @@ const qualityCareItems = [
     issue: "Your evaluation felt dismissive or incomplete",
     title: "Our clinicians are neurodivergent too",
     desc: "Most of our clinical team identify as neurodivergent. That lived experience shapes every evaluation, report, and session. We're not interpreting neurodivergence from a distance.",
-    link: "/about/clinicians/clinicians-lex-ky",
+    link: "/about/clinicians/clinicians-lex-ky/",
   },
   {
     issue: "Your report didn't translate to school action",
     title: "IEP-ready reports with IQ and achievement testing",
     desc: "We include the full psychoeducational battery, IQ, achievement, and processing scores, that school teams need for IEP, 504, and accommodation decisions.",
-    link: "/specialties/psychoeducational-evaluations",
+    link: "/specialties/psychoeducational-evaluations/",
   },
   {
     issue: "Months of waiting, then a limited assessment",
     title: `Self-pay evaluations reported in ${SELF_PAY_REPORT_TURNAROUND_DAYS} days`,
     desc: `Most self-pay clients receive their completed report within ${SELF_PAY_REPORT_TURNAROUND_DAYS} days of intake. No expedited fee for our standard turnaround!`,
-    link: "/resources/waitlist-times",
+    link: "/resources/waitlist-times/",
   },
   {
     issue: "You could not miss school for evaluations",
     title: "Choose An Evening or Weekend Appointment",
     desc: "We offer flexible telehealth appointments, including appointments on days that work best for your schedule.",
-    link: "/about/twilight-psychology",
+    link: "/about/twilight-psychology/",
   },
   {
     issue: "Your child was labeled 'oppositional' or 'lazy'",
     title: "PDA-informed autism evaluations",
     desc: "Our clinicians evaluate specifically for demand-avoidant and high-masking autism profiles — a specialty most practices in Kentucky do not offer, and one that matters personally to many of our own team.",
-    link: "/specialties/pda-profile",
+    link: "/specialties/pda-profile/",
   },
   {
     issue: "Access to a prescriber took months",
     title: "Two in-house Psychiatric Nurse Practitioners",
     desc: "Medication management is available in-house through our two Nurse Practitioners, including stimulant prescriptions for ADHD when clinically appropriate.",
-    link: "/services/medication-management",
+    link: "/services/medication-management/",
   },
   {
     issue: "After the diagnosis, support disappeared",
     title: "Evaluation → therapy → medication in one practice",
     desc: "Your report doesn't end your relationship with us. Therapy and medication management are available so follow-through care doesn't require starting over somewhere new.",
-    link: "/services/therapy/after-evaluation",
+    link: "/services/therapy/after-evaluation/",
   },
 ];
 
@@ -165,8 +165,12 @@ const qualityCareItems = [
           Twilight Psychology was built specifically to address these gaps with
           clinical depth, specialty breadth, and in-house follow-through that
           most practices can't offer together.
-          <a href="/specialties" class="text-cta font-semibold hover:underline ml-1"
-            >Explore our specialties →</a
+          <a
+            href="/specialties/"
+            aria-label="Explore Twilight Psychology specialty evaluations"
+            data-astro-prefetch="viewport"
+            class="text-cta font-semibold hover:underline ml-1"
+            >Explore our specialty evaluations →</a
           >
         </p>
       </div>
@@ -192,7 +196,7 @@ const qualityCareItems = [
             services.map((service) => (
               <a
                 href={service.link}
-                aria-label={`Learn more about ${service.title}`}
+                aria-label={`Explore ${service.title} in Kentucky`}
                 data-astro-prefetch="viewport"
                 class={`group homepage-service-card homepage-card-strong glass-card-premium ${service.cardClass ?? ""} relative flex h-full flex-col rounded-4xl p-6 sm:p-8 transition-all duration-500 min-h-44 hover:border-cta/20 active:scale-[0.98] hover:shadow-lg hover:shadow-cta/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2`}
               >
@@ -215,7 +219,7 @@ const qualityCareItems = [
                   </p>
 
                   <span aria-hidden="true" class="mt-auto inline-flex items-center gap-3 text-xs font-black uppercase tracking-widest text-cta/80 group-hover:text-cta transition-colors">
-                    Explore Service
+                    Explore {service.title}
                     <span
                       class="w-8 h-px bg-cta/30 group-hover:w-12 group-hover:bg-cta transition-all"
                       aria-hidden="true"
@@ -236,7 +240,7 @@ const qualityCareItems = [
             data-astro-prefetch="viewport"
             class="inline-flex items-center gap-2 text-sm font-black text-cta hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2 rounded-sm"
           >
-            Browse by Concern
+            Browse Services by Concern
             <span aria-hidden="true">→</span>
           </a>
         </div>
@@ -282,12 +286,12 @@ const qualityCareItems = [
             <h2 id="blog-heading" class="hp-heading font-serif font-black">Insights &amp; Updates</h2>
           </div>
           <a
-            href="/blog"
-            aria-label="View all blog posts"
+            href="/blog/"
+            aria-label="Read all Twilight Psychology psychology articles"
             data-astro-prefetch="viewport"
             class="text-cta font-black text-sm hover:underline self-end"
           >
-            View all posts →
+            Read all psychology articles →
           </a>
         </header>
         <div class="hp-blog-grid">
@@ -300,8 +304,8 @@ const qualityCareItems = [
                 ];
               return (
                 <a
-                  href={`/blog/${post.id}`}
-                  aria-label={`Read article: ${post.data.title}`}
+                  href={`/blog/${post.id}/`}
+                  aria-label={`Read psychology article: ${post.data.title}`}
                   data-astro-prefetch="viewport"
                   class="hp-blog-card group"
                 >
@@ -326,7 +330,7 @@ const qualityCareItems = [
                     {post.data.description}
                   </p>
                   <span aria-hidden="true" class="mt-auto text-xs font-black uppercase tracking-widest text-cta/80 group-hover:text-cta transition-colors">
-                    Read article →
+                    Continue reading: {post.data.title}
                   </span>
                 </a>
               );
@@ -375,10 +379,9 @@ const qualityCareItems = [
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Request an appointment with Twilight Psychology"
-            data-astro-prefetch="viewport"
             class="px-4 sm:px-10 py-2.5 sm:py-4 text-xs sm:text-base bg-cta text-cta-fg border border-button-border font-black rounded-full transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-cta/50 shadow-lg hover:shadow-2xl hover:shadow-cta/30 hover:-translate-y-1 hover:scale-105"
           >
-            Request an Appointment
+            Request a Psychology Appointment
           </a>
           <a
             href="/resources/new-client/"

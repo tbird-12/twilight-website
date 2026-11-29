@@ -1,6 +1,31 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 
+/* ── Font fallback metric overrides ─────────────────────────────────────────
+   These @font-face declarations mirror the metrics of the web fonts using
+   locally-available system fonts, dramatically reducing CLS (Cumulative
+   Layout Shift) during the FOUT (Flash of Unstyled Text) window.
+   Values sourced from nuxt/fontaine calculations for Inter v4 and
+   Playfair Display v1.3 at weights 400–700.
+   ─────────────────────────────────────────────────────────────────────────── */
+@font-face {
+  font-family: 'Inter fallback';
+  src: local('Arial');
+  ascent-override: 90.3%;
+  descent-override: 22.5%;
+  line-gap-override: 0%;
+  size-adjust: 107.03%;
+}
+
+@font-face {
+  font-family: 'Playfair Display fallback';
+  src: local('Georgia');
+  ascent-override: 94.3%;
+  descent-override: 21.7%;
+  line-gap-override: 0%;
+  size-adjust: 95.34%;
+}
+
 :root {
   /* Dark Theme: "Deep Obsidian & Silver" — Default, now OKLCH-tuned */
   --theme-site-bg: oklch(0.145 0.004 286);
@@ -113,8 +138,8 @@
   --color-brand: var(--theme-cta);
   
   /* Typography */
-  --font-heading: 'Playfair Display', serif;
-  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Playfair Display', 'Playfair Display fallback', serif;
+  --font-body: 'Inter', 'Inter fallback', sans-serif;
   --font-serif: var(--font-heading);
   --font-sans: var(--font-body);
 }

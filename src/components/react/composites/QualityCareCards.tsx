@@ -58,7 +58,7 @@ export default function QualityCareCards({ items }: QualityCareCardsProps) {
                 </div>
               </div>
               <div className="qc-card-explore-row">
-                <span className="qc-card-explore">Explore more</span>
+                <span className="qc-card-explore">Show details for {item.title}</span>
                 <span
                   className={`qc-card-chevron${isOpen ? ' qc-card-chevron--open' : ''}`}
                   aria-hidden="true"
@@ -85,8 +85,14 @@ export default function QualityCareCards({ items }: QualityCareCardsProps) {
             >
               <div className="qc-card-panel-inner">
                 <p className="qc-card-desc">{item.desc}</p>
-                <a href={item.link} className="qc-card-link" tabIndex={isOpen ? 0 : -1}>
-                  Learn more
+                <a
+                  href={item.link}
+                  className="qc-card-link"
+                  aria-label={`Learn about ${item.title}`}
+                  data-astro-prefetch="viewport"
+                  tabIndex={isOpen ? 0 : -1}
+                >
+                  Learn about {item.title}
                   <svg
                     width="13"
                     height="13"
