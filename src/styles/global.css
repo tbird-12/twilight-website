@@ -1431,7 +1431,20 @@ a[class*="rounded-"] {
   border-radius: 0.375rem;
 }
 
+.sc-wheel-node::before {
+  content: "";
+  display: block;
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  transition: width 0.2s ease, height 0.2s ease;
+}
+
 .sc-wheel-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   display: block;
   width: 7px;
   height: 7px;
@@ -1451,6 +1464,13 @@ a[class*="rounded-"] {
   background: var(--color-icon);
   box-shadow: 0 0 8px color-mix(in srgb, var(--color-icon) 30%, transparent);
   opacity: 1;
+}
+
+.sc-wheel-node--active::before,
+.sc-wheel-node:hover::before,
+.sc-wheel-node:focus-visible::before {
+  width: 13px;
+  height: 13px;
 }
 
 .sc-wheel-dir {
@@ -1631,6 +1651,7 @@ a[class*="rounded-"] {
 @media (prefers-reduced-motion: reduce) {
   .sc-svg-glow { animation: none; opacity: 1; }
   .sc-wheel-dot,
+  .sc-wheel-node::before,
   .sc-wheel-dir,
   .sc-list-item,
   .sc-list-name,
