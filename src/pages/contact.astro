@@ -21,9 +21,10 @@ import { siteConfig } from "../data/siteConfig";
 interface ContactChannel {
   eyebrow: string;
   title: string;
-  description: string;
+  description?: string;
   href: string;
   action: string;
+  ariaLabel: string;
   external?: boolean;
 }
 
@@ -54,27 +55,24 @@ const directChannels: ContactChannel[] = [
   {
     eyebrow: "Client portal",
     title: "Existing client login",
-    description:
-      "Current clients can message their provider, review billing and clinical reports, and manage upcoming appointments in one place.",
     href: SIGN_IN_LINK,
     action: "Portal sign in",
+    ariaLabel: "Open the existing client portal",
     external: true,
   },
   {
     eyebrow: "Refer a client",
     title: "Referral line",
-    description:
-      "Best for sending referral paperwork, asking questions about potential clients, or anything that feels easier to handle in one conversation.",
     href: REFERRAL_LINK,
     action: "Open Referral Form",
+    ariaLabel: "Open the client referral form",
   },
   {
     eyebrow: "Request care",
     title: "New client interest form",
-    description:
-      "Share what kind of support you need and our intake flow will help route you to the right service.",
     href: WIDGET_LINK,
     action: "Open intake form",
+    ariaLabel: "Open the new client interest form",
     external: true,
   },
 ];
@@ -86,6 +84,7 @@ const routingHelpers: ContactChannel[] = [
     description: "Call the office for late arrivals, rescheduling needs, or help confirming visit details.",
     href: `tel:${PHONE_NUMBER}`,
     action: "Call scheduling support",
+    ariaLabel: "Call Twilight Psychology scheduling support",
   },
   {
     eyebrow: "2. Billing",
@@ -93,6 +92,7 @@ const routingHelpers: ContactChannel[] = [
     description: "Route questions about statements, claims, superbills, or coverage review to the office team.",
     href: buildMailto(EMAIL_ADDRESS, "Billing question"),
     action: "Email billing support",
+    ariaLabel: "Email Twilight Psychology about billing and insurance",
   },
   {
     eyebrow: "3. Documents",
@@ -100,6 +100,7 @@ const routingHelpers: ContactChannel[] = [
     description: "Request release forms, paperwork updates, or support with records and documentation.",
     href: buildMailto(EMAIL_ADDRESS, "Records request"),
     action: "Start a records request",
+    ariaLabel: "Email Twilight Psychology to request records",
   },
   {
     eyebrow: "4. Careers",
@@ -107,6 +108,7 @@ const routingHelpers: ContactChannel[] = [
     description: "Explore current job openings, application instructions, and company culture.",
     href: "/about/careers",
     action: "View Job Openings",
+    ariaLabel: "View careers at Twilight Psychology",
   },
   {
     eyebrow: "5. Leadership",
@@ -114,6 +116,7 @@ const routingHelpers: ContactChannel[] = [
     description: "If something needs practice leadership review, send it directly to the general info inbox.",
     href: buildMailto(ESCALATION_EMAIL_ADDRESS, "Concern or escalation"),
     action: `Email ${ESCALATION_EMAIL_ADDRESS}`,
+    ariaLabel: "Email Twilight Psychology leadership with a concern or escalation",
   },
 ];
 
@@ -138,6 +141,11 @@ const selfServiceLinks = [
     title: "Fees and insurance",
     description: "Review billing expectations, coverage context, and self-pay details.",
   },
+  {
+    href: "/blog",
+    title: "Practice blog",
+    description: "Read longer-form clinical resources, billing guidance, and practice updates.",
+  },
 ];
 ---
 
@@ -145,7 +153,7 @@ const selfServiceLinks = [
   title="Contact Twilight Psychology in Lexington, KY"
   description="Contact Twilight Psychology in Lexington, KY for scheduling, referrals, records, billing questions, and support for therapy, testing, or medication care."
 >
-  <section class="bg-site-bg px-4 pb-20 md:pb-24">
+  <section aria-label="Contact Twilight Psychology" class="bg-site-bg px-4 pb-20 md:pb-24">
     <div class="mx-auto max-w-6xl">
       <PageHeroWrapper
         title="Get in Touch"
@@ -161,16 +169,16 @@ const selfServiceLinks = [
             {directChannels.map((channel) => (
               <a
                 href={channel.href}
+                aria-label={channel.ariaLabel}
                 target={channel.external ? "_blank" : undefined}
                 rel={channel.external ? "noopener noreferrer" : undefined}
-                class="group flex h-full flex-col rounded-4xl border border-border-strong bg-surface-soft p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-cta/40 hover:shadow-lg hover:shadow-cta/5"
+                class="group flex h-full flex-col rounded-4xl border border-border-strong bg-surface-soft p-5 transition-all duration-300 hover:-translate-y-1 hover:border-cta/40 hover:shadow-lg hover:shadow-cta/5 sm:p-6"
               >
                 <p class="text-xs font-black uppercase tracking-[0.24em] text-site-sub">{channel.eyebrow}</p>
                 <h2 class="mt-3 font-serif text-xl font-black text-site-text transition-colors group-hover:text-cta">
                   {channel.title}
                 </h2>
-                <p class="mt-3 text-sm leading-relaxed text-site-sub">{channel.description}</p>
-                <span class="mt-auto pt-5 inline-flex items-center gap-2 text-sm font-black text-cta">
+                <span class="mt-auto inline-flex items-center gap-2 pt-4 text-sm font-black text-cta">
                   {channel.action}
                   <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span>
                 </span>
@@ -183,10 +191,10 @@ const selfServiceLinks = [
       <div class="mt-10 grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
 
         <AnimatedSection client:visible animation="slideInRight" delay={200}>
-          <section class="space-y-6">
+          <section aria-labelledby="urgent-support-heading" class="space-y-6">
             <div class="theme-card-alert rounded-[2.5rem] p-6 sm:p-8">
               <p class="theme-text-alert text-xs font-black uppercase tracking-[0.24em]">Urgent support</p>
-              <h2 class="mt-3 font-serif text-3xl font-black text-site-text">911 / 988 emergency guidance</h2>
+              <h2 id="urgent-support-heading" class="mt-3 font-serif text-3xl font-black text-site-text">911 / 988 emergency guidance</h2>
               <p class="mt-4 text-sm leading-relaxed text-site-sub">
                 If you are in immediate danger or need urgent crisis support, do not wait for a callback, email, portal message, or intake response.
               </p>
@@ -194,6 +202,9 @@ const selfServiceLinks = [
                 {emergencyContacts.map((contact) => (
                   <a
                     href={contact.href}
+                    aria-label={contact.action === "Call 911"
+                      ? "Call 911 for immediate emergency support"
+                      : "Call 988 for mental health crisis support"}
                     class="block rounded-[1.75rem] border border-border bg-surface px-5 py-5 transition-all duration-300 hover:border-cta/40 hover:bg-surface-2"
                   >
                     <p class="theme-text-alert text-xs font-black uppercase tracking-[0.22em]">{contact.label}</p>
@@ -211,31 +222,51 @@ const selfServiceLinks = [
         </AnimatedSection>
 
         <AnimatedSection client:visible animation="fadeInUp" delay={150}>
-          <section class="aurora-panel rounded-[2.5rem] border border-border bg-surface-soft p-6 sm:p-8 md:p-10">
-            <div class="flex flex-col gap-8">
+          <section aria-labelledby="staff-availability-heading" class="aurora-panel h-full rounded-[2.5rem] border border-border bg-surface-soft p-6 sm:p-8 md:p-10">
+            <div class="flex h-full flex-col justify-between gap-8">
               <div>
                 <p class="text-xs font-black uppercase tracking-[0.24em] text-cta">Contact Us</p>
-                <h2 class="mt-3 font-serif text-3xl font-black text-site-text">Staff Availability</h2>
+                <h2 id="staff-availability-heading" class="mt-3 font-serif text-3xl font-black text-site-text">Staff Availability</h2>
+                <p class="mt-4 text-sm leading-relaxed text-site-sub">
+                  Reach the office during business hours for scheduling, billing, referrals, and general questions.
+                </p>
               </div>
 
-              <div class="space-y-2">
+              <div class="space-y-3">
                 <p class="text-sm font-semibold">Business Open: <span class="font-black">Monday — Friday</span></p>
                 <p class="text-sm font-semibold">Admin hours: <span class="font-black">9 AM — 7 PM</span></p>
                 <p class="mt-3">Call: <a href={`tel:${PHONE_NUMBER}`} aria-label={`Call Twilight Psychology at ${PHONE_NUMBER_FORMATTED}`} class="text-cta underline hover:text-site-text transition-colors font-black">{PHONE_NUMBER_FORMATTED}</a></p>
-                <p>Email address: <a href={`mailto:${EMAIL_ADDRESS}`} class="text-cta underline hover:text-site-text transition-colors font-black">{EMAIL_ADDRESS}</a></p>
+                <p>Email address: <a href={`mailto:${EMAIL_ADDRESS}`} aria-label="Email the Twilight Psychology office" class="text-cta underline hover:text-site-text transition-colors font-black">{EMAIL_ADDRESS}</a></p>
                 <p class="text-sm text-site-sub">Fax: <span class="font-black">{FAX_NUMBER_FORMATTED}</span></p>
               </div>
 
+              <div class="border-t border-border pt-6">
+                <p class="text-xs font-black uppercase tracking-[0.22em] text-site-sub">Follow us</p>
+                <div class="mt-4 flex flex-wrap gap-3">
+                  {siteConfig.socialProfiles.map((social) => (
+                    <a
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Follow Twilight Psychology on ${social.label}`}
+                      title={social.label}
+                      class="flex h-12 w-12 items-center justify-center rounded-2xl border border-border bg-surface transition-all duration-300 hover:-translate-y-1 hover:border-cta/40 hover:shadow-lg hover:shadow-cta/5"
+                    >
+                      <Icon name={social.icon} class="h-5 w-5 text-icon" aria-hidden="true" />
+                    </a>
+                  ))}
+                </div>
+              </div>
             </div>
           </section>
         </AnimatedSection>
       </div>
 
       <AnimatedSection client:visible animation="fadeInUp" delay={250}>
-        <section class="mt-10 rounded-[2.5rem] border border-border bg-surface p-6 sm:p-8 md:p-10">
+        <section aria-labelledby="routing-helpers-heading" class="mt-10 rounded-[2.5rem] border border-border bg-surface p-6 sm:p-8 md:p-10">
           <div class="mb-8 max-w-3xl">
             <p class="text-xs font-black uppercase tracking-[0.24em] text-site-sub">Routing helpers</p>
-            <h2 class="mt-3 font-serif text-3xl font-black text-site-text">Choose the path that matches your question.</h2>
+            <h2 id="routing-helpers-heading" class="mt-3 font-serif text-3xl font-black text-site-text">Choose the path that matches your question.</h2>
             <p class="mt-4 text-site-sub leading-relaxed">
               These routes are designed to keep clients from bouncing between inboxes. Pick the closest match and the office can take it from there.
             </p>
@@ -245,6 +276,7 @@ const selfServiceLinks = [
             {routingHelpers.map((item) => (
               <a
                 href={item.href}
+                aria-label={item.ariaLabel}
                 target={item.external ? "_blank" : undefined}
                 rel={item.external ? "noopener noreferrer" : undefined}
                 class="group flex h-full flex-col rounded-4xl border border-border bg-surface-soft p-6 transition-all duration-300 hover:border-cta/30 hover:shadow-lg hover:shadow-cta/5"
@@ -266,9 +298,9 @@ const selfServiceLinks = [
 
       <div class="mt-10 grid gap-6 lg:grid-cols-[0.92fr_1.08fr]">
         <AnimatedSection client:visible animation="fadeInUp" delay={300}>
-          <section class="rounded-[2.5rem] border border-border bg-surface-soft p-6 sm:p-8 md:p-10">
+          <section aria-labelledby="office-location-heading" class="rounded-[2.5rem] border border-border bg-surface-soft p-6 sm:p-8 md:p-10">
             <p class="text-xs font-black uppercase tracking-[0.24em] text-site-sub">Location and presence</p>
-            <h2 class="mt-3 font-serif text-3xl font-black text-site-text">Visit the Lexington office by appointment.</h2>
+            <h2 id="office-location-heading" class="mt-3 font-serif text-3xl font-black text-site-text">Visit the Lexington office by appointment.</h2>
             <p class="mt-4 text-site-sub leading-relaxed">
               Twilight Psychology sees in-person clients from one Lexington location, with telehealth options available across Kentucky and beyond.
             </p>
@@ -313,7 +345,7 @@ const selfServiceLinks = [
         </AnimatedSection>
 
         <AnimatedSection client:visible animation="fadeInUp" delay={350}>
-          <section class="rounded-[2.5rem] border border-border bg-surface p-3 sm:p-4">
+          <section aria-label="Map to the Lexington office" class="rounded-[2.5rem] border border-border bg-surface p-3 sm:p-4">
             <div class="overflow-hidden rounded-4xl border border-border bg-white">
               <iframe
                 title="Map to Twilight Psychology in Lexington, Kentucky"
@@ -327,19 +359,19 @@ const selfServiceLinks = [
         </AnimatedSection>
       </div>
 
-      <div class="mt-10 grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
-        <AnimatedSection client:visible animation="fadeInUp" delay={400}>
-          <section class="rounded-[2.5rem] border border-border bg-surface p-6 sm:p-8 md:p-10">
+      <AnimatedSection client:visible animation="fadeInUp" delay={400}>
+          <section aria-labelledby="self-service-heading" class="mt-10 rounded-[2.5rem] border border-border bg-surface p-6 sm:p-8 md:p-10">
             <p class="text-xs font-black uppercase tracking-[0.24em] text-site-sub">Self-service options</p>
-            <h2 class="mt-3 font-serif text-3xl font-black text-site-text">Answer the common questions before you reach out.</h2>
+            <h2 id="self-service-heading" class="mt-3 font-serif text-3xl font-black text-site-text">Answer the common questions before you reach out.</h2>
             <p class="mt-4 max-w-3xl text-site-sub leading-relaxed">
               When you want quick context without waiting on email, these are the fastest places to check first.
             </p>
 
-            <div class="mt-8 grid gap-4 md:grid-cols-2">
+            <div class="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-5">
               {selfServiceLinks.map((link) => (
                 <a
                   href={link.href}
+                  aria-label={`Open ${link.title}`}
                   class="group flex h-full flex-col rounded-4xl border border-border bg-surface-soft p-6 transition-all duration-300 hover:border-cta/30 hover:shadow-lg hover:shadow-cta/5"
                 >
                   <h3 class="font-serif text-xl font-black text-site-text transition-colors group-hover:text-cta">
@@ -373,56 +405,7 @@ const selfServiceLinks = [
               </div>
             </div>
           </section>
-        </AnimatedSection>
-
-        <AnimatedSection client:visible animation="fadeInUp" delay={450}>
-          <section class="rounded-[2.5rem] border border-border bg-surface-soft p-6 sm:p-8 md:p-10">
-            <p class="text-xs font-black uppercase tracking-[0.24em] text-site-sub">Social and updates</p>
-            <h2 class="mt-3 font-serif text-3xl font-black text-site-text">Stay connected outside the inbox.</h2>
-            <p class="mt-4 text-site-sub leading-relaxed">
-              Follow the practice on social media or browse the blog for billing guidance, clinical resources, and practice updates.
-            </p>
-
-            <div class="mt-8 grid gap-4 sm:grid-cols-2">
-              {siteConfig.socialProfiles.map((social) => (
-                <a
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="group flex items-center gap-4 rounded-[1.75rem] border border-border bg-surface p-5 transition-all duration-300 hover:border-cta/30 hover:shadow-lg hover:shadow-cta/5"
-                >
-                  <span class="flex h-12 w-12 items-center justify-center rounded-2xl border border-border bg-surface-soft">
-                    <Icon name={social.icon} class="h-5 w-5 text-icon" />
-                  </span>
-                  <div>
-                    <p class="font-serif text-lg font-black text-site-text transition-colors group-hover:text-cta">
-                      {social.label}
-                    </p>
-                    <p class="text-sm text-site-sub">Open profile</p>
-                  </div>
-                </a>
-              ))}
-
-              <a
-                href="/blog"
-                class="group flex h-full flex-col rounded-4xl border border-border bg-surface p-6 transition-all duration-300 hover:border-cta/30 hover:shadow-lg hover:shadow-cta/5 sm:col-span-2"
-              >
-                <p class="text-xs font-black uppercase tracking-[0.22em] text-site-sub">Blog</p>
-                <h3 class="mt-3 font-serif text-2xl font-black text-site-text transition-colors group-hover:text-cta">
-                  Read clinical, insurance, and practice updates
-                </h3>
-                <p class="mt-3 text-sm leading-relaxed text-site-sub">
-                  The blog is the best place for longer-form answers about insurance, referrals, timelines, and practice news.
-                </p>
-                <span class="mt-auto pt-5 inline-flex items-center gap-2 text-sm font-black text-cta">
-                  Visit the blog
-                  <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span>
-                </span>
-              </a>
-            </div>
-          </section>
-        </AnimatedSection>
-      </div>
+      </AnimatedSection>
     </div>
   </section>
 

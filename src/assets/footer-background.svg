@@ -26,9 +26,6 @@
       <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
     </radialGradient>
 
-    <clipPath id="desktopMoonDisk">
-      <circle cx="1280" cy="560" r="20"/>
-    </clipPath>
   </defs>
 
   <!-- Soft ambient glow bleeds inward without placing stars over footer text -->
@@ -37,40 +34,37 @@
   <!-- All celestial elements are clipped to the bottom-right corner via the mask -->
   <g mask="url(#cornerMask)">
 
-    <!-- Softly shaded gibbous moon -->
-    <g>
-      <circle cx="1280" cy="560" r="20" fill="#e2e8f0" opacity="0.88"/>
-      <circle cx="1304" cy="558" r="20" fill="#64748b" opacity="0.5" clip-path="url(#desktopMoonDisk)"/>
-    </g>
+    <!-- Full moon -->
+    <circle cx="1280" cy="560" r="15" fill="#e2e8f0" opacity="0.92"/>
 
     <!-- Star cluster — lower-right quadrant only -->
     <polygon points="0,-3 0.8,-0.8 3,0 0.8,0.8 0,3 -0.8,0.8 -3,0 -0.8,-0.8"
-      transform="translate(1160, 625) scale(0.9)" fill="#a5b4fc" opacity="0.18">
-      <animate attributeName="opacity" values="0.18; 0.45; 0.18" dur="6s" repeatCount="indefinite"/>
+      transform="translate(1160, 625) scale(0.9)" fill="#a5b4fc" opacity="0.34">
+      <animate attributeName="opacity" values="0.34; 0.70; 0.34" dur="6s" repeatCount="indefinite"/>
     </polygon>
     <polygon points="0,-2 0.5,-0.5 2,0 0.5,0.5 0,2 -0.5,0.5 -2,0 -0.5,-0.5"
-      transform="translate(1390, 610)" fill="#a5b4fc" opacity="0.14">
-      <animate attributeName="opacity" values="0.14; 0.38; 0.14" dur="7.5s" begin="1.5s" repeatCount="indefinite"/>
+      transform="translate(1390, 610)" fill="#a5b4fc" opacity="0.30">
+      <animate attributeName="opacity" values="0.30; 0.62; 0.30" dur="7.5s" begin="1.5s" repeatCount="indefinite"/>
     </polygon>
     <polygon points="0,-1.5 0.4,-0.4 1.8,0 0.4,0.4 0,1.8 -0.4,0.4 -1.8,0 -0.4,-0.4"
-      transform="translate(1210, 490)" fill="#60A839" opacity="0.14">
-      <animate attributeName="opacity" values="0.10; 0.32; 0.10" dur="8s" begin="0.8s" repeatCount="indefinite"/>
+      transform="translate(1210, 490)" fill="#60A839" opacity="0.28">
+      <animate attributeName="opacity" values="0.28; 0.58; 0.28" dur="8s" begin="0.8s" repeatCount="indefinite"/>
     </polygon>
     <polygon points="0,-1 0.3,-0.3 1,0 0.3,0.3 0,1 -0.3,0.3 -1,0 -0.3,-0.3"
-      transform="translate(1340, 470)" fill="#a5b4fc" opacity="0.11"/>
+      transform="translate(1340, 470)" fill="#a5b4fc" opacity="0.28"/>
     <polygon points="0,-2.5 0.7,-0.7 2.8,0 0.7,0.7 0,2.8 -0.7,0.7 -2.8,0 -0.7,-0.7"
-      transform="translate(1090, 540) scale(0.8)" fill="#a5b4fc" opacity="0.11">
-      <animate attributeName="opacity" values="0.08; 0.28; 0.08" dur="5s" begin="2.5s" repeatCount="indefinite"/>
+      transform="translate(1090, 540) scale(0.8)" fill="#a5b4fc" opacity="0.24">
+      <animate attributeName="opacity" values="0.24; 0.52; 0.24" dur="5s" begin="2.5s" repeatCount="indefinite"/>
     </polygon>
     <polygon points="0,-1.5 0.4,-0.4 1.8,0 0.4,0.4 0,1.8 -0.4,0.4 -1.8,0 -0.4,-0.4"
-      transform="translate(1400, 510)" fill="#a5b4fc" opacity="0.09"/>
+      transform="translate(1400, 510)" fill="#a5b4fc" opacity="0.22"/>
     <polygon points="0,-1 0.3,-0.3 1,0 0.3,0.3 0,1 -0.3,0.3 -1,0 -0.3,-0.3"
-      transform="translate(1160, 350)" fill="#60A839" opacity="0.09">
-      <animate attributeName="opacity" values="0.06; 0.22; 0.06" dur="9s" begin="3s" repeatCount="indefinite"/>
+      transform="translate(1160, 350)" fill="#60A839" opacity="0.20">
+      <animate attributeName="opacity" values="0.20; 0.48; 0.20" dur="9s" begin="3s" repeatCount="indefinite"/>
     </polygon>
     <polygon points="0,-2 0.5,-0.5 2,0 0.5,0.5 0,2 -0.5,0.5 -2,0 -0.5,-0.5"
-      transform="translate(1320, 360) scale(1.1)" fill="#a5b4fc" opacity="0.07">
-      <animate attributeName="opacity" values="0.05; 0.18; 0.05" dur="11s" begin="1s" repeatCount="indefinite"/>
+      transform="translate(1320, 360) scale(1.1)" fill="#a5b4fc" opacity="0.18">
+      <animate attributeName="opacity" values="0.18; 0.42; 0.18" dur="11s" begin="1s" repeatCount="indefinite"/>
     </polygon>
   </g>
 </svg>

@@ -31,6 +31,8 @@ const ACCENT_GLOW   = 'color-mix(in srgb, var(--color-icon) 28%, transparent)';
 const ACCENT_FAINT  = 'color-mix(in srgb, var(--color-icon) 7%, transparent)';
 const ACCENT_SUBTLE = 'color-mix(in srgb, var(--color-icon) 11%, transparent)';
 const ACCENT_MID    = 'color-mix(in srgb, var(--color-icon) 30%, transparent)';
+const DESKTOP_SPOKE_START = 10;
+const DESKTOP_SPOKE_END   = 37;
 
 function radXY(dir: DirectionKey, r: number) {
   const a = CLOCK_ANGLES[dir] * Math.PI / 180;
@@ -167,15 +169,15 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
               );
             })}
 
-            {/* 8 compass spokes: r=10 → r=38 (spokes reach just before the dots) */}
+            {/* 8 compass spokes: shortened slightly for the smaller desktop dots */}
             {DIRECTIONS.map(dir => {
               const a = CLOCK_ANGLES[dir] * Math.PI / 180;
               const isCardinal = dir === 'N' || dir === 'E' || dir === 'S' || dir === 'W';
               const isLit = highlighted === dir && nodes.some(n => n.direction === dir);
               return (
                 <line key={dir}
-                  x1={50 + 10 * Math.sin(a)} y1={50 - 10 * Math.cos(a)}
-                  x2={50 + 38 * Math.sin(a)} y2={50 - 38 * Math.cos(a)}
+                  x1={50 + DESKTOP_SPOKE_START * Math.sin(a)} y1={50 - DESKTOP_SPOKE_START * Math.cos(a)}
+                  x2={50 + DESKTOP_SPOKE_END * Math.sin(a)} y2={50 - DESKTOP_SPOKE_END * Math.cos(a)}
                   stroke={isLit ? ACCENT_COLOR : (isCardinal ? ACCENT_SUBTLE : ACCENT_FAINT)}
                   strokeWidth={isCardinal ? '0.4' : '0.25'}
                   style={{ transition: reduced ? 'none' : 'stroke 0.3s ease' }}
@@ -210,7 +212,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
                 >
                   {/* Short connector: spoke tip → dot at r=40 */}
                   <line
-                    x1={50 + 38 * Math.sin(a)} y1={50 - 38 * Math.cos(a)}
+                    x1={50 + DESKTOP_SPOKE_END * Math.sin(a)} y1={50 - DESKTOP_SPOKE_END * Math.cos(a)}
                     x2={dot.x} y2={dot.y}
                     stroke={isLit ? ACCENT_COLOR : ACCENT_LINE}
                     strokeWidth="0.4"
@@ -222,7 +224,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
 
                   {/* Glow ring (active only) */}
                   <circle
-                    cx={dot.x} cy={dot.y} r="6"
+                    cx={dot.x} cy={dot.y} r="5.25"
                     fill={ACCENT_GLOW}
                     opacity={isLit ? 1 : 0}
                     className={isLit && !reduced ? 'sc-svg-glow' : undefined}
@@ -232,7 +234,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
                   {/* Main dot — always visible; active = filled & enlarged */}
                   <circle
                     cx={dot.x} cy={dot.y}
-                    r={isLit ? 3.5 : 2.4}
+                    r={isLit ? 3 : 2.1}
                     fill={isLit ? ACCENT_COLOR : 'none'}
                     stroke={ACCENT_COLOR}
                     strokeWidth={isLit ? '0' : '0.9'}
