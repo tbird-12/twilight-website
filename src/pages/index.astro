@@ -411,24 +411,6 @@ const qualityCareItems = [
       padding-bottom: 0;
     }
 
-    :global(html.dark body:has(.home-twilight) .site-footer)::before {
-      content: "";
-      position: absolute;
-      inset: 0 0 auto;
-      z-index: 3;
-      height: 1px;
-      background: linear-gradient(
-        90deg,
-        transparent,
-        oklch(0.62 0.15 255 / 0.62) 25%,
-        oklch(0.76 0.13 248 / 0.92) 50%,
-        oklch(0.62 0.15 255 / 0.62) 75%,
-        transparent
-      );
-      box-shadow: 0 0 0.75rem oklch(0.64 0.15 255 / 0.5);
-      pointer-events: none;
-    }
-
     /* ── Shell ──────────────────────────────────────────────────────── */
 
     .homepage-shell {
@@ -465,11 +447,6 @@ const qualityCareItems = [
       background-color: transparent;
       background-image:
         radial-gradient(ellipse 65% 42% at 78% 18%, oklch(0.42 0.045 260 / 0.05), transparent 76%);
-      border-top: 1px solid color-mix(in oklab, var(--theme-button-border) 72%, transparent);
-    }
-
-    :global(html.dark) .home-twilight .homepage-panel-problem {
-      border-top-color: transparent;
     }
 
     :global(html.dark) .home-twilight :global(.qc-card),
@@ -528,49 +505,12 @@ const qualityCareItems = [
       background-color: rgba(var(--rgb-surface), 0.80);
     }
 
-    /* ── Section top separator ───────────────────────────────────────── */
-    /* 1px gradient line at the start of every content section.
-       Gives clear visual boundary cues, especially on mobile dark mode
-       where background color shifts alone are very subtle. */
-    .hp-section::before {
-      content: "";
-      position: absolute;
-      inset-inline: 0;
-      top: 0;
-      height: 1px;
-      background: linear-gradient(
-        90deg,
-        transparent 0%,
-        rgba(var(--rgb-accent-alt), 0.40) 20%,
-        rgba(var(--rgb-accent-alt), 0.70) 50%,
-        rgba(var(--rgb-accent-alt), 0.40) 80%,
-        transparent 100%
-      );
-      z-index: 2;
-      pointer-events: none;
-    }
-
-    .homepage-panel-problem::before {
-      content: none;
-    }
-
-    :root.light .hp-section::before {
-      background: linear-gradient(
-        90deg,
-        transparent 0%,
-        rgba(var(--rgb-accent), 0.08) 20%,
-        rgba(var(--rgb-accent), 0.16) 50%,
-        rgba(var(--rgb-accent), 0.08) 80%,
-        transparent 100%
-      );
-    }
-
     .hp-section-inner {
       position: relative;
       z-index: 1;
       width: 100%;
-      padding-top: 2.5rem;
-      padding-bottom: 2.5rem;
+      padding-top: 3.5rem;
+      padding-bottom: 3.5rem;
     }
 
     /* ── Panel backgrounds ───────────────────────────────────────────── */
@@ -972,16 +912,16 @@ const qualityCareItems = [
       }
 
       .hp-section-inner {
-        padding-top: 8rem;
-        padding-bottom: 8rem;
+        padding-top: 9rem;
+        padding-bottom: 9rem;
       }
 
       .sc-section-inner {
         position: relative;
         z-index: 1;
         width: 100%;
-        padding-top: 3rem;
-        padding-bottom: 3rem;
+        padding-top: 8rem;
+        padding-bottom: 8rem;
       }
 
       .hp-section-header {
@@ -1066,14 +1006,13 @@ const qualityCareItems = [
       /* Restore sane vertical spacing — the in-flow celestial art
          provides the visual section opener above the heading. */
       .hp-section-inner {
-        padding-top: 2rem;
-        padding-bottom: 4.5rem;
+        padding-top: 3rem;
+        padding-bottom: 5.5rem;
       }
 
-      /* sc-section-inner had zero mobile padding */
       .sc-section-inner {
-        padding-top: 2rem;
-        padding-bottom: 4.5rem;
+        padding-top: 3rem;
+        padding-bottom: 5.5rem;
       }
 
       .homepage-panel-inner {
@@ -1143,12 +1082,6 @@ const qualityCareItems = [
         transition: none;
       }
 
-      /* Restore separator line visibility when animations are disabled */
-      .hp-section::before {
-        animation: none;
-        transform: none;
-        opacity: 1;
-      }
     }
 
     /* ═══════════════════════════════════════════════════════════════════
@@ -1158,19 +1091,6 @@ const qualityCareItems = [
     ═══════════════════════════════════════════════════════════════════ */
 
     @supports (animation-timeline: view()) {
-
-      /* ── Section separator line: sweeps from center outward on entry ─ */
-      /* Creates a clear animated transition between sections as you scroll */
-      @keyframes separatorSweep {
-        from { transform: scaleX(0.06); opacity: 0.2; }
-        to   { transform: scaleX(1);    opacity: 1;   }
-      }
-      .hp-section::before {
-        transform-origin: center;
-        animation: separatorSweep linear both;
-        animation-timeline: view();
-        animation-range: entry 0% entry 18%;
-      }
 
       /* ── Section headers: stagger eyebrow → h2 → subtitle on entry ── */
       .hp-section-header > * {
@@ -1266,12 +1186,6 @@ const qualityCareItems = [
         opacity: 1 !important;
         transform: none !important;
         animation: none !important;
-      }
-      /* Restore separator lines statically */
-      .hp-section::before {
-        animation: none !important;
-        transform: scaleX(1) !important;
-        opacity: 1 !important;
       }
     }
   </style>
