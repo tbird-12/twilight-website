@@ -33,9 +33,9 @@ interface CareerOpening {
  * This banner replaces the job-card grid whenever no postings are active.
  */
 const HIRING_PAUSE_NOTICE = {
-  show: false, // ← flip to true when no active openings
-  heading: "We're Not Hiring Right Now",
-  body: "We have welcomed new clinicians joining the practice in July and August 2026 and are not currently anticipating additional openings. Please check back later — we appreciate your interest in Twilight Psychology.",
+  show: true, // ← flip to false when openings resume
+  heading: "No Openings Right Now",
+  body: "We recently hired a Nurse Practitioner and a Therapist and have no more openings at this time. Please check back later, we appreciate your interest in Twilight Psychology.",
 };
 
 const clinicianBenefits = [
@@ -83,7 +83,7 @@ const careerOpenings: CareerOpening[] = [
     ctaVariant: "solid",
   },
   {
-    active: true, // ← flip to false to unpublish this posting
+    active: false, // ← position filled; flip to true to republish this posting
     positionId: "psychiatric-nurse-practitioner",
     status: "open",
     heroLabel: "full-time psychiatric nurse practitioners",
@@ -227,7 +227,7 @@ const careerPageLinks = [
 
 <Layout
   title="Careers | Join the Team at Twilight Psychology"
-  description="Explore current career openings and salary ranges at Twilight Psychology in Lexington, KY, and join a collaborative neuro-affirming clinical team."
+  description="Learn about careers at Twilight Psychology in Lexington, KY. We recently hired a Nurse Practitioner and Therapist and have no openings now; check back for future roles."
 >
   <PageHeroWrapper
     title="Build Your Career"
@@ -450,10 +450,10 @@ const careerPageLinks = [
     <div class="rounded-3xl border border-border-strong bg-surface-2 p-6 sm:p-8 flex flex-col sm:flex-row items-center gap-6">
       <div class="flex-1">
         <h2 id="careers-join-heading" class="font-serif text-xl sm:text-2xl font-black text-site-text mb-2 tracking-tight">
-          Ready to Join Our Team?
+          Interested in Future Opportunities?
         </h2>
         <p class="text-site-sub text-sm leading-relaxed">
-          Beautiful office space in Lexington with free parking and easy transit access. We value the unique perspectives you bring.
+          We recently offered roles for Nurse Practitioner and Therapist and have no active openings. Please check back later for future opportunities.
         </p>
       </div>
       <div class="flex items-center gap-4 shrink-0">
