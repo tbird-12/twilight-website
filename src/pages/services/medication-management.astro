@@ -26,7 +26,7 @@ const medicationSchema = {
     "GeneSight pharmacogenomic testing Kentucky",
   ],
   description:
-    "Psychiatric medication management in Lexington, KY provided by two board-certified Nurse Practitioners. Short to immediate wait, controlled substance prescribing, and broad insurance and Medicaid coverage.",
+    "Psychiatric medication management in Kentucky provided by two board-certified Nurse Practitioners, with virtual appointments, controlled substance prescribing, and provider-specific insurance coverage.",
   provider: {
     "@type": "MedicalOrganization",
     name: "Twilight Psychology",
@@ -35,6 +35,7 @@ const medicationSchema = {
   areaServed: [
     { "@type": "City", name: "Lexington", containedIn: { "@type": "State", name: "Kentucky" } },
     { "@type": "State", name: "Kentucky" },
+    { "@type": "State", name: "Ohio" },
   ],
 };
 
@@ -62,14 +63,14 @@ const medicationApproach = [
 
 <Layout
   title="Medication Management in KY"
-  description="Psychiatric medication management Lexington KY — two NPs accepting new clients. Short to immediate wait, stimulant prescribing, insurance and Medicaid accepted."
+  description="Virtual psychiatric medication management in Kentucky with ADHD and stimulant prescribing, insurance and Medicaid options, plus Ohio telehealth care."
 >
   <Schema slot="page-schema" schema={medicationSchema} />
   <PageHeroWrapper
     title="Medication Management"
     accentWord="Management"
     badge="Psychiatric Care"
-    subtitle="Psychiatric care from two board-certified Nurse Practitioners in Lexington, KY — with immediate to short wait times, controlled substance prescribing, and broad insurance coverage including Medicaid."
+    subtitle="Psychiatric care from two board-certified Nurse Practitioners, including immediate Kentucky availability with Sher Glaser and virtual Kentucky and Ohio care with Charlette Verkamp tentatively beginning January 4, 2027."
     size="lg"
   />
 
@@ -89,9 +90,10 @@ const medicationApproach = [
             ADHD medications, stimulants, and other controlled substances when
             clinically appropriate — is one of the highest-demand services in
             mental health care. Twilight Psychology has two board-certified
-            Psychiatric Nurse Practitioners currently accepting new clients,
-            offering a range from immediate openings to meaningfully shorter
-            waits than most outpatient practices.
+            Psychiatric Nurse Practitioners: Sher Glaser offers immediate
+            Kentucky openings, and Charlette Verkamp plans to begin virtual
+            Kentucky and Ohio care on January 4, 2027, pending final start-date
+            confirmation.
           </p>
           <p>
             Medication can be a powerful tool for ADHD, anxiety, depression, and
@@ -101,10 +103,10 @@ const medicationApproach = [
             lifestyle, your values, and your long-term goals.
           </p>
           <p>
-            Medication management is also one of the most consistently
-            insurance-supported services we offer, with broad participation
-            across major commercial plans, Kentucky Medicaid, and Medicare for
-            covered visits.
+            Insurance participation varies by provider and plan. Kentucky
+            Medicaid and Medicare coverage are available through eligible
+            providers, and our intake team can confirm current participation
+            before scheduling.
           </p>
         </div>
       </section>
@@ -176,6 +178,18 @@ const medicationApproach = [
               View Profile →
             </a>
           </div>
+          <div class="border-t border-border pt-5">
+            <p class="font-serif font-black text-site-text text-sm mb-0.5">Charlette Verkamp, PMHNP-BC</p>
+            <p class="text-site-sub text-xs leading-relaxed mb-2">Virtual · Kentucky and Ohio · Tentative Jan. 4, 2027 start</p>
+            <a
+              href="/about/clinicians/charlette-verkamp"
+              class="text-cta font-black text-xs uppercase tracking-widest hover:text-site-text transition-colors"
+              aria-label="View Charlette Verkamp's provider profile"
+              data-astro-prefetch="viewport"
+            >
+              View Profile →
+            </a>
+          </div>
         </div>
       </div>
 
@@ -184,7 +198,7 @@ const medicationApproach = [
       >
         <h3 class="font-serif text-2xl font-black text-site-text mb-4">Take the Next Step</h3>
         <p class="text-site-sub text-sm mb-8 leading-relaxed">
-          We are currently accepting new medication management clients with a short wait. Request an intake to discuss your options, prescribing needs, and coverage.
+          Request an intake to discuss your prescribing needs, current availability, telehealth eligibility, and insurance coverage.
         </p>
         <a
           href={WIDGET_LINK}
@@ -200,7 +214,7 @@ const medicationApproach = [
           Insurance Accepted
         </h4>
         <p class="text-sm inverted-text font-bold leading-tight">
-          Medication management is commonly in-network with most major commercial insurance plans, KY Medicaid, and Medicare.
+          Medication management coverage varies by provider and plan. We can confirm Kentucky Medicaid, Medicare, and commercial insurance participation before scheduling.
         </p>
       </div>
 

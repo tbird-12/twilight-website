@@ -14,6 +14,7 @@ import eliseVanMeterImg from '../assets/images/staff/elise-vanmeter.jpeg';
 
 import ashleyPerkinsImg from '../assets/images/staff/ashley-perkins.jpeg';
 import sherGlaserImg from '../assets/images/staff/sher-glaser.png';
+import charletteVerkampImg from '../assets/images/staff/charlette-verkamp.jpeg';
 import danielleMorganImg from '../assets/images/staff/danielle-morgan.jpeg';
 
 /** Broad age buckets for client-facing filtering */
@@ -92,6 +93,31 @@ export const providers: Provider[] = [
     age_groups: ['Teen (12–17)', 'Adult (18–64)', 'Older Adult (65+)'],
     availability_note: 'Immediate openings',
     availability_status: 'open',
+    contact_url: 'https://twilightpsychology.clientsecure.me/contact-widget',
+  },
+  {
+    name: 'Charlette Verkamp',
+    slug: 'charlette-verkamp',
+    spec: 'Virtual Medication Management · Ages 3+',
+    image: charletteVerkampImg,
+    name_with_education: 'Charlette Verkamp, MSN',
+    credential: 'PMHNP-BC',
+    service_categories: ['Medication Management'],
+    services_offered: [
+      'Virtual Medication Management',
+      'ADHD',
+      'Mood Disorders',
+      'Anxiety',
+      'Trauma-Related Conditions',
+      'Autism Spectrum Disorder',
+    ],
+    out_of_pocket_rates: { medication_intake: SELF_PAY_RATES.intake, medication_followup: SELF_PAY_RATES.mm_followup },
+    states_served: ['Kentucky', 'Ohio'],
+    ins: ['Insurance participation pending verification'],
+    wait_times: { medication_management: 'Tentative start Jan 4, 2027' },
+    age_groups: ['Child (3–11)', 'Teen (12–17)', 'Adult (18–64)', 'Older Adult (65+)'],
+    availability_note: 'Tentative start January 4, 2027',
+    availability_status: 'waitlist',
     contact_url: 'https://twilightpsychology.clientsecure.me/contact-widget',
   },
   {

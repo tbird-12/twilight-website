@@ -31,6 +31,7 @@ const providerMenuChildren: NavigationLinkItem[] = [
   { name: "Heather Cornett", slug: "heather-cornett" },
   { name: "Danielle Morgan", slug: "danielle-morgan" },
   { name: "Sher Glaser", slug: "sher-glaser" },
+  { name: "Charlette Verkamp", slug: "charlette-verkamp" },
   { name: "Jonica Davis", slug: "jonica-davis" },
   { name: "Emeli Evans", slug: "emeli-evans" },
   { name: "Ethan Puckett", slug: "ethan-puckett" },

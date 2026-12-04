@@ -799,6 +799,107 @@ export const clinicianProfiles: ClinicianProfile[] = [
     },
   },
   {
+    slug: "charlette-verkamp",
+    pageTitle: "Charlette Verkamp, PMHNP-BC | Medication Care — KY & OH",
+    pageDescription:
+      "Request virtual medication management with Charlette Verkamp, PMHNP-BC, serving clients ages 3 and up in Kentucky and Ohio from January 4, 2027.",
+    jobTitle: "Psychiatric Mental Health Nurse Practitioner",
+    badge: "Virtual Psychiatric Care",
+    headingPrimary: "Charlette Verkamp,",
+    headingAccent: "MSN, APRN, PMHNP-BC",
+    intro:
+      "Board-certified psychiatric nurse practitioner providing compassionate virtual medication management for children, teens, and adults in Kentucky and Ohio.",
+    specialties: [
+      "Virtual Medication Management",
+      "ADHD",
+      "Mood & Anxiety Disorders",
+      "Trauma-Related Conditions",
+      "Autism Spectrum Disorder",
+    ],
+    contentBlocks: [
+      {
+        type: "paragraphs",
+        title: "Compassionate, Collaborative Psychiatric Care.",
+        paragraphs: [
+          "With more than five years of experience as a Psychiatric Mental Health Nurse Practitioner, Charlette provides patient-centered mental health care for individuals ages 3 and up. Her clinical focus includes ADHD, mood disorders, anxiety, trauma-related conditions, and autism spectrum disorder.",
+          "Charlette believes every client deserves to feel heard, understood, and supported. She takes time to listen to each person's experiences and concerns, then works collaboratively on an individualized treatment plan that reflects the client's needs, goals, and preferences.",
+          "Her practice is grounded in compassion, empathy, and meeting clients where they are. She aims to create a safe, welcoming, judgment-free environment where clients and families feel empowered, respected, and supported throughout their care.",
+        ],
+      },
+      {
+        type: "quote",
+        quote:
+          "My goal is to create a safe, welcoming, and judgment-free environment where clients and families feel empowered, respected, and supported.",
+        variant: "soft",
+      },
+    ],
+    detailCards: [
+      {
+        title: "Education & Credentials",
+        eyebrow: "Background",
+        variant: "soft",
+        items: [
+          {
+            title: "Master of Science in Nursing",
+            subtitle: "Psychiatric Mental Health Nurse Practitioner",
+            meta: "Northern Kentucky University · 2021",
+          },
+          {
+            title: "Bachelor of Science in Nursing",
+            subtitle: "Northern Kentucky University · Cum laude · 2018",
+          },
+          {
+            title: "Board Certification",
+            subtitle: "ANCC PMHNP",
+          },
+        ],
+      },
+      {
+        title: "Clinical Focus",
+        eyebrow: "Care approach",
+        variant: "soft",
+        items: [
+          {
+            title: "Psychiatric evaluation and medication management for ADHD, mood, anxiety, trauma, and autism",
+          },
+          {
+            title: "Individualized care through collaborative treatment planning",
+          },
+          {
+            title: "Virtual appointments for clients in Kentucky and Ohio",
+          },
+        ],
+      },
+      {
+        title: "Virtual Care",
+        variant: "surface-2",
+        body: [
+          "Charlette is licensed as an APRN in Kentucky and Ohio and will provide medication management appointments virtually. She works with clients ages 3 and up, with parent or caregiver involvement when developmentally and clinically appropriate.",
+        ],
+      },
+      {
+        title: "Safe Prescribing",
+        variant: "surface-2",
+        body: [
+          "Medication decisions include careful review of health history, current medications, treatment goals, and relevant laboratory or monitoring needs.",
+        ],
+      },
+    ],
+    primaryPanel: {
+      eyebrow: "Availability",
+      title: "Tentative Start: January 4, 2027",
+      description:
+        "Charlette plans to begin virtual medication management appointments for clients ages 3 and up in Kentucky and Ohio. Contact the office to confirm insurance participation and scheduling.",
+      items: [
+        { label: "Care", value: "Virtual medication management" },
+        { label: "Start date", value: "January 4, 2027 (tentative)" },
+      ],
+      ctaLabel: "Request an Intake",
+      ctaHref: WIDGET_LINK,
+      variant: "surface",
+    },
+  },
+  {
     slug: "danielle-morgan",
     pageTitle: "Danielle Morgan, LCSW | Neuro-Affirming Therapy — KY",
     pageDescription:

@@ -68,6 +68,16 @@ describe("staff provider data", () => {
     expect(glaser!.out_of_pocket_rates.medication_followup).toBe("$150");
   });
 
+  it("Verkamp provides virtual medication management in Kentucky and Ohio", () => {
+    const verkamp = providers.find((p) => p.slug === "charlette-verkamp");
+
+    expect(verkamp).toBeDefined();
+    expect(verkamp!.states_served).toEqual(["Kentucky", "Ohio"]);
+    expect(verkamp!.services_offered).toContain("Virtual Medication Management");
+    expect(verkamp!.availability_note).toContain("January 4, 2027");
+    expect(verkamp!.age_groups).toContain("Child (3–11)");
+  });
+
   it("Morgan offers older teen and adult neuro-affirming therapy", () => {
     const morgan = providers.find((p) => p.slug === "danielle-morgan");
 
