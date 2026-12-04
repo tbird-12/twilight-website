@@ -21,7 +21,7 @@ If you need help identifying other Kentucky providers authorized under the state
 
 All of our other services remain available and fully operational:
 
-- **Medication management** — Nicola Allen, MSN, PMHNP-BC continues to accept new patients for psychiatric medication management with a short wait.
+- **Medication management** — Sher Glaser, PMHNP-BC accepts new patients for psychiatric medication management with immediate availability.
 - **Psychological evaluations** — comprehensive neuropsychological and psychoeducational assessments remain available across our clinician team.
 - **Therapy** — individual therapy for ages 3-99 across multiple insurances and self-pay rates.
 

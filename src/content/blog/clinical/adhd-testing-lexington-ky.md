@@ -83,7 +83,7 @@ For many people, the recommendations are the most valuable part. Depending on wh
 - guidance for families on supporting an ADHD child at home
 - clarity about whether ADHD is the primary concern or whether something else is also in play
 
-If therapy is part of the next step, Twilight Psychology also offers individual therapy through clinicians experienced with ADHD. If medication management is part of the picture, [Nicola Allen, MSN](/about/clinicians/nicola-allen) provides psychiatric medication management services in Lexington.
+If therapy is part of the next step, Twilight Psychology also offers individual therapy through clinicians experienced with ADHD. If medication management is part of the picture, [Sher Glaser, PMHNP-BC](/about/clinicians/sher-glaser) provides psychiatric medication management services in Lexington.
 
 ## How to get started
 

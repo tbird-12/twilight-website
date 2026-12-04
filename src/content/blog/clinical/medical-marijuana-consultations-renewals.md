@@ -6,11 +6,11 @@ seoDescription: "Twilight Psychology offers medical marijuana consultations and 
 pubDate: 2026-04-25
 category: clinical
 author: "Twilight Psychology Team"
-tags: ["medical-marijuana", "consultations", "medication", "kentucky", "nicola-allen"]
+tags: ["medical-marijuana", "consultations", "medication", "kentucky"]
 draft: true
 ---
 
-Twilight Psychology is excited to announce that we now offer **medical marijuana consultations and renewals** for eligible clients in Kentucky. Our Authorized Practitioner, **Nicola Allen, MSN (PMHNP)**, is currently accepting new patients with **immediate availability**.
+Twilight Psychology offered **medical marijuana consultations and renewals** for eligible clients in Kentucky. This service is no longer available as of July 1, 2026. For information about other psychiatric services, please visit our [medication management](/services/medication-management) page or contact our office.
 
 ## About Medical Marijuana Consultations
 

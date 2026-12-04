@@ -3,7 +3,6 @@ import { SELF_PAY_RATES } from './selfPayRates';
 
 // Import all staff images
 import heatherCornettImg from '../assets/images/staff/heather-cornett.png';
-import nicolaAllenImg from '../assets/images/staff/nicola-allen.png';
 import emeliEvansImg from '../assets/images/staff/emeli-evans.png';
 import jonicaDavisImg from '../assets/images/staff/jonica-davis.png';
 import tiffanyRoundtreeImg from '../assets/images/staff/tiffany-roundtree.png';
@@ -253,24 +252,6 @@ export const providers: Provider[] = [
     contact_url: 'https://twilightpsychology.clientsecure.me/contact-widget',
   },
   
-  {
-    name: 'Nicola Allen',
-    slug: 'nicola-allen',
-    spec: 'Medication Management',
-    image: nicolaAllenImg,
-    name_with_education: 'Nicola Allen, MSN',
-    credential: 'PMHNP',
-    service_categories: ['Medication Management'],
-    services_offered: ['Medication Management'],
-    out_of_pocket_rates: { medication_intake: SELF_PAY_RATES.intake, medication_followup: SELF_PAY_RATES.mm_followup },
-    states_served: ['Kentucky'],
-    ins: ['Tricare', 'Medicare', 'Ambetter', 'CHAMPVA', 'UHC', 'Medicaid', 'Aetna', 'Cigna', 'UMR', 'Humana', 'Passport', 'Anthem', 'Wellcare'],
-    wait_times: { medication_management: '6 months' },
-    age_groups: ['Child (3–11)', 'Teen (12–17)', 'Adult (18–64)', 'Older Adult (65+)'],
-    availability_note: 'Not accepting new clients · ~6 months',
-    availability_status: 'waitlist',
-    contact_url: 'https://twilightpsychology.clientsecure.me/contact-widget',
-  },
 ];
 
 export const staff: StaffMember[] = [
