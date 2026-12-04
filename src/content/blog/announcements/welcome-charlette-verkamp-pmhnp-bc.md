@@ -1,6 +1,6 @@
 ---
 title: "Welcome Charlette Verkamp, PMHNP-BC"
-description: "Meet Charlette Verkamp, a virtual psychiatric nurse practitioner serving clients ages 3 and up in Kentucky and Ohio, tentatively starting Jan. 4, 2027"
+description: "Meet Charlette Verkamp, a virtual psychiatric nurse practitioner serving clients ages 3 and up across Kentucky, tentatively starting Jan. 4, 2027"
 pubDate: 2026-12-04
 category: announcements
 author: "Twilight Psychology Team"
@@ -30,9 +30,9 @@ She believes every client deserves to feel heard, understood, and supported. Cha
 
 > "My goal is to create a safe, welcoming, and judgment-free environment where clients and families feel empowered, respected, and supported."
 
-## Virtual Care in Kentucky and Ohio
+## Virtual Care in Kentucky
 
-Charlette will provide medication management appointments virtually. Clients must be physically located in **Kentucky or Ohio** at the time of the telehealth visit. Her dual-state licensure expands access for children, teens, adults, and families who prefer or require remote care.
+Charlette will provide medication management appointments virtually to clients physically located in **Kentucky** at the time of the telehealth visit. This expands access for children, teens, adults, and families across the state who prefer or require remote care.
 
 ## Availability and Insurance
 
@@ -46,5 +46,5 @@ Clients interested in virtual medication management with Charlette can request a
 
 - [Charlette Verkamp's provider profile](/about/clinicians/charlette-verkamp/) — Background, specialties, and tentative availability
 - [Medication management](/services/medication-management/) — What to expect from psychiatric medication care
-- [Service area](/about/service-area/) — Kentucky, Ohio, and other telehealth coverage
+- [Service area](/about/service-area/) — Kentucky and extended telehealth coverage
 - [New client guide](/resources/new-client/) — Intake and scheduling information

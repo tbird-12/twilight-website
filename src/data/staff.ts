@@ -112,7 +112,7 @@ export const providers: Provider[] = [
       'Autism Spectrum Disorder',
     ],
     out_of_pocket_rates: { medication_intake: SELF_PAY_RATES.intake, medication_followup: SELF_PAY_RATES.mm_followup },
-    states_served: ['Kentucky', 'Ohio'],
+    states_served: ['Kentucky'],
     ins: ['Insurance participation pending verification'],
     wait_times: { medication_management: 'Tentative start Jan 4, 2027' },
     age_groups: ['Child (3–11)', 'Teen (12–17)', 'Adult (18–64)', 'Older Adult (65+)'],
@@ -125,7 +125,7 @@ export const providers: Provider[] = [
     slug: 'danielle-morgan',
     spec: 'Neuro-Affirming Therapy for Older Teens & Adults',
     image: danielleMorganImg,
-    name_with_education: 'Danielle Morgan, LCSW',
+    name_with_education: 'Danielle Morgan, MSW',
     credential: 'LCSW',
     service_categories: ['Therapy'],
     services_offered: [

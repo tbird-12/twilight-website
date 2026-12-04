@@ -1,4 +1,5 @@
 import { specialties, services } from "./services";
+import { providers } from "./staff";
 
 export interface NavigationLinkItem {
   name: string;
@@ -27,22 +28,33 @@ export function getNavigationItemHref(item: Pick<NavigationLinkItem, "slug">, ba
   return `${baseHref}/${item.slug}`;
 }
 
-const providerMenuChildren: NavigationLinkItem[] = [
-  { name: "Heather Cornett", slug: "heather-cornett" },
-  { name: "Danielle Morgan", slug: "danielle-morgan" },
-  { name: "Sher Glaser", slug: "sher-glaser" },
-  { name: "Charlette Verkamp", slug: "charlette-verkamp" },
-  { name: "Jonica Davis", slug: "jonica-davis" },
-  { name: "Emeli Evans", slug: "emeli-evans" },
-  { name: "Ethan Puckett", slug: "ethan-puckett" },
-  { name: "Michael Burns", slug: "michael-burns" },
-  { name: "Tiffany Roundtree", slug: "tiffany-roundtree" },
-  { name: "Taylor Pennington", slug: "taylor-pennington" },
-  { name: "Elise Van Meter", slug: "elise-vanmeter" },
-].map((item) => ({
-  ...item,
-  desc: "Provider profile",
-}));
+const providerMenuOrder = [
+  "heather-cornett",
+  "danielle-morgan",
+  "sher-glaser",
+  "charlette-verkamp",
+  "jonica-davis",
+  "emeli-evans",
+  "ethan-puckett",
+  "michael-burns",
+  "tiffany-roundtree",
+  "taylor-pennington",
+  "elise-vanmeter",
+] as const;
+
+const providerMenuChildren: NavigationLinkItem[] = providerMenuOrder.map((slug) => {
+  const provider = providers.find((item) => item.slug === slug);
+
+  if (!provider) {
+    throw new Error(`Missing provider navigation data for: ${slug}`);
+  }
+
+  return {
+    name: `${provider.name_with_education}, ${provider.credential}`,
+    slug: provider.slug,
+    desc: "Provider profile",
+  };
+});
 
 const staffMenuChildren: NavigationLinkItem[] = [
   { name: "Samantha Rodarte", slug: "samantha-rodarte" },

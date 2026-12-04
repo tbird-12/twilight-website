@@ -800,15 +800,15 @@ export const clinicianProfiles: ClinicianProfile[] = [
   },
   {
     slug: "charlette-verkamp",
-    pageTitle: "Charlette Verkamp, PMHNP-BC | Medication Care — KY & OH",
+    pageTitle: "Charlette Verkamp, PMHNP-BC | Medication Care — KY",
     pageDescription:
-      "Request virtual medication management with Charlette Verkamp, PMHNP-BC, serving clients ages 3 and up in Kentucky and Ohio from January 4, 2027.",
+      "Request compassionate virtual medication management with Charlette Verkamp, PMHNP-BC, serving clients ages 3 and up across Kentucky from January 2027.",
     jobTitle: "Psychiatric Mental Health Nurse Practitioner",
     badge: "Virtual Psychiatric Care",
     headingPrimary: "Charlette Verkamp,",
     headingAccent: "MSN, APRN, PMHNP-BC",
     intro:
-      "Board-certified psychiatric nurse practitioner providing compassionate virtual medication management for children, teens, and adults in Kentucky and Ohio.",
+      "Board-certified psychiatric nurse practitioner providing compassionate virtual medication management for children, teens, and adults across Kentucky.",
     specialties: [
       "Virtual Medication Management",
       "ADHD",
@@ -866,7 +866,7 @@ export const clinicianProfiles: ClinicianProfile[] = [
             title: "Individualized care through collaborative treatment planning",
           },
           {
-            title: "Virtual appointments for clients in Kentucky and Ohio",
+            title: "Virtual appointments for clients located in Kentucky",
           },
         ],
       },
@@ -874,7 +874,7 @@ export const clinicianProfiles: ClinicianProfile[] = [
         title: "Virtual Care",
         variant: "surface-2",
         body: [
-          "Charlette is licensed as an APRN in Kentucky and Ohio and will provide medication management appointments virtually. She works with clients ages 3 and up, with parent or caregiver involvement when developmentally and clinically appropriate.",
+          "Charlette is licensed as an APRN in Kentucky and Ohio. She will provide virtual medication management appointments to clients located in Kentucky and works with ages 3 and up, with parent or caregiver involvement when developmentally and clinically appropriate.",
         ],
       },
       {
@@ -889,7 +889,7 @@ export const clinicianProfiles: ClinicianProfile[] = [
       eyebrow: "Availability",
       title: "Tentative Start: January 4, 2027",
       description:
-        "Charlette plans to begin virtual medication management appointments for clients ages 3 and up in Kentucky and Ohio. Contact the office to confirm insurance participation and scheduling.",
+        "Charlette plans to begin virtual medication management appointments for clients ages 3 and up located in Kentucky. Contact the office to confirm insurance participation and scheduling.",
       items: [
         { label: "Care", value: "Virtual medication management" },
         { label: "Start date", value: "January 4, 2027 (tentative)" },

@@ -123,14 +123,14 @@ describe("navigation data", () => {
     }
   });
 
-  it("clinical staff menu includes Danielle Morgan", () => {
+  it("clinical staff menu includes Danielle Morgan's degree and license", () => {
     const clinicalStaff = aboutMenuItems
       .filter(isNavigationNestedItem)
       .find((item) => item.slug === "clinical-staff");
 
     expect(clinicalStaff?.children).toContainEqual(
       expect.objectContaining({
-        name: "Danielle Morgan",
+        name: "Danielle Morgan, MSW, LCSW",
         slug: "danielle-morgan",
       }),
     );
