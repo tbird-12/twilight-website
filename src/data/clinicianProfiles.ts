@@ -403,16 +403,16 @@ export const clinicianProfiles: ClinicianProfile[] = [
     ],
     primaryPanel: {
       eyebrow: "Availability",
-      title: "Self-Pay Evaluations: 3 Weeks · Therapy: 2 Months",
+      title: "Self-Pay Evaluations: About 3 Weeks · Therapy: 8 Weeks",
       description:
         "Ethan offers neuro-affirming therapy for ages 3 to 18, with ideal fit for ages 7 to 16, plus in-person and virtual therapy sessions for older teens and testing services in Kentucky.",
       items: [
-        { label: "Therapy", value: "2 months" },
-        { label: "Self-Pay Evaluations", value: "3 weeks" },
+        { label: "Therapy", value: "8 weeks" },
+        { label: "Self-Pay Evaluations", value: "About 3 weeks" },
         { label: "Older Teen Therapy", value: "In person and virtual" },
       ],
       note:
-        "Self-pay evaluations start within 3 weeks. Contact our intake team to confirm current therapy openings.",
+        "Self-pay evaluations typically start in about 3 weeks. Ethan's therapy waitlist is approximately 8 weeks.",
       ctaLabel: "Schedule an Intake",
       ctaHref: WIDGET_LINK,
       variant: "surface",

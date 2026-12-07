@@ -92,6 +92,17 @@ describe("staff provider data", () => {
     expect(morgan!.age_groups).toContain("Older Adult (65+)");
   });
 
+  it("Puckett lists current therapy and self-pay testing waits", () => {
+    const puckett = providers.find((p) => p.slug === "ethan-puckett");
+
+    expect(puckett).toBeDefined();
+    expect(puckett!.wait_times.therapy).toBe("8 weeks");
+    expect(puckett!.wait_times.testing_out_of_pocket).toBe("About 3 weeks");
+    expect(puckett!.availability_note).toBe(
+      "Therapy: 8 weeks · Self-pay testing: about 3 weeks",
+    );
+  });
+
   it("Pennington offers psychological evaluations across all age groups", () => {
     const pennington = providers.find((p) => p.slug === "taylor-pennington");
 
