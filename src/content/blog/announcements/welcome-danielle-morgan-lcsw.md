@@ -1,14 +1,14 @@
 ---
 title: "Welcome Danielle Morgan, LCSW to Twilight Psychology"
 description: "Meet Danielle Morgan, LCSW, offering neuro-affirming therapy for older teens and adults plus LGBTQIA+ care and adult couples counseling in Lexington, KY"
-pubDate: 2027-12-01
+pubDate: 2026-12-01
 category: announcements
 author: "Twilight Psychology Team"
 tags: ["team", "therapy", "lgbtqia", "neuro-affirming", "adolescent-therapy", "couples-counseling", "new-provider", "lcsw"]
 draft: false
 ---
 
-We are delighted to welcome **Danielle Morgan, MSW, LCSW** to the Twilight Psychology team. Danielle joins us as a Licensed Clinical Social Worker providing neuro-affirming individual therapy for older teens ages 15+ and adults in Lexington, KY, along with couples counseling for adults.
+We are delighted to welcome **Danielle Morgan, MSW, LCSW** to the Twilight Psychology team. Danielle is a Licensed Clinical Social Worker providing neuro-affirming individual therapy for older teens ages 15+ and adults in Lexington, KY, along with couples counseling for adults. She is now accepting new clients.
 
 ## About Danielle
 
@@ -44,7 +44,7 @@ For individual therapy, Danielle accepts Medicaid and several commercial insuran
 
 ## Schedule with Danielle
 
-Danielle accepts older teen and adult individual therapy clients, as well as adult couples, based on current availability. To request an intake appointment or confirm openings, use our scheduling widget or contact our office directly.
+Danielle is now accepting new clients for older teen and adult individual therapy, as well as adult couples counseling. To request an intake appointment, use our scheduling widget or contact our office directly.
 
 We are so glad to have Danielle on our team and look forward to the thoughtful, affirming care she will bring to our community.
 

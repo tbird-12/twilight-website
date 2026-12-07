@@ -974,12 +974,12 @@ export const clinicianProfiles: ClinicianProfile[] = [
       },
     ],
     primaryPanel: {
-      title: "Opening December 2027",
+      title: "Now Accepting New Clients",
       description:
         "Danielle offers neuro-affirming individual therapy for older teens ages 15+ and adults in Lexington, KY, plus adult couples counseling. Couples counseling is self-pay.",
       items: [
-        { label: "Older Teen & Adult Therapy", value: "Opening Dec 2027" },
-        { label: "Couples Counseling", value: "Self-pay · Opening Dec 2027" },
+        { label: "Older Teen & Adult Therapy", value: "Now accepting new clients" },
+        { label: "Couples Counseling", value: "Self-pay · Now accepting clients" },
       ],
       ctaLabel: "Schedule an Intake",
       ctaHref: WIDGET_LINK,

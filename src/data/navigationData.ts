@@ -151,7 +151,7 @@ const therapyMenuChildren: NavigationLinkItem[] = [
   {
     name: "Couples Counseling",
     slug: "couples-counseling",
-    desc: "Adult relationship therapy — opening Dec 2027",
+    desc: "Adult relationship therapy — now accepting new clients",
   },
   {
     name: "Group Therapy",

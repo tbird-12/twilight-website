@@ -85,6 +85,9 @@ describe("staff provider data", () => {
     expect(morgan!.services_offered).toContain("Older Teen Individual Therapy (15+)");
     expect(morgan!.services_offered).toContain("Adult Individual Therapy");
     expect(morgan!.services_offered).toContain("Couples Counseling (self-pay)");
+    expect(morgan!.availability_note).toBe("Now accepting new clients");
+    expect(morgan!.wait_times.therapy).toBe("Now accepting new clients");
+    expect(morgan!.wait_times.couples).toBe("Now accepting new clients");
     expect(morgan!.age_groups).toContain("Teen (12–17)");
     expect(morgan!.age_groups).toContain("Older Adult (65+)");
   });
