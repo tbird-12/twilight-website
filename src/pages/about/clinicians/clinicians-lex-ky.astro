@@ -1,7 +1,36 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
-import { providers } from "../../../data/staff";
+import { providers, type ServiceCategory } from "../../../data/staff";
 import { Image } from "astro:assets";
+
+const clinicianCategories: {
+  id: string;
+  title: string;
+  category: ServiceCategory;
+  description: string;
+}[] = [
+  {
+    id: "therapy",
+    title: "Therapy",
+    category: "Therapy",
+    description:
+      "Neuro-affirming individual therapy for children, teens, adults, and families, along with couples and specialized counseling services.",
+  },
+  {
+    id: "psychological-evaluations",
+    title: "Psychological Evaluations",
+    category: "Psychological Testing",
+    description:
+      "ADHD, autism, psychoeducational, personality, intelligence, and other psychological evaluations for clear answers and practical recommendations.",
+  },
+  {
+    id: "medication-management",
+    title: "Medication Management",
+    category: "Medication Management",
+    description:
+      "Psychiatric evaluations and collaborative medication management led by board-certified Psychiatric Mental Health Nurse Practitioners.",
+  },
+];
 ---
 
 <Layout
@@ -19,8 +48,10 @@ import { Image } from "astro:assets";
       >
         <section
           class="relative pt-32 pb-24 px-4 border-b theme-border bg-linear-to-b from-site-ann/35 to-transparent"
+          aria-labelledby="clinicians-heading"
         >
           <h1
+            id="clinicians-heading"
             class="font-serif text-5xl md:text-7xl font-black text-site-text mb-4 tracking-tighter text-center leading-none"
           >
             Meet Our <span class="text-cta">Clinicians</span>
@@ -40,47 +71,92 @@ import { Image } from "astro:assets";
             process with confidence.
           </p>
 
-          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <nav
+            class="not-prose flex flex-wrap justify-center gap-3 mb-16"
+            aria-label="Clinician service categories"
+          >
             {
-              providers.map((person) => (
+              clinicianCategories.map(({ id, title }) => (
                 <a
-                  href={`/about/clinicians/${person.slug}`}
-                  class="group theme-surface-2 rounded-2xl p-8 hover:shadow-2xl transition-all hover:-translate-y-2 border theme-border"
+                  href={`#${id}`}
+                  class="inline-flex items-center rounded-full border theme-border theme-surface px-5 py-2.5 text-sm font-bold text-site-text transition-colors hover:bg-surface-2 hover:text-cta"
                 >
-                  <div class="hidden md:block mb-6">
-                    <div class="relative overflow-hidden rounded-2xl border theme-border theme-surface aspect-3/4">
-                      <Image
-                        src={person.image}
-                        alt={`Photo of ${person.name}`}
-                        widths={[280, 560]}
-                        sizes="(min-width: 768px) 280px, 0px"
-                        class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
-                        loading="lazy"
-                      />
-                    </div>
-                  </div>
-
-                  <h3 class="font-serif text-xl font-bold text-site-text mb-2 group-hover:text-cta transition-colors">
-                    {person.name}
-                  </h3>
-
-                  <p class="text-sm font-semibold text-cta uppercase tracking-wide mb-4">
-                    {person.spec}
-                  </p>
-
-                  <span class="text-cta group-hover:text-cta font-bold inline-flex items-center gap-2">
-                    View Profile
-                    <svg
-                      class="w-4 h-4 group-hover:translate-x-1 transition-transform"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path d="M9 5l7 7-7 7" stroke-width="2" />
-                    </svg>
-                  </span>
+                  {title}
                 </a>
               ))
+            }
+          </nav>
+
+          <div class="not-prose space-y-20">
+            {
+              clinicianCategories.map(({ id, title, category, description }) => {
+                const categoryProviders = providers.filter((person) =>
+                  person.service_categories.includes(category),
+                );
+
+                return (
+                  <section id={id} aria-labelledby={`${id}-heading`} class="scroll-mt-28">
+                    <div class="mb-8 border-b theme-border pb-6">
+                      <p class="mb-2 text-xs font-black uppercase tracking-[0.18em] text-cta">
+                        {categoryProviders.length} clinicians
+                      </p>
+                      <h2
+                        id={`${id}-heading`}
+                        class="font-serif text-3xl md:text-4xl font-black text-site-text mb-3"
+                      >
+                        {title}
+                      </h2>
+                      <p class="max-w-3xl text-site-sub leading-relaxed">{description}</p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                      {
+                        categoryProviders.map((person) => (
+                          <a
+                            href={`/about/clinicians/${person.slug}`}
+                            aria-label={`View ${person.name}'s provider profile`}
+                            class="group theme-surface-2 rounded-2xl p-8 hover:shadow-2xl transition-all hover:-translate-y-2 border theme-border"
+                          >
+                            <div class="hidden md:block mb-6">
+                              <div class="relative overflow-hidden rounded-2xl border theme-border theme-surface aspect-3/4">
+                                <Image
+                                  src={person.image}
+                                  alt={`Photo of ${person.name}`}
+                                  widths={[280, 560]}
+                                  sizes="(min-width: 1024px) 280px, (min-width: 768px) 50vw, 0px"
+                                  class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                                  loading="lazy"
+                                />
+                              </div>
+                            </div>
+
+                            <h3 class="font-serif text-xl font-bold text-site-text mb-2 group-hover:text-cta transition-colors">
+                              {person.name}
+                            </h3>
+
+                            <p class="text-sm font-semibold text-cta uppercase tracking-wide mb-4">
+                              {person.spec}
+                            </p>
+
+                            <span class="text-cta group-hover:text-cta font-bold inline-flex items-center gap-2">
+                              View Profile
+                              <svg
+                                class="w-4 h-4 group-hover:translate-x-1 transition-transform"
+                                fill="none"
+                                stroke="currentColor"
+                                viewBox="0 0 24 24"
+                                aria-hidden="true"
+                              >
+                                <path d="M9 5l7 7-7 7" stroke-width="2" />
+                              </svg>
+                            </span>
+                          </a>
+                        ))
+                      }
+                    </div>
+                  </section>
+                );
+              })
             }
           </div>
 
