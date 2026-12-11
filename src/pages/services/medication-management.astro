@@ -26,7 +26,7 @@ const medicationSchema = {
     "GeneSight pharmacogenomic testing Kentucky",
   ],
   description:
-    "Psychiatric medication management in Kentucky provided by two board-certified Nurse Practitioners, with virtual appointments, controlled substance prescribing, and provider-specific insurance coverage.",
+    "Psychiatric medication management in Kentucky from three board-certified Nurse Practitioners — all authorized to prescribe controlled substances — now accepting new clients with provider-specific age ranges, schedules, and insurance coverage.",
   provider: {
     "@type": "MedicalOrganization",
     name: "Twilight Psychology",
@@ -69,7 +69,7 @@ const medicationApproach = [
     title="Medication Management"
     accentWord="Management"
     badge="Psychiatric Care"
-    subtitle="Psychiatric care from two board-certified Nurse Practitioners, including immediate Kentucky availability with Sher Glaser and virtual Kentucky care with Charlette Verkamp tentatively beginning January 4, 2027."
+    subtitle="Psychiatric care from three board-certified Nurse Practitioners — Sher Glaser, Charlette Verkamp, and Terrill Thurman — all now accepting new clients in Kentucky with provider-specific age ranges, schedules, and insurance coverage."
     size="lg"
   />
 
@@ -88,24 +88,28 @@ const medicationApproach = [
             Access to a qualified psychiatric prescriber — one who can manage
             ADHD medications, stimulants, and other controlled substances when
             clinically appropriate — is one of the highest-demand services in
-            mental health care. Twilight Psychology has two board-certified
-            Psychiatric Nurse Practitioners. Sher Glaser currently accepts
-            Medicare and self-pay clients ages 12 and up across Kentucky.
-            Charlette Verkamp plans to begin virtual care for Kentucky clients
-            ages 3 and up on January 4, 2027, pending final confirmation.
+            mental health care. Twilight Psychology now has three board-certified
+            Psychiatric Nurse Practitioners, all currently accepting new clients
+            and all authorized to prescribe controlled substances. Sher Glaser
+            focuses primarily on adults and accepts Medicare and self-pay clients
+            across Kentucky. Charlette Verkamp specializes in clients as young as
+            age 3, beginning January 2027. Terrill Thurman focuses on late
+            adolescents and adults, beginning February 2027.
           </p>
           <p>
             Medication can be a powerful tool for ADHD, anxiety, depression, and
             other neurological differences — but it is never a one-size-fits-all
             solution. Our <span class="text-cta">Psychiatric Nurse Practitioners</span>
             work closely with you to find the right balance, respecting your
-            lifestyle, your values, and your long-term goals.
+            lifestyle, your values, and your long-term goals. Each provider's
+            schedule varies; not all appointments are virtual-only.
           </p>
           <p>
-            Insurance participation varies by provider and plan. Sher is
-            currently in-network with Medicare, while Charlette's insurance
-            participation is pending verification. Our intake team confirms
-            current coverage before scheduling; self-pay care is available.
+            Insurance participation varies by provider and plan. Sher Glaser
+            is currently in-network with Medicare. Charlette Verkamp's and
+            Terrill Thurman's insurance participation is pending verification.
+            Our intake team confirms current coverage before scheduling;
+            self-pay care is available at the same rates across all three providers.
           </p>
         </div>
       </section>
@@ -167,7 +171,7 @@ const medicationApproach = [
         <div class="space-y-5">
           <div>
             <p class="font-serif font-black text-site-text text-sm mb-0.5">Sher Glaser, MSN, PMHNP-BC</p>
-            <p class="text-site-sub text-xs leading-relaxed mb-2">Virtual in Kentucky · Ages 12+ · Medicare and self-pay · Immediate openings</p>
+            <p class="text-site-sub text-xs leading-relaxed mb-2">Kentucky · Adults · Medicare and self-pay · Now accepting new clients</p>
             <a
               href="/about/clinicians/sher-glaser"
               class="text-cta font-black text-xs uppercase tracking-widest hover:text-site-text transition-colors"
@@ -179,11 +183,23 @@ const medicationApproach = [
           </div>
           <div class="border-t border-border pt-5">
             <p class="font-serif font-black text-site-text text-sm mb-0.5">Charlette Verkamp, MSN, PMHNP-BC</p>
-            <p class="text-site-sub text-xs leading-relaxed mb-2">Virtual in Kentucky · Ages 3+ · Insurance pending · Tentative Jan. 4, 2027 start</p>
+            <p class="text-site-sub text-xs leading-relaxed mb-2">Kentucky · Ages 3+ · Insurance pending · Starting January 2027</p>
             <a
               href="/about/clinicians/charlette-verkamp"
               class="text-cta font-black text-xs uppercase tracking-widest hover:text-site-text transition-colors"
               aria-label="View Charlette Verkamp's provider profile"
+              data-astro-prefetch="viewport"
+            >
+              View Profile →
+            </a>
+          </div>
+          <div class="border-t border-border pt-5">
+            <p class="font-serif font-black text-site-text text-sm mb-0.5">Terrill Thurman, MSN, APRN, PMHNP-BC</p>
+            <p class="text-site-sub text-xs leading-relaxed mb-2">Kentucky · Late teens & adults · Insurance pending · Starting February 2027</p>
+            <a
+              href="/about/clinicians/terrill-thurman"
+              class="text-cta font-black text-xs uppercase tracking-widest hover:text-site-text transition-colors"
+              aria-label="View Terrill Thurman's provider profile"
               data-astro-prefetch="viewport"
             >
               View Profile →
@@ -213,7 +229,7 @@ const medicationApproach = [
           Insurance Accepted
         </h4>
         <p class="text-sm inverted-text font-bold leading-tight">
-          Sher Glaser currently accepts Medicare and self-pay clients. Charlette Verkamp's insurance participation is pending verification. Our intake team confirms coverage before scheduling.
+          Sher Glaser accepts Medicare and self-pay clients. Charlette Verkamp and Terrill Thurman's insurance participation is pending verification. All three providers are now accepting new clients. Our intake team confirms coverage before scheduling.
         </p>
       </div>
 

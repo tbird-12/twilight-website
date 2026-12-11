@@ -74,7 +74,9 @@ describe("staff provider data", () => {
     expect(verkamp).toBeDefined();
     expect(verkamp!.states_served).toEqual(["Kentucky"]);
     expect(verkamp!.services_offered).toContain("Virtual Medication Management");
-    expect(verkamp!.availability_note).toContain("January 4, 2027");
+    expect(verkamp!.wait_times.medication_management).toBe("Accepting new clients");
+    expect(verkamp!.availability_note).toBe("Now accepting new clients");
+    expect(verkamp!.availability_status).toBe("open");
     expect(verkamp!.age_groups).toContain("Child (3–11)");
   });
 

@@ -871,28 +871,28 @@ export const clinicianProfiles: ClinicianProfile[] = [
         ],
       },
       {
-        title: "Virtual Care",
+        title: "Care Delivery",
         variant: "surface-2",
         body: [
-          "Charlette is licensed as an APRN in Kentucky and Ohio. She will provide virtual medication management appointments to clients located in Kentucky and works with ages 3 and up, with parent or caregiver involvement when developmentally and clinically appropriate.",
+          "Charlette is licensed as an APRN in Kentucky and Ohio. She provides medication management appointments for clients located in Kentucky, working with ages 3 and up, with parent or caregiver involvement when developmentally and clinically appropriate. Appointment formats vary — contact the office for current scheduling options.",
         ],
       },
       {
         title: "Safe Prescribing",
         variant: "surface-2",
         body: [
-          "Medication decisions include careful review of health history, current medications, treatment goals, and relevant laboratory or monitoring needs.",
+          "Charlette holds an active DEA registration and is authorized to prescribe controlled substances, including stimulant medications for ADHD. Medication decisions include careful review of health history, current medications, treatment goals, and relevant laboratory or monitoring needs. Twilight Psychology follows all DEA regulations and uses KASPER checks for safe, individualized care.",
         ],
       },
     ],
     primaryPanel: {
       eyebrow: "Availability",
-      title: "Tentative Start: January 4, 2027",
+      title: "Now Accepting New Clients",
       description:
-        "Charlette plans to begin virtual medication management appointments for clients ages 3 and up located in Kentucky. Contact the office to confirm insurance participation and scheduling.",
+        "Charlette is now accepting medication management clients in Kentucky for ages 3 and up, beginning January 2027. Contact the office to confirm insurance participation and schedule your intake.",
       items: [
-        { label: "Care", value: "Virtual medication management" },
-        { label: "Start date", value: "January 4, 2027 (tentative)" },
+        { label: "Care", value: "Medication management · Ages 3+" },
+        { label: "Start date", value: "January 2027" },
       ],
       ctaLabel: "Request an Intake",
       ctaHref: WIDGET_LINK,
@@ -1094,13 +1094,13 @@ export const clinicianProfiles: ClinicianProfile[] = [
     ],
     primaryPanel: {
       eyebrow: "Availability",
-      title: "Tentative Start: February 2027",
+      title: "Now Accepting New Clients",
       description:
-        "Terrill is tentatively joining Twilight Psychology in February 2027 for psychiatric evaluations and medication management. Contact our office to get on the waitlist.",
+        "Terrill is now accepting new clients for psychiatric evaluations and medication management, beginning February 2027. Contact our office to get on the schedule.",
       items: [
         { label: "Service", value: "Psychiatric evaluations & medication management" },
         { label: "Ages served", value: "Late teens & adults" },
-        { label: "Start date", value: "February 2027 (tentative)" },
+        { label: "Start date", value: "February 2027" },
       ],
       ctaLabel: "Get on the Waitlist",
       ctaHref: WIDGET_LINK,
