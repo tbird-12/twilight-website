@@ -1,10 +1,10 @@
 import { specialties, services } from "./services";
-import { providers } from "./staff";
 
 export interface NavigationLinkItem {
   name: string;
   slug: string;
   desc: string;
+  href?: string;
 }
 
 export interface NavigationNestedItem extends NavigationLinkItem {
@@ -20,7 +20,14 @@ export function isNavigationNestedItem(item: NavigationMenuItem): item is Naviga
   return "hasNested" in item && item.hasNested === true;
 }
 
-export function getNavigationItemHref(item: Pick<NavigationLinkItem, "slug">, baseHref: string): string {
+export function getNavigationItemHref(
+  item: Pick<NavigationLinkItem, "slug" | "href">,
+  baseHref: string,
+): string {
+  if (item.href) {
+    return item.href;
+  }
+
   if (item.slug.startsWith("/")) {
     return item.slug;
   }
@@ -28,34 +35,29 @@ export function getNavigationItemHref(item: Pick<NavigationLinkItem, "slug">, ba
   return `${baseHref}/${item.slug}`;
 }
 
-const providerMenuOrder = [
-  "heather-cornett",
-  "danielle-morgan",
-  "sher-glaser",
-  "charlette-verkamp",
-  "jonica-davis",
-  "emeli-evans",
-  "ethan-puckett",
-  "michael-burns",
-  "tiffany-roundtree",
-  "taylor-pennington",
-  "elise-vanmeter",
-  "terrill-thurman",
+const clinicalStaffServiceSlugs = [
+  "therapy",
+  "medication-management",
+  "psychological-evaluations",
 ] as const;
 
-const providerMenuChildren: NavigationLinkItem[] = providerMenuOrder.map((slug) => {
-  const provider = providers.find((item) => item.slug === slug);
+const clinicalStaffServiceChildren: NavigationLinkItem[] =
+  clinicalStaffServiceSlugs.map((slug) => {
+    const service = services.find((item) => item.slug === slug);
 
-  if (!provider) {
-    throw new Error(`Missing provider navigation data for: ${slug}`);
-  }
+    if (!service) {
+      throw new Error(`Missing clinical staff service navigation data for: ${slug}`);
+    }
 
-  return {
-    name: `${provider.name_with_education}, ${provider.credential}`,
-    slug: provider.slug,
-    desc: "Provider profile",
-  };
-});
+    return {
+      ...service,
+      href: `/about/clinicians/clinicians-lex-ky?service=${slug}`,
+      desc:
+        slug === "therapy"
+          ? "Find individual, couples, and child therapy clinicians"
+          : service.desc,
+    };
+  });
 
 const staffMenuChildren: NavigationLinkItem[] = [
   { name: "Samantha Rodarte", slug: "samantha-rodarte" },
@@ -69,11 +71,11 @@ export const aboutMenuItems: NavigationMenuItem[] = [
   {
     name: "Clinical Staff",
     slug: "clinical-staff",
-    desc: "Meet our dedicated team of clinicians",
+    desc: "Browse clinicians by service",
     hasNested: true,
-    children: providerMenuChildren,
-    childLabel: "Our Providers",
-    childHrefBase: "/about/clinicians",
+    children: clinicalStaffServiceChildren,
+    childLabel: "Clinicians by Service",
+    childHrefBase: "/about/clinicians/clinicians-lex-ky",
   },
   {
     name: "Admin Staff",

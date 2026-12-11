@@ -78,7 +78,8 @@ const clinicianCategories: {
             {
               clinicianCategories.map(({ id, title }) => (
                 <a
-                  href={`#${id}`}
+                  href={`/about/clinicians/clinicians-lex-ky?service=${id}`}
+                  data-clinician-service-link={id}
                   class="inline-flex items-center rounded-full border theme-border theme-surface px-5 py-2.5 text-sm font-bold text-site-text transition-colors hover:bg-surface-2 hover:text-cta"
                 >
                   {title}
@@ -95,7 +96,12 @@ const clinicianCategories: {
                 );
 
                 return (
-                  <section id={id} aria-labelledby={`${id}-heading`} class="scroll-mt-28">
+                  <section
+                    id={id}
+                    data-clinician-service={id}
+                    aria-labelledby={`${id}-heading`}
+                    class="scroll-mt-28"
+                  >
                     <div class="mb-8 border-b theme-border pb-6">
                       <p class="mb-2 text-xs font-black uppercase tracking-[0.18em] text-cta">
                         {categoryProviders.length} clinicians
@@ -182,4 +188,32 @@ const clinicianCategories: {
         </section>
       </div>
     </div>
+
+  <script>
+    const validServiceIds = new Set([
+      "therapy",
+      "medication-management",
+      "psychological-evaluations",
+    ]);
+    const service = new URLSearchParams(window.location.search).get("service");
+
+    if (service && validServiceIds.has(service)) {
+      document
+        .querySelectorAll<HTMLElement>("[data-clinician-service]")
+        .forEach((section) => {
+          section.hidden = section.dataset.clinicianService !== service;
+        });
+
+      document
+        .querySelectorAll<HTMLAnchorElement>("[data-clinician-service-link]")
+        .forEach((link) => {
+          const isCurrent = link.dataset.clinicianServiceLink === service;
+          link.classList.toggle("bg-cta/10", isCurrent);
+          link.classList.toggle("text-cta", isCurrent);
+          if (isCurrent) {
+            link.setAttribute("aria-current", "page");
+          }
+        });
+    }
+  </script>
 </Layout>

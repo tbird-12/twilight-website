@@ -123,16 +123,27 @@ describe("navigation data", () => {
     }
   });
 
-  it("clinical staff menu includes Danielle Morgan's degree and license", () => {
+  it("clinical staff menu is limited to the three scalable service areas", () => {
     const clinicalStaff = aboutMenuItems
       .filter(isNavigationNestedItem)
       .find((item) => item.slug === "clinical-staff");
 
-    expect(clinicalStaff?.children).toContainEqual(
-      expect.objectContaining({
-        name: "Danielle Morgan, MSW, LCSW",
-        slug: "danielle-morgan",
-      }),
+    expect(clinicalStaff?.children.map((item) => item.slug)).toEqual([
+      "therapy",
+      "medication-management",
+      "psychological-evaluations",
+    ]);
+    expect(clinicalStaff?.childHrefBase).toBe(
+      "/about/clinicians/clinicians-lex-ky",
     );
+    expect(
+      clinicalStaff?.children.map((child) =>
+        getNavigationItemHref(child, clinicalStaff.childHrefBase),
+      ),
+    ).toEqual([
+      "/about/clinicians/clinicians-lex-ky?service=therapy",
+      "/about/clinicians/clinicians-lex-ky?service=medication-management",
+      "/about/clinicians/clinicians-lex-ky?service=psychological-evaluations",
+    ]);
   });
 });
