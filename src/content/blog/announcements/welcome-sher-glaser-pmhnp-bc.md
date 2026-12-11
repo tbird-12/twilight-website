@@ -1,6 +1,6 @@
 ---
 title: "Welcome Sher Glaser, PMHNP-BC to Twilight Psychology"
-description: "Sher Glaser, PMHNP-BC brings 25 years of nursing experience to Twilight Psychology — now accepting Medicare and self-pay clients in Kentucky"
+description: "Sher Glaser, PMHNP-BC offers Kentucky medication care in-network with Traditional Medicaid, Aetna commercial, Cigna commercial, Medicare, and self-pay"
 pubDate: 2026-11-19
 category: announcements
 author: "Twilight Psychology Team"
@@ -8,7 +8,7 @@ tags: ["team", "medication-management", "psychiatry", "medicare", "new-provider"
 draft: false
 ---
 
-We are thrilled to welcome **Sher Glaser, MSN, APRN, PMHNP-BC** to the Twilight Psychology team as our newest Psychiatric Mental Health Nurse Practitioner. Sher is now accepting new clients for medication management, with **immediate openings for Medicare and self-pay clients** in Kentucky.
+We are thrilled to welcome **Sher Glaser, MSN, APRN, PMHNP-BC** to the Twilight Psychology team as our newest Psychiatric Mental Health Nurse Practitioner. Sher has immediate medication management openings for clients with **Traditional Kentucky Medicaid, Aetna commercial, Cigna commercial, Medicare, or self-pay**.
 
 ## About Sher
 
@@ -24,12 +24,12 @@ Sher provides psychiatric medication evaluation and ongoing management via **tel
 
 - Are seeking medication management for ADHD, anxiety, depression, or mood disorders
 - Have neurodevelopmental conditions such as autism and want a provider experienced with that population
-- Are covered by **Medicare** and looking for an in-network PMHNP
+- Have **Traditional Kentucky Medicaid, Aetna commercial, Cigna commercial, or Medicare**
 - Prefer **self-pay** and need an appointment without a lengthy wait
 
 ## Insurance and Fees
 
-Sher is currently **in-network with Medicare**. Self-pay clients are also welcome, with fees consistent with our standard medication management rates. Contact our office for current self-pay pricing.
+Sher is currently in-network with **Traditional Kentucky Medicaid, Aetna commercial, Cigna commercial, and Medicare**. She is not yet in-network with Kentucky Medicaid MCOs. Self-pay clients are also welcome, with fees consistent with our standard medication management rates. Contact our office for current self-pay pricing.
 
 > Not sure if medication management is the right next step? Visit our [Medication Management](/services/medication-management) page to learn more about what to expect from a psychiatric evaluation at Twilight Psychology.
 

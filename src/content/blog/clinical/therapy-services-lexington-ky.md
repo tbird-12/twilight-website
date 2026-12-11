@@ -62,7 +62,7 @@ That distinction matters. A neurodivergent person who has received traditional t
 
 ### Children (ages 3–18)
 
-Child and adolescent therapy at Twilight is provided by **[Ethan Puckett, Psy.D.](/about/clinicians/ethan-puckett/)**, **[Tiffany Roundtree, MA.Ed](/about/clinicians/tiffany-roundtree/)**, **[Taylor Pennington, MS, T-LPA](/about/clinicians/taylor-pennington/)**, and **[Danielle Morgan, LCSW](/about/clinicians/danielle-morgan/)** for older teens ages 15+. Ethan's strongest clinical fit is ages 7–16, with play-informed, CBT, and ACT-based approaches for children with ADHD, autism, anxiety, and school-related challenges. Tiffany specializes in adolescent therapy and parenting support. Taylor provides relational-cultural therapy for children and adolescents ages 5–16, under Dr. Heather Cornett's supervision. Danielle's older-teen work centers on neurodivergence, identity, self-advocacy, emotional health, and practical support without requiring masking.
+Child and adolescent therapy at Twilight is provided by **[Ethan Puckett, Psy.D.](/about/clinicians/ethan-puckett/)**, **[Tiffany Roundtree, MA.Ed](/about/clinicians/tiffany-roundtree/)**, and **[Danielle Morgan, LCSW](/about/clinicians/danielle-morgan/)** for older teens ages 15+. Ethan's strongest clinical fit is ages 7–16, with play-informed, CBT, and ACT-based approaches for children with ADHD, autism, anxiety, and school-related challenges. Tiffany specializes in adolescent therapy and parenting support. Danielle's older-teen work centers on neurodivergence, identity, self-advocacy, emotional health, and practical support without requiring masking.
 
 Our dedicated [child and teen therapy page](/services/therapy/child-and-teen-therapy/) covers the specifics in more depth.
 
@@ -72,7 +72,7 @@ Several Twilight therapists work primarily or exclusively with adults:
 
 - **[Jonica Davis, Psy.D.](/about/clinicians/jonica-davis/)** — psychodynamic and neurodiverse-affirming therapy for individuals and couples
 - **[Emeli Evans, MS](/about/clinicians/emeli-evans/)** — therapy for autistic, ADHD, and AuDHD adults, with particular expertise in high-masking presentations, PDA, and identity work; also offers **intimacy therapy**
-- **[Michael Burns, PhD](/about/clinicians/michael-burns/)** — ADHD and autism support for adults alongside assessment services; **dual-licensed in Kentucky and Tennessee**
+- **[Michael Burns, PhD](/about/clinicians/michael-burns/)** — substance use, trauma, and domestic violence therapy; **dual-licensed in Kentucky and Tennessee**
 - **[Danielle Morgan, LCSW](/about/clinicians/danielle-morgan/)** — neuro-affirming individual therapy for adults of all ages, with emphasis on ADHD, autism, identity, self-advocacy, emotional health, and practical goals
 - **[Tiffany Roundtree, MA.Ed](/about/clinicians/tiffany-roundtree/)** — adolescent and adult therapy focused on anxiety disorders and parenting support
 - **[Elise Van Meter, MA, T-LPA](/about/clinicians/elise-vanmeter/)** — evidence-based CBT for adolescents and adults experiencing anxiety, depression, trauma, and neurodivergent support

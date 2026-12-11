@@ -8,7 +8,7 @@ tags: ["team", "therapy", "lgbtqia", "neuro-affirming", "adolescent-therapy", "c
 draft: false
 ---
 
-We are delighted to welcome **Danielle Morgan, MSW, LCSW** to the Twilight Psychology team. Danielle is a Licensed Clinical Social Worker providing neuro-affirming individual therapy for older teens ages 15+ and adults in Lexington, KY, along with couples counseling for adults. She is now accepting new clients.
+We are delighted to welcome **Danielle Morgan, MSW, LCSW** to the Twilight Psychology team. Danielle is a Licensed Clinical Social Worker providing neuro-affirming individual therapy for older teens ages 15+ and adults in Lexington, KY, along with couples counseling for adults. Individual therapy has a three-week wait for new clients, and self-pay couples counseling has immediate openings.
 
 ## About Danielle
 
@@ -36,7 +36,7 @@ Danielle works with **older teens ages 15 to 18, adults of all ages, and adult c
 
 ## Couples Counseling
 
-Danielle offers **couples counseling for adults** with a focus on communication, intimacy, and conflict resolution. Couples sessions are available on a **self-pay basis**. Older teen and adult individual therapy accepts insurance as well as self-pay.
+Danielle offers **couples counseling for adults** with a focus on communication, intimacy, and conflict resolution. Couples sessions are available on a **self-pay basis with immediate openings**. Older teen and adult individual therapy accepts insurance as well as self-pay, with a three-week wait for new clients.
 
 ## Insurance and Fees
 
@@ -44,7 +44,7 @@ For individual therapy, Danielle accepts Medicaid and several commercial insuran
 
 ## Schedule with Danielle
 
-Danielle is now accepting new clients for older teen and adult individual therapy, as well as adult couples counseling. To request an intake appointment, use our scheduling widget or contact our office directly.
+Danielle has a three-week wait for new older teen and adult individual therapy clients and immediate openings for self-pay adult couples counseling. To request an intake appointment, use our scheduling widget or contact our office directly.
 
 We are so glad to have Danielle on our team and look forward to the thoughtful, affirming care she will bring to our community.
 

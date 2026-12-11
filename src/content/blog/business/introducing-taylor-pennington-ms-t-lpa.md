@@ -11,9 +11,9 @@ draft: false
 
 We are pleased to have **Taylor Pennington** on the team at Twilight Psychology. Taylor provides **psychological and psychoeducational evaluations for clients of all ages**.
 
-Taylor holds a master's degree in counseling psychology from the University of Louisville and brings experience in school-based therapy and specialized outpatient services for youth with autism, ADHD, and cognitive delays.
+Taylor holds a master's degree in counseling psychology from the University of Louisville and brings experience in school-based mental health services and specialized outpatient support for youth with autism, ADHD, and cognitive delays.
 
-Taylor provides psychological and psychoeducational testing, including evaluations for intellectual disability, autism spectrum disorder, and ADHD, for children, adolescents, adults, and older adults. Taylor also offers relational-cultural therapy for clients aged 5–16. Taylor is passionate about supporting clients and families after a neurodivergent diagnosis and translating assessment findings into practical recommendations.
+Taylor provides psychological and psychoeducational testing, including evaluations for intellectual disability, autism spectrum disorder, and ADHD, for children, adolescents, adults, and older adults. Taylor is passionate about supporting clients and families after a neurodivergent diagnosis and translating assessment findings into practical recommendations.
 
 Taylor's availability:
 
@@ -29,7 +29,6 @@ To learn more about Taylor's services or to request an appointment, visit Taylor
 
 - [Taylor Pennington's clinician profile](/about/clinicians/taylor-pennington) — Full bio, services, and current availability
 - [Child Psychological Evaluations in Kentucky](/blog/clinical/child-psychological-evaluations-lexington-ky) — How Twilight approaches evaluations for children ages 2+
-- [Child and Teen Therapy](/services/therapy/child-and-teen-therapy) — Therapy options and when to combine evaluation with therapy
 - [Psychological Evaluations](/services/psychological-evaluations) — Full evaluation services overview at Twilight
 - [New Client Guide](/resources/new-client) — What to expect during intake and the evaluation process
 

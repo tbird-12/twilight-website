@@ -149,7 +149,8 @@ export const clinicianProfiles: ClinicianProfile[] = [
       description:
         "Dr. Cornett provides evaluations for ages 2 and up in Lexington, KY and nationwide for adults via PSYPACT telehealth authority (40+ states).",
       items: [
-        { label: "Evaluations", value: "Accepting New Clients" },
+        { label: "Self-Pay Evaluations", value: "3 weeks" },
+        { label: "Insurance Evaluations", value: "24 weeks" },
         { label: "Individual Therapy", value: "Waitlist Only", subdued: true },
       ],
       ctaLabel: "Schedule an Intake",
@@ -200,6 +201,20 @@ export const clinicianProfiles: ClinicianProfile[] = [
         variant: "accent",
       },
     ],
+    primaryPanel: {
+      eyebrow: "Availability",
+      title: "Therapy: 20 Weeks",
+      description:
+        "Emeli offers neuro-affirming therapy and assessment services for neurodivergent teens and adults in Kentucky.",
+      items: [
+        { label: "Therapy", value: "20 weeks" },
+        { label: "Self-Pay Testing", value: "4 weeks" },
+        { label: "Insurance Testing", value: "20 weeks" },
+      ],
+      ctaLabel: "Schedule an Intake",
+      ctaHref: WIDGET_LINK,
+      variant: "surface",
+    },
     secondaryPanel: {
       eyebrow: "From the Blog",
       title: "Autism Evaluation in Lexington, KY",
@@ -315,7 +330,9 @@ export const clinicianProfiles: ClinicianProfile[] = [
     ],
     primaryPanel: {
       eyebrow: "Availability",
-      title: "Short Wait Times for Therapy Appointments",
+      title: "Therapy: 3 Weeks",
+      description:
+        "Tiffany is accepting new therapy clients after a 3-week wait.",
       ctaLabel: "Request Appointment",
       ctaHref: requestAppointmentPhoneHref,
       variant: "surface",
@@ -403,16 +420,16 @@ export const clinicianProfiles: ClinicianProfile[] = [
     ],
     primaryPanel: {
       eyebrow: "Availability",
-      title: "Self-Pay Evaluations: About 3 Weeks · Therapy: 8 Weeks",
+      title: "Self-Pay Evaluations: 3 Weeks · Therapy: 8 Weeks",
       description:
         "Ethan offers neuro-affirming therapy for ages 3 to 18, with ideal fit for ages 7 to 16, plus in-person and virtual therapy sessions for older teens and testing services in Kentucky.",
       items: [
         { label: "Therapy", value: "8 weeks" },
-        { label: "Self-Pay Evaluations", value: "About 3 weeks" },
+        { label: "Self-Pay Evaluations", value: "3 weeks" },
         { label: "Older Teen Therapy", value: "In person and virtual" },
       ],
       note:
-        "Self-pay evaluations typically start in about 3 weeks. Ethan's therapy waitlist is approximately 8 weeks.",
+        "Self-pay evaluations start in 3 weeks. Ethan's therapy waitlist is 8 weeks.",
       ctaLabel: "Schedule an Intake",
       ctaHref: WIDGET_LINK,
       variant: "surface",
@@ -501,10 +518,10 @@ export const clinicianProfiles: ClinicianProfile[] = [
     ],
     primaryPanel: {
       eyebrow: "Availability",
-      title: "Now Accepting New Clients",
+      title: "Immediate Therapy Openings",
       description:
         "Michael offers individual therapy in Kentucky and Tennessee, including telehealth across both states, with availability for new clients.",
-      items: [{ label: "Individual Therapy", value: "Available" }],
+      items: [{ label: "Individual Therapy", value: "Immediate openings" }],
       ctaLabel: "Request Appointment",
       ctaHref: requestAppointmentPhoneHref,
       variant: "surface",
@@ -520,7 +537,7 @@ export const clinicianProfiles: ClinicianProfile[] = [
     headingPrimary: "Taylor",
     headingAccent: "Pennington, MS, T-LPA",
     intro:
-      "I provide neuro-affirming psychological evaluations for all ages and relational-cultural therapy for children and adolescents.",
+      "I provide neuro-affirming psychological evaluations for all ages.",
     specialties: [
       "Psychological & Psychoeducational Testing",
       "Autism, ADHD, & Intellectual Disability Evaluations",
@@ -532,14 +549,14 @@ export const clinicianProfiles: ClinicianProfile[] = [
         title: "Accurate assessment, practical recommendations.",
         paragraphs: [
           "My name is Taylor Pennington. I hold a master’s degree in counseling psychology from the University of Louisville and am a temporarily Licensed Psychological Associate practicing under the supervision of Dr. Heather Cornett.",
-          "My experience includes school-based therapy for middle and high school students and outpatient work providing weekly therapy for individuals with autism, ADHD, and cognitive delays. I have completed evaluations for intellectual disability, autism spectrum disorder, and ADHD.",
+          "My experience includes school-based mental health services for middle and high school students and outpatient support for individuals with autism, ADHD, and cognitive delays. I have completed evaluations for intellectual disability, autism spectrum disorder, and ADHD.",
           "I aim to provide accurate assessments across the lifespan that open doors to new opportunities and resources. I am passionate about supporting clients and families after a neurodivergent diagnosis and translating findings into practical recommendations.",
         ],
       },
       {
         type: "paragraphs",
         paragraphs: [
-          "I offer psychological and psychoeducational evaluations for clients of all ages to help individuals, families, schools, and care teams better understand learning, attention, autism, or emotional-behavioral functioning. My therapy services remain focused on children and adolescents aged 5 to 16, using a relational-cultural therapeutic approach that values the therapeutic relationship and family collaboration.",
+          "I offer psychological and psychoeducational evaluations for clients of all ages to help individuals, families, schools, and care teams better understand learning, attention, autism, or emotional-behavioral functioning.",
         ],
       },
     ],
@@ -563,7 +580,7 @@ export const clinicianProfiles: ClinicianProfile[] = [
         title: "Ideal Client",
         variant: "surface-2",
         body: [
-          "Clients of all ages seeking psychological or psychoeducational evaluation, plus children and adolescents aged 5 to 16 seeking therapy. I also support families navigating neurodivergent diagnoses and school teams seeking clear, actionable recommendations.",
+          "Clients of all ages seeking psychological or psychoeducational evaluation. I also support families navigating neurodivergent diagnoses and school teams seeking clear, actionable recommendations.",
         ],
       },
       {
@@ -581,11 +598,11 @@ export const clinicianProfiles: ClinicianProfile[] = [
     ],
     primaryPanel: {
       eyebrow: "Services",
-      title: "Assessment & Therapy Services",
+      title: "Assessment Availability",
       description:
-        "Psychological and psychoeducational evaluations for all ages, with family- and school-facing recommendations, plus relational-cultural therapy for children and adolescents ages 5 to 16.",
+        "Psychological and psychoeducational evaluations for all ages, with family- and school-facing recommendations.",
       items: [
-        { label: "Insurance Assessments", value: "3 months" },
+        { label: "Insurance Assessments", value: "20 weeks" },
         { label: "Self-Pay Assessments", value: "3 weeks" },
       ],
       ctaLabel: "Request Appointment",
@@ -674,13 +691,13 @@ export const clinicianProfiles: ClinicianProfile[] = [
     ],
     primaryPanel: {
       eyebrow: "Availability",
-      title: "Therapy: ~6 Weeks · Self-Pay Testing: 3 Weeks",
+      title: "Therapy: 6 Weeks · Self-Pay Testing: 3 Weeks",
       description:
         "Elise offers therapy for adolescents and adults and psychological assessments for neurodivergent adults in Kentucky.",
       items: [
         { label: "Therapy", value: "6 weeks" },
         { label: "Self-Pay Testing", value: "3 weeks" },
-        { label: "Insurance Testing", value: "4 months" },
+        { label: "Insurance Testing", value: "16 weeks" },
       ],
       note:
         "Testing availability varies by insurance status. Contact our intake team to confirm therapy openings.",
@@ -702,7 +719,7 @@ export const clinicianProfiles: ClinicianProfile[] = [
     slug: "sher-glaser",
     pageTitle: "Sher Glaser, PMHNP-BC | Medication Management — KY",
     pageDescription:
-      "Sher Glaser, PMHNP-BC brings 25 years of nursing experience to Twilight Psychology — now accepting Medicare and self-pay clients in Kentucky",
+      "Request medication management with Sher Glaser, PMHNP-BC in Kentucky. She accepts Traditional Medicaid, Aetna, Cigna, Medicare, and self-pay clients.",
     jobTitle: "Psychiatric Mental Health Nurse Practitioner",
     badge: "Psychiatric Nurse Practitioner",
     headingPrimary: "Sher Glaser,",
@@ -792,7 +809,7 @@ export const clinicianProfiles: ClinicianProfile[] = [
       eyebrow: "Availability",
       title: "Immediate Openings",
       description:
-        "Sher is currently accepting new Medicare and self-pay medication management clients in Kentucky, with immediate openings available.",
+        "Sher is accepting new medication management clients in Kentucky with Traditional Medicaid, Aetna commercial, Cigna commercial, or Medicare, plus self-pay clients.",
       ctaLabel: "Request Appointment",
       ctaHref: requestAppointmentPhoneHref,
       variant: "surface",
@@ -887,9 +904,9 @@ export const clinicianProfiles: ClinicianProfile[] = [
     ],
     primaryPanel: {
       eyebrow: "Availability",
-      title: "Now Accepting New Clients",
+      title: "Immediate Openings",
       description:
-        "Charlette is now accepting medication management clients in Kentucky for ages 3 and up, beginning January 2027. Contact the office to confirm insurance participation and schedule your intake.",
+        "Charlette has immediate medication management openings in Kentucky for ages 3 and up, beginning January 2027. Contact the office to confirm insurance participation and schedule your intake.",
       items: [
         { label: "Care", value: "Medication management · Ages 3+" },
         { label: "Start date", value: "January 2027" },
@@ -974,12 +991,12 @@ export const clinicianProfiles: ClinicianProfile[] = [
       },
     ],
     primaryPanel: {
-      title: "Now Accepting New Clients",
+      title: "Individual Therapy & Couples Availability",
       description:
-        "Danielle offers neuro-affirming individual therapy for older teens ages 15+ and adults in Lexington, KY, plus adult couples counseling. Couples counseling is self-pay.",
+        "Danielle offers neuro-affirming individual therapy for older teens ages 15+ and adults in Lexington, KY, plus self-pay couples counseling for adults.",
       items: [
-        { label: "Older Teen & Adult Therapy", value: "Now accepting new clients" },
-        { label: "Couples Counseling", value: "Self-pay · Now accepting clients" },
+        { label: "Older Teen & Adult Therapy", value: "3 weeks" },
+        { label: "Couples Counseling", value: "Immediate openings · Self-pay" },
       ],
       ctaLabel: "Schedule an Intake",
       ctaHref: WIDGET_LINK,
@@ -1094,9 +1111,9 @@ export const clinicianProfiles: ClinicianProfile[] = [
     ],
     primaryPanel: {
       eyebrow: "Availability",
-      title: "Now Accepting New Clients",
+      title: "Immediate Openings",
       description:
-        "Terrill is now accepting new clients for psychiatric evaluations and medication management, beginning February 2027. Contact our office to get on the schedule.",
+        "Terrill has immediate openings for psychiatric evaluations and medication management, beginning February 2027. Contact our office to get on the schedule.",
       items: [
         { label: "Service", value: "Psychiatric evaluations & medication management" },
         { label: "Ages served", value: "Late teens & adults" },

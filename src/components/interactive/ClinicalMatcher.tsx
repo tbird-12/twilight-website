@@ -48,6 +48,7 @@ const WAIT_LABELS: Record<string, string> = {
   therapy: "Therapy",
   testing_insurance: "Testing (insurance)",
   testing_out_of_pocket: "Testing (self-pay)",
+  couples: "Couples counseling",
   medication_management: "Medication Mgmt",
 };
 

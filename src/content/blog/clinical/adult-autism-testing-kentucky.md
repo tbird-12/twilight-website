@@ -58,7 +58,6 @@ Adults seeking autism testing at Twilight Psychology often start by reviewing th
 
 - **[Heather Cornett, PhD](/about/clinicians/heather-cornett)** — complex and high-masking autism evaluations, including PSYPACT telehealth
 - **[Emeli Evans, MS](/about/clinicians/emeli-evans)** — AuDHD identity, PDA, and high-masking adult presentations
-- **[Michael Burns, PhD](/about/clinicians/michael-burns)** — adult autism and ADHD evaluations in Kentucky and Tennessee
 - **[Jonica Davis, Psy.D.](/about/clinicians/jonica-davis)** — neurodiverse-affirming autism and ADHD evaluations
 - **[Elise Van Meter, MA, T-LPA](/about/clinicians/elise-vanmeter)** — comprehensive psychological assessments for neurodivergent adults including autism and ADHD
 

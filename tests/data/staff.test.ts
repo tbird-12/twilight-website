@@ -56,6 +56,10 @@ describe("staff provider data", () => {
     const burns = providers.find((p) => p.slug === "michael-burns");
     expect(burns).toBeDefined();
     expect(burns!.states_served).toContain("Tennessee");
+    expect(burns!.service_categories).toEqual(["Therapy"]);
+    expect(burns!.services_offered).toEqual(["Therapy"]);
+    expect(burns!.wait_times.testing_insurance).toBeUndefined();
+    expect(burns!.wait_times.testing_out_of_pocket).toBeUndefined();
   });
 
   it("Glaser has immediate openings for medication management", () => {
@@ -66,6 +70,12 @@ describe("staff provider data", () => {
     expect(glaser!.availability_note).toBe("Immediate openings");
     expect(glaser!.availability_status).toBe("open");
     expect(glaser!.out_of_pocket_rates.medication_followup).toBe("$150");
+    expect(glaser!.ins).toEqual([
+      "Traditional Medicaid",
+      "Aetna Commercial",
+      "Cigna Commercial",
+      "Medicare",
+    ]);
   });
 
   it("Verkamp provides virtual medication management in Kentucky", () => {
@@ -74,8 +84,8 @@ describe("staff provider data", () => {
     expect(verkamp).toBeDefined();
     expect(verkamp!.states_served).toEqual(["Kentucky"]);
     expect(verkamp!.services_offered).toContain("Virtual Medication Management");
-    expect(verkamp!.wait_times.medication_management).toBe("Accepting new clients");
-    expect(verkamp!.availability_note).toBe("Now accepting new clients");
+    expect(verkamp!.wait_times.medication_management).toBe("Immediate openings");
+    expect(verkamp!.availability_note).toBe("Immediate openings");
     expect(verkamp!.availability_status).toBe("open");
     expect(verkamp!.age_groups).toContain("Child (3–11)");
   });
@@ -87,9 +97,11 @@ describe("staff provider data", () => {
     expect(morgan!.services_offered).toContain("Older Teen Individual Therapy (15+)");
     expect(morgan!.services_offered).toContain("Adult Individual Therapy");
     expect(morgan!.services_offered).toContain("Couples Counseling (self-pay)");
-    expect(morgan!.availability_note).toBe("Now accepting new clients");
-    expect(morgan!.wait_times.therapy).toBe("Now accepting new clients");
-    expect(morgan!.wait_times.couples).toBe("Now accepting new clients");
+    expect(morgan!.availability_note).toBe(
+      "Therapy: 3 weeks · Couples: Immediate openings (self-pay)",
+    );
+    expect(morgan!.wait_times.therapy).toBe("3 weeks");
+    expect(morgan!.wait_times.couples).toBe("Immediate openings (self-pay)");
     expect(morgan!.age_groups).toContain("Teen (12–17)");
     expect(morgan!.age_groups).toContain("Older Adult (65+)");
   });
@@ -99,9 +111,9 @@ describe("staff provider data", () => {
 
     expect(puckett).toBeDefined();
     expect(puckett!.wait_times.therapy).toBe("8 weeks");
-    expect(puckett!.wait_times.testing_out_of_pocket).toBe("About 3 weeks");
+    expect(puckett!.wait_times.testing_out_of_pocket).toBe("3 weeks");
     expect(puckett!.availability_note).toBe(
-      "Therapy: 8 weeks · Self-pay testing: about 3 weeks",
+      "Therapy: 8 weeks · Testing (self-pay): 3 weeks",
     );
   });
 
@@ -112,6 +124,9 @@ describe("staff provider data", () => {
     expect(pennington!.services_offered).toContain(
       "Psychological and Psychoeducational Testing (All Ages)",
     );
+    expect(pennington!.service_categories).toEqual(["Psychological Testing"]);
+    expect(pennington!.services_offered).not.toContain("Therapy (Ages 5-16)");
+    expect(pennington!.wait_times.therapy).toBeUndefined();
     expect(pennington!.age_groups).toEqual([
       "Child (3–11)",
       "Teen (12–17)",
@@ -127,6 +142,26 @@ describe("staff provider data", () => {
         expect(valid.has(cat)).toBe(true);
       }
     }
+  });
+
+  it("uses consistent waitlist time labels", () => {
+    const waitPattern = /^(?:\d+ weeks|Immediate openings(?: \(self-pay\))?)$/;
+
+    for (const provider of providers) {
+      for (const waitTime of Object.values(provider.wait_times)) {
+        expect(waitTime).toMatch(waitPattern);
+      }
+    }
+  });
+
+  it("lists updated wait times for Emeli, Heather, and Taylor", () => {
+    const heather = providers.find((provider) => provider.slug === "heather-cornett");
+    const emeli = providers.find((provider) => provider.slug === "emeli-evans");
+    const taylor = providers.find((provider) => provider.slug === "taylor-pennington");
+
+    expect(heather?.wait_times.testing_insurance).toBe("24 weeks");
+    expect(emeli?.wait_times.therapy).toBe("20 weeks");
+    expect(taylor?.wait_times.testing_insurance).toBe("20 weeks");
   });
 
   it("age_groups contain only valid values", () => {

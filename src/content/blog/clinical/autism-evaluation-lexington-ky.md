@@ -56,10 +56,9 @@ Autism evaluations at Twilight Psychology are offered by:
 
 - **[Heather Cornett, PhD](/about/clinicians/heather-cornett)** — founder and licensed psychologist; comprehensive autism evaluations including complex and high-masking presentations, starting from age 2; holds a **PSYPACT certificate** for telehealth autism evaluations in 40+ states nationwide
 - **[Emeli Evans, MS](/about/clinicians/emeli-evans)** — AuDHD identity, PDA profile, and high-masking support; neuro-affirming assessment with personal lived experience as an AuDHD clinician
-- **[Michael Burns, PhD](/about/clinicians/michael-burns)** — autism and ADHD evaluations; **dual-licensed in Kentucky and Tennessee**, available to clients in both states
 - **[Jonica Davis, Psy.D.](/about/clinicians/jonica-davis)** — neurodiverse-affirming autism and ADHD evaluations
 - **[Ethan Puckett, Psy.D.](/about/clinicians/ethan-puckett)** — autism testing for children and adolescents, with a strong fit for ages 7–16
-- **[Taylor Pennington, MS, T-LPA](/about/clinicians/taylor-pennington)** — provides autism and ADHD evaluations for all ages and therapy for children and adolescents ages 5–16
+- **[Taylor Pennington, MS, T-LPA](/about/clinicians/taylor-pennington)** — provides autism and ADHD evaluations for all ages
 
 ## PDA — a profile that is often missed
 

@@ -66,7 +66,7 @@ Common Kentucky MCOs (examples):
 What this means for you at Twilight:
 
 - Each MCO has its own network and prior-authorization rules, even though the coverage is Medicaid-based.
-- Medicaid (including MCOs) often carries low or no copays and lower out-of-pocket responsibility than most commercial plans.
+- Medicaid clients have no copays for covered services.
 - Coverage still depends on the purpose of the service. Kentucky Medicaid generally covers **treatment-focused, medically necessary** testing, not every kind of evaluation a family, school, court, or agency might request.
 - Comprehensive testing often requires prior authorization plus documentation showing a specific clinical question and how the results will affect treatment or care planning.
 - School, court, disability or benefits, waiver-eligibility, and other documentation-only evaluations are usually not covered Medicaid services even when we accept the plan.
