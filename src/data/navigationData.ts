@@ -40,6 +40,7 @@ const providerMenuOrder = [
   "tiffany-roundtree",
   "taylor-pennington",
   "elise-vanmeter",
+  "terrill-thurman",
 ] as const;
 
 const providerMenuChildren: NavigationLinkItem[] = providerMenuOrder.map((slug) => {

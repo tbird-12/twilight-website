@@ -994,6 +994,127 @@ export const clinicianProfiles: ClinicianProfile[] = [
       variant: "surface",
     },
   },
+  {
+    slug: "terrill-thurman",
+    pageTitle: "Terrill Thurman, PMHNP-BC | Psychiatric Care — KY",
+    pageDescription:
+      "Terrill Thurman, PMHNP-BC brings 18 years of clinical experience to psychiatric evaluations and medication management for teens and adults in Lexington, KY.",
+    jobTitle: "Psychiatric Mental Health Nurse Practitioner",
+    badge: "Psychiatric Nurse Practitioner",
+    headingPrimary: "Terrill Thurman,",
+    headingAccent: "MSN, APRN, PMHNP-BC",
+    intro:
+      "Board-certified psychiatric nurse practitioner with 18 years of clinical experience, specializing in psychiatric evaluations and medication management for late adolescents and adults, with a focus on ADHD, anxiety, and depression.",
+    specialties: [
+      "Psychiatric Evaluations",
+      "Medication Management",
+      "ADHD",
+      "Anxiety & Depression",
+      "Neurodiversity-Affirming Care",
+      "LGBTQ+ Affirming Care",
+    ],
+    contentBlocks: [
+      {
+        type: "paragraphs",
+        title: "Care that fits your everyday life.",
+        paragraphs: [
+          "I'm a board-certified psychiatric mental health nurse practitioner with 18 years of clinical experience. Working in settings from critical care to outpatient psychiatry taught me to listen closely, work through complex medical problems, and pay attention to what's happening in a patient's life outside the exam room. That experience helps me ask better questions and build treatment plans that fit what people are actually dealing with.",
+          "When you tell me you're keeping up at work or school, I also want to know what it takes to get through the day and how much energy you have left when you get home. That helps us figure out what you want treatment to make easier — whether that's getting started on tasks, quieting worries enough to sleep, or having more energy for the people and things you care about.",
+          "My approach is down-to-earth, neurodiversity-affirming, and LGBTQ+ affirming. We'll talk through your options, what side effects to watch for, and how we'll decide together if the plan is helping. I want you to feel comfortable telling me when something isn't working — including when a plan sounds good in the office but doesn't fit your life.",
+        ],
+      },
+      {
+        type: "quote",
+        quote:
+          "I want you to feel comfortable telling me when something isn't working — including when a plan sounds good in the office but doesn't fit your life.",
+        variant: "soft",
+      },
+    ],
+    detailCards: [
+      {
+        title: "Education & Credentials",
+        eyebrow: "Background",
+        variant: "soft",
+        items: [
+          {
+            title: "Master of Science in Nursing, PMHNP",
+            subtitle: "Northern Kentucky University · 2025",
+          },
+          {
+            title: "Bachelor of Science in Nursing",
+            subtitle: "Northern Kentucky University · 2023",
+          },
+          {
+            title: "Associate of Science in Nursing",
+            subtitle: "Kentucky State University · 2019",
+          },
+          {
+            title: "Licensure & Certification",
+            subtitle: "PMHNP-BC (ANCC); Kentucky APRN-CNP; active DEA registration",
+          },
+        ],
+      },
+      {
+        title: "Clinical Focus",
+        eyebrow: "Care approach",
+        variant: "soft",
+        items: [
+          {
+            title:
+              "Psychiatric evaluations and medication management for late adolescents and adults",
+          },
+          {
+            title:
+              "ADHD, anxiety, depression, and related mood disorders",
+          },
+          {
+            title:
+              "Neurodiversity-affirming and LGBTQ+ affirming psychiatric care",
+          },
+          {
+            title:
+              "Controlled-substance prescribing with KASPER review and appropriate monitoring",
+          },
+        ],
+      },
+      {
+        title: "Care Delivery",
+        variant: "surface-2",
+        body: [
+          "Terrill will provide psychiatric evaluations and medication management appointments for late adolescents and adults located in Kentucky. Contact our office for details on appointment format and availability as the February 2027 start date approaches.",
+        ],
+      },
+      {
+        title: "Safe Prescribing",
+        variant: "surface-2",
+        body: [
+          "At Twilight Psychology, we follow all Drug Enforcement Administration regulations and use Prescription Drug Monitoring Program (KASPER) checks to support safe, informed, individualized care.",
+        ],
+      },
+    ],
+    primaryPanel: {
+      eyebrow: "Availability",
+      title: "Tentative Start: February 2027",
+      description:
+        "Terrill is tentatively joining Twilight Psychology in February 2027 for psychiatric evaluations and medication management. Contact our office to get on the waitlist.",
+      items: [
+        { label: "Service", value: "Psychiatric evaluations & medication management" },
+        { label: "Ages served", value: "Late teens & adults" },
+        { label: "Start date", value: "February 2027 (tentative)" },
+      ],
+      ctaLabel: "Get on the Waitlist",
+      ctaHref: WIDGET_LINK,
+      variant: "surface",
+    },
+    secondaryPanel: {
+      title: "First Time Here?",
+      description:
+        "Learn about our intake process and what to expect as a new client at Twilight Psychology.",
+      ctaLabel: "New Client Guide",
+      ctaHref: "/resources/new-client",
+      variant: "surface",
+    },
+  },
 ];
 
 export function getClinicianPageData(slug: string): ClinicianPageData | undefined {

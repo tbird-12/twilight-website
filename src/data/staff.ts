@@ -11,6 +11,7 @@ import michaelBurnsImg from '../assets/images/staff/michael-burns.jpg';
 import ethanPuckettImg from '../assets/images/staff/ethan-puckett.png';
 import taylorPenningtonImg from '../assets/images/staff/taylor-pennington.png';
 import eliseVanMeterImg from '../assets/images/staff/elise-vanmeter.jpeg';
+import terrillThurmanImg from '../assets/images/staff/terrill-thurman.jpg';
 
 import ashleyPerkinsImg from '../assets/images/staff/ashley-perkins.jpeg';
 import sherGlaserImg from '../assets/images/staff/sher-glaser.png';
@@ -256,6 +257,24 @@ export const providers: Provider[] = [
     wait_times: { testing_insurance: '3 months', testing_out_of_pocket: '3 weeks', therapy: 'Contact for availability' },
     age_groups: ['Child (3–11)', 'Teen (12–17)', 'Adult (18–64)', 'Older Adult (65+)'],
     availability_note: 'Testing self-pay: 3 weeks',
+    availability_status: 'waitlist',
+    contact_url: 'https://twilightpsychology.clientsecure.me/contact-widget',
+  },
+  {
+    name: 'Terrill Thurman',
+    slug: 'terrill-thurman',
+    spec: 'Medication Management · Late Teens & Adults',
+    image: terrillThurmanImg,
+    name_with_education: 'Terrill Thurman, MSN',
+    credential: 'APRN, PMHNP-BC',
+    service_categories: ['Medication Management'],
+    services_offered: ['Psychiatric Evaluations', 'Medication Management', 'ADHD', 'Anxiety', 'Depression'],
+    out_of_pocket_rates: { medication_intake: SELF_PAY_RATES.intake, medication_followup: SELF_PAY_RATES.mm_followup },
+    states_served: ['Kentucky'],
+    ins: ['Insurance participation pending verification'],
+    wait_times: { medication_management: 'Tentative start Feb 2027' },
+    age_groups: ['Teen (12–17)', 'Adult (18–64)', 'Older Adult (65+)'],
+    availability_note: 'Tentative start February 2027',
     availability_status: 'waitlist',
     contact_url: 'https://twilightpsychology.clientsecure.me/contact-widget',
   },
