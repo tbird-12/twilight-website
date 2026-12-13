@@ -91,7 +91,7 @@
   --theme-site-ann: #e8e3ed;
   --theme-cta: #67528a;
   --theme-cta-fg: #ffffff;
-  --theme-icon: #4f7f75;
+  --theme-icon: var(--theme-cta);
   --theme-button-border: #c8c2cf;
 
   --theme-surface: #fffefa;
