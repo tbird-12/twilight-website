@@ -44,21 +44,9 @@ Keep pediatric evaluation, pediatric therapy, and pediatric medication managemen
 
 ---
 
-## Priority 0 — Redirects (Complete Before Any Content Work)
+## Priority 0 — Redirects and Canonical Guardrails
 
-These are single-hop 301 redirects. Add all entries to `public/_redirects`. Every old URL that still appears in Search Console impressions costs equity when it points nowhere or resolves to the wrong page.
-
-### 4 Cannibalizing Local Blog Posts
-These posts are actively outranking or competing with their matching service pages. Merge any locally unique copy onto the service/specialty page, then redirect.
-
-| From (blog post) | To (owner page) | Competing query |
-|---|---|---|
-| `/blog/clinical/adhd-testing-lexington-ky/` | `/services/adhd-testing/` | adhd testing lexington ky (pos 14.8 blog vs 22.0 service) |
-| `/blog/clinical/autism-evaluation-lexington-ky/` | `/services/autism-testing/` | autism evaluation lexington ky (pos 17.6 blog vs 2.4 service) |
-| `/blog/clinical/dyslexia-learning-disability-testing-lexington-ky/` | `/specialties/dyslexia-testing/` | dyslexia testing lexington ky (pos 15.8 blog vs 6.0 service) |
-| `/blog/clinical/couples-counseling-lexington-ky/` | `/services/therapy/couples-counseling/` | couples counseling lexington ky (pos 10.9 blog vs 22.5 service) |
-
-Also redirect the non-trailing-slash duplicate: `/blog/clinical/couples-counseling-lexington-ky` (no slash) → `/services/therapy/couples-counseling/`.
+Keep legacy redirects in `public/_redirects` active even after impressions decline. Any newly retired URL must use a single-hop 301 directly to its final canonical page; do not replace one with a redirect chain or an in-page redirect.
 
 ### Old Site URLs Still Generating Impressions (Year Data)
 These are legacy URLs from prior site structures. They still draw Search Console impressions — that equity should flow to the correct canonical pages.
@@ -71,14 +59,8 @@ These are legacy URLs from prior site structures. They still draw Search Console
 | `/client-resources/location` | `/about/locations/` | 1,256 imp, 5 clk |
 | `/client-resources/online-testing-and-insurance-faq` | `/resources/faq/` | 427 imp |
 | `/about/mission-vision-values` | `/about/` | 1,667 imp, 10 clk |
-| `/catalog/` | `/resources/` | 1,932 imp, 10 clk |
-| `/catalog` (no slash) | `/resources/` | 28 imp |
-| `/about/twilight-psychology/` | `/about/` | 676 imp |
-| `/about/heather-cornett` | `/about/clinicians/heather-cornett/` | 813 imp, 7 clk |
 | `/about/staff/ashley-perkins/` | `/about/clinicians/` | 11 imp |
 | `/about/staff/samantha-rodarte/` | `/about/clinicians/` | 48 imp |
-| `/specialties/IEE/` (uppercase) | `/specialties/iee/` | 28 imp |
-| `/specialties/pda-profile/` | `/specialties/` | 4 imp |
 
 ### `/welcome` noindex + trailing-slash rule
 `/welcome` receives 377 clicks per year from paid/direct traffic. It **must** remain `robots="noindex, follow"` and must stay excluded from `sitemap-0.xml` via the filter in `astro.config.mjs`. Do not make it indexable.
@@ -173,10 +155,6 @@ Do not invest pre-launch copywriting effort on multiple standalone thin pages �
 
 | Query | Intended owner | Competing page | Month status |
 |---|---|---|---|
-| `adhd testing lexington ky` | `/services/adhd-testing/` (pos 22.0) | `/blog/clinical/adhd-testing-lexington-ky/` (pos 14.8) | ⚠️ redirect needed |
-| `autism evaluation lexington ky` | `/services/autism-testing/` (pos 2.4) | `/blog/clinical/autism-evaluation-lexington-ky/` (pos 17.6) | ⚠️ redirect needed |
-| `dyslexia testing lexington ky` | `/specialties/dyslexia-testing/` (pos 6.0) | `/blog/clinical/dyslexia-learning-disability-testing-lexington-ky/` (pos 15.8) | ⚠️ redirect needed |
-| `couples counseling lexington ky` | `/services/therapy/couples-counseling/` (pos 22.5) | `/blog/clinical/couples-counseling-lexington-ky/` (pos 10.9) | ⚠️ redirect needed |
 | `adhd testing lexington ky` | `/services/adhd-testing/` | `/` (pos 5.7) | ✅ homepage signal to protect |
 | `pda profile` | `/blog/clinical/what-is-pda-profile/` (pos 9.9) | Do NOT add `/specialties/pda-evaluations/` | ✅ no split |
 
