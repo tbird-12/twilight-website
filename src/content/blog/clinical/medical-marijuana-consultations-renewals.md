@@ -134,6 +134,6 @@ If you have questions about eligibility, scheduling, or what to expect during yo
 ## Related Resources
 
 - [Medication Management](/services/medication-management) — Learn about our comprehensive psychiatric medication management services
-- [Nicola Allen, MSN (PMHNP)](/about/clinicians/nicola-allen) — View Nicola's full provider profile and services
+- [Medication Management Clinicians](/about/clinicians/clinicians-lex-ky?service=medication-management) — Review current psychiatric providers and services
 - [New Client Guide](/resources/new-client) — Step-by-step instructions for scheduling your first visit
 - [Frequently Asked Questions](/resources/faq) — Common questions about our services and policies

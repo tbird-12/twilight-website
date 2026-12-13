@@ -99,5 +99,5 @@ If you are unsure whether you need a psychological evaluation, psychoeducational
 - [Psychological Evaluations](/services/psychological-evaluations) — comprehensive evaluation services at Twilight
 - [Psychoeducational Evaluations](/specialties/psychoeducational-evaluations) — learning and academic testing
 - [Dyslexia Testing](/specialties/dyslexia-testing) — reading and learning disability evaluations
-- [ADHD Testing in Lexington, KY](/blog/clinical/adhd-testing-lexington-ky) — ADHD evaluation for children and adults
+- [ADHD Testing](/services/adhd-testing) — ADHD evaluation for children and adults
 - [Waitlist Times](/resources/waitlist-times) — current scheduling availability

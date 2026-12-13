@@ -108,7 +108,7 @@ If your main question is whether your child is old enough, whether insurance may
 ## Related resources
 
 - [Psychological Evaluations](/services/psychological-evaluations) — Overview of broader diagnostic evaluation services
-- [ADHD Testing in Lexington, KY](/blog/clinical/adhd-testing-lexington-ky) — What a comprehensive ADHD evaluation covers, from intake through feedback
-- [Autism Evaluation in Lexington, KY](/blog/clinical/autism-evaluation-lexington-ky) — What autism evaluation involves, including high-masking and AuDHD presentations
+- [ADHD Testing](/services/adhd-testing) — What a comprehensive ADHD evaluation covers, from intake through feedback
+- [Autism Testing](/services/autism-testing) — What autism evaluation involves, including high-masking and AuDHD presentations
 - [Telehealth Services](/services/telehealth) — How telehealth works at Twilight and which states are served
 - [Waitlist Times](/resources/waitlist-times) — Current scheduling information

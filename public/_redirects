@@ -23,15 +23,25 @@
 /about/staff/samantha-rodarte/  /about/clinicians/clinicians-lex-ky/   301
 
 # ── Legacy /specialities/ (misspelled) → /specialties/ ──────────────────────
-/specialities                              /specialties                              301
-/specialities/adoption-evaluations         /specialties/adoption-evaluations         301
-/specialities/benefits-evaluations         /specialties/benefits-evaluations         301
-/specialities/dyslexia-testing             /specialties/dyslexia-testing             301
-/specialities/esa-evaluations              /specialties/esa-evaluations              301
-/specialities/guardianship-evaluations     /specialties/guardianship-evaluations     301
-/specialities/iee                          /specialties/iee                          301
-/specialities/pda-profile                  /specialties/pda-profile                  301
-/specialities/psychoeducational-evaluations /specialties/psychoeducational-evaluations 301
+/specialities                              /specialties                                       301
+/specialities/adoption-evaluations         /specialties/documentation-evaluations/#adoption   301
+/specialities/benefits-evaluations         /specialties/documentation-evaluations/#benefits   301
+/specialities/dyslexia-testing             /specialties/dyslexia-testing                      301
+/specialities/esa-evaluations              /specialties/documentation-evaluations/#esa        301
+/specialities/guardianship-evaluations     /specialties/documentation-evaluations/#guardianship 301
+/specialities/iee                          /specialties/iee                                   301
+/specialities/pda-profile                  /specialties/pda-profile                           301
+/specialities/psychoeducational-evaluations /specialties/psychoeducational-evaluations        301
+
+# ── Consolidated documentation evaluations (thin pages removed) ──────────────
+/specialties/adoption-evaluations          /specialties/documentation-evaluations/#adoption      301
+/specialties/adoption-evaluations/         /specialties/documentation-evaluations/#adoption      301
+/specialties/benefits-evaluations          /specialties/documentation-evaluations/#benefits      301
+/specialties/benefits-evaluations/         /specialties/documentation-evaluations/#benefits      301
+/specialties/guardianship-evaluations      /specialties/documentation-evaluations/#guardianship  301
+/specialties/guardianship-evaluations/     /specialties/documentation-evaluations/#guardianship  301
+/specialties/esa-evaluations               /specialties/documentation-evaluations/#esa           301
+/specialties/esa-evaluations/              /specialties/documentation-evaluations/#esa           301
 
 # ── Legacy /client-resources/ ────────────────────────────────────────────────
 /client-resources/fees-and-insurance                /resources/fees    301
@@ -44,7 +54,7 @@
 /services/autism-therapy-ky            /services/therapy                   301
 /services/diagnostic-interviews-ky     /services/psychological-evaluations 301
 /services/intellectual-disabilities-ky /services/psychological-evaluations 301
-/services/notary-services             /specialties/adoption-evaluations   301
+/services/notary-services             /specialties/documentation-evaluations/#adoption   301
 
 # ── Cannibalizing blog posts → canonical service/specialty pages ─────────────
 # These posts outrank their own service pages for local queries; redirect both

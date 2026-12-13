@@ -28,22 +28,22 @@ const pathways = [
   },
   {
     tag: "ADHD & Autism",
-    title: "I need ADHD or autism diagnostic clarity",
-    desc: "Comprehensive evaluations for children, teens, and adults — including high-masking presentations and AuDHD. Insurance and Kentucky Medicaid accepted.",
+    title: "I need ADHD or Autism diagnostic clarity",
+    desc: "Comprehensive evaluations for children, teens, and adults, including high-masking presentations and AuDHD.",
     icon: "lucide:brain",
     link: "/services/psychological-evaluations/",
   },
   {
     tag: "Child & Teen",
     title: "I need help for my child or teen",
-    desc: "Evaluation, therapy, and medication support for children and teens — ADHD, autism, anxiety, school challenges, and behavioral concerns. Insurance accepted.",
+    desc: "Evaluation, therapy, and medication support for children and teens for ADHD, autism, anxiety, school challenges, and behavioral concerns. Insurance accepted.",
     icon: "lucide:baby",
     link: "/services/therapy/child-and-teen-therapy/",
   },
   {
     tag: "Therapy & Medication",
     title: "I need therapy or medication support",
-    desc: "Evidence-based, neuro-affirming therapy and psychiatric medication management for adults — virtual appointments available across Kentucky.",
+    desc: "Evidence-based, neuro-affirming therapy and psychiatric medication management for adults. Virtual appointments available across Kentucky.",
     icon: "lucide:heart-handshake",
     link: "/services/therapy/",
   },
@@ -53,14 +53,17 @@ const stats = [
   { label: "Evaluations", value: "2400+" },
   { label: "Years Experience", value: "8+" },
   { label: "Weeks Self-Pay Waitlist", value: String(SELF_PAY_WAITLIST_WEEKS) },
-  { label: "Days to Self-Pay Report", value: String(SELF_PAY_REPORT_TURNAROUND_DAYS) },
+  {
+    label: "Days to Self-Pay Report",
+    value: String(SELF_PAY_REPORT_TURNAROUND_DAYS),
+  },
 ];
 
 const services = [
   {
-    title: "Psychological Evaluations",
-    kicker: "ADHD · Autism · Personality ",
-    desc: `Specialty-depth evaluations for ADHD, autism, personality, and complex diagnostic questions — for children, teens, and adults. Self-pay reports typically delivered within ${SELF_PAY_REPORT_TURNAROUND_DAYS} days.`,
+    title: "High-Masking & Specialty Evaluations",
+    kicker: "Autism · ADHD · PDA-informed",
+    desc: `Specialty-depth evaluations for high-masking autism, ADHD, and PDA profiles that most practices refer out. Children, teens, and adults. Self-pay reports in ${SELF_PAY_REPORT_TURNAROUND_DAYS} days.`,
     icon: "lucide:brain",
     link: "/services/psychological-evaluations/",
     cardClass: "homepage-service-card--feature",
@@ -68,24 +71,26 @@ const services = [
   {
     title: "ADHD Testing & Evaluation",
     kicker: "All ages · Insurance + Medicaid",
-    desc: `Comprehensive ADHD evaluations in Lexington, KY — neuro-affirming, covering children, teens, and adults including high-masking presentations. Insurance and Kentucky Medicaid accepted. Self-pay reports in ${SELF_PAY_REPORT_TURNAROUND_DAYS} days.`,
+    desc: `Comprehensive ADHD evaluations — neuro-affirming, covering children, teens, and adults. Insurance and Kentucky Medicaid accepted. Self-pay reports in ${SELF_PAY_REPORT_TURNAROUND_DAYS} days.`,
     icon: "lucide:zap",
     link: "/services/adhd-testing/",
+    cardClass: "homepage-service-card--side",
   },
   {
     title: "Psychoeducational Evaluations",
     kicker: "IEP, 504 & school advocacy",
-    desc: "The comprehensive private evaluation most practices refer out, including IQ, achievement, and processing testing for learning differences, giftedness, and twice-exceptional profiles.",
+    desc: "Full psychoeducational battery — IQ, achievement, and processing scores that school teams need for IEP, 504, and accommodation decisions.",
     icon: "lucide:graduation-cap",
     link: "/specialties/psychoeducational-evaluations/",
-    cardClass: "homepage-service-card--tall",
+    cardClass: "homepage-service-card--side",
   },
   {
     title: "Child & Teen Therapy",
-    kicker: "Ages 3–18 · Insurance accepted",
-    desc: "Neuro-affirming therapy for children and teens in Lexington, KY — specialized for ADHD, autism, anxiety, school refusal, and behavioral challenges. Insurance and Kentucky Medicaid accepted.",
+    kicker: "Ages 3–18 · Insurance",
+    desc: "Neuro-affirming therapy for children and teens — ADHD, autism, anxiety, school refusal, and behavioral challenges. Insurance and Kentucky Medicaid accepted.",
     icon: "lucide:baby",
     link: "/services/therapy/child-and-teen-therapy/",
+    cardClass: "homepage-service-card--side",
   },
   {
     title: "Therapy",
@@ -93,6 +98,7 @@ const services = [
     desc: "Evidence-based, neuro-affirming therapy for ages 3–99 with broad insurance participation — often the natural next step after an evaluation.",
     icon: "lucide:heart-handshake",
     link: "/services/therapy/",
+    cardClass: "homepage-service-card--side",
   },
   {
     title: "Medication Management",
@@ -104,10 +110,9 @@ const services = [
   {
     title: "Group Therapy",
     kicker: "Adult & Teen Groups · In-Person",
-    desc: "Neuro-affirming group therapy in Lexington, adult skills group focused on parasocial relationships, and a teen social skills group built around D&D. Insurance accepted.",
+    desc: "Neuro-affirming group therapy in Lexington — adult skills group focused on parasocial relationships, and a teen social skills group built around D&D. Insurance accepted.",
     icon: "lucide:users",
     link: "/services/therapy/group-therapy/",
-    cardClass: "homepage-service-card--wide",
   },
   {
     title: "Couples Counseling",
@@ -162,7 +167,6 @@ const qualityCareItems = [
     link: "/services/therapy/after-evaluation/",
   },
 ];
-
 ---
 
 <Layout
@@ -176,9 +180,7 @@ const qualityCareItems = [
     >
       <div class="homepage-hero-atmosphere" aria-hidden="true"></div>
       <CelestialDivider type="noctilucent" />
-      <div
-        class="homepage-panel-inner homepage-hero-inner relative z-10 mx-auto max-w-6xl text-center px-4 sm:px-6"
-      >
+      <div class="homepage-panel-inner homepage-hero-inner relative z-10 mx-auto max-w-6xl text-center px-4 sm:px-6">
         <HeroSectionWrapper />
       </div>
     </section>
@@ -192,42 +194,40 @@ const qualityCareItems = [
         <header class="hp-section-header">
           <p class="hp-eyebrow">Find the Right Starting Point</p>
           <h2 id="pathway-heading" class="hp-heading font-serif font-black">
-            What brings you here?
+            Are you Looking for Services in Kentucky?
           </h2>
         </header>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          {
-            pathways.map((p) => (
-              <a
-                href={p.link}
-                aria-label={`${p.title} — explore ${p.tag} at Twilight Psychology`}
-                data-astro-prefetch="viewport"
-                class="group flex flex-col gap-3 p-7 bg-surface-soft hover:bg-surface-2/50 border border-border hover:border-cta/30 rounded-3xl transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2"
-              >
-                <div class="flex items-center gap-3 mb-1">
-                  <Icon
-                    name={p.icon}
-                    class="w-5 h-5 shrink-0"
-                    style="color: var(--color-icon);"
-                    aria-hidden="true"
-                  />
-                  <span class="text-[11px] font-black uppercase tracking-widest text-site-sub/80">
-                    {p.tag}
-                  </span>
-                </div>
-                <h3 class="font-serif text-lg font-black text-site-text tracking-tight group-hover:text-cta transition-colors">
-                  {p.title}
-                </h3>
-                <p class="text-sm text-site-sub leading-relaxed">{p.desc}</p>
-                <span
+          {pathways.map((p) => (
+            <a
+              href={p.link}
+              aria-label={`${p.title} — explore ${p.tag} at Twilight Psychology`}
+              data-astro-prefetch="viewport"
+              class="group flex flex-col gap-3 p-7 bg-surface-soft hover:bg-surface-2/50 border border-border hover:border-cta/30 rounded-3xl transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2"
+            >
+              <div class="flex items-center gap-3 mb-1">
+                <Icon
+                  name={p.icon}
+                  class="w-5 h-5 shrink-0"
+                  style="color: var(--color-icon);"
                   aria-hidden="true"
-                  class="mt-auto text-xs font-black uppercase tracking-widest text-cta/80 group-hover:text-cta transition-colors"
-                >
-                  Learn more →
+                />
+                <span class="text-[11px] font-black uppercase tracking-widest text-site-sub/80">
+                  {p.tag}
                 </span>
-              </a>
-            ))
-          }
+              </div>
+              <h3 class="font-serif text-lg font-black text-site-text tracking-tight group-hover:text-cta transition-colors">
+                {p.title}
+              </h3>
+              <p class="text-sm text-site-sub leading-relaxed">{p.desc}</p>
+              <span
+                aria-hidden="true"
+                class="mt-auto text-xs font-black uppercase tracking-widest text-cta/80 group-hover:text-cta transition-colors"
+              >
+                Learn more →
+              </span>
+            </a>
+          ))}
         </div>
       </div>
     </section>
@@ -247,10 +247,12 @@ const qualityCareItems = [
         <header class="hp-section-header">
           <p class="hp-eyebrow">Sound Familiar?</p>
           <h2 id="gaps-heading" class="hp-heading font-serif font-black">
-            The Gaps Families Hit<span class="text-cta"> and How We Close Them</span>
+            The Gaps Families Hit
+            <span class="text-cta"> and How We Close Them</span>
           </h2>
           <p class="mt-3 text-sm sm:text-base leading-relaxed text-site-sub max-w-xl">
-            Finding the right care for your loved one's unique needs can be overwhelming, and the challenges are not limited to just these.
+            Finding the right care for your loved one's unique needs can be
+            overwhelming, and the challenges are not limited to just these.
           </p>
         </header>
         <QualityCareCardsWrapper items={qualityCareItems} />
@@ -263,8 +265,9 @@ const qualityCareItems = [
             aria-label="Explore Twilight Psychology specialty evaluations"
             data-astro-prefetch="viewport"
             class="text-cta font-semibold hover:underline ml-1"
-            >Explore our specialty evaluations →</a
           >
+            Explore our specialty evaluations →
+          </a>
         </p>
       </div>
     </section>
@@ -273,58 +276,64 @@ const qualityCareItems = [
       aria-labelledby="services-heading"
       class="hp-section hp-section--alt homepage-panel-services relative isolate overflow-hidden px-4"
     >
+      <CelestialDivider type="orbital" />
       <div class="hp-section-inner mx-auto max-w-5xl px-4 sm:px-6">
         <header class="hp-section-header hp-section-header--row">
           <div>
             <p class="hp-eyebrow">Core Services</p>
-            <h2 id="services-heading" class="hp-heading font-serif font-black">How We Can Help</h2>
+            <h2 id="services-heading" class="hp-heading font-serif font-black">
+              How We Can Help
+            </h2>
           </div>
           <p class="hp-section-lead">
-            Diagnostic clarity, evidence-based treatment, and in-house follow-through.
+            Diagnostic clarity, evidence-based treatment, and in-house
+            follow-through.
           </p>
         </header>
-        <div class="bento-grid reveal-children w-full gap-5">
-          {
-            services.map((service) => (
-              <a
-                href={service.link}
-                aria-label={`Explore ${service.title} in Kentucky`}
-                data-astro-prefetch="viewport"
-                class={`group homepage-service-card homepage-card-strong glass-card-premium ${service.cardClass ?? ""} relative flex h-full flex-col rounded-4xl p-6 sm:p-8 transition-all duration-500 min-h-44 hover:border-cta/20 active:scale-[0.98] hover:shadow-lg hover:shadow-cta/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2`}
-              >
-                <div class="relative z-10 flex h-full flex-col">
-                  <div class="mb-3 flex items-center gap-2">
-                    <Icon
-                      name={service.icon}
-                      class="w-8 h-8 text-site-sub shrink-0"
-                      style="color: var(--color-icon);"
-                    />
-                  </div>
-                  <p class="mb-3 text-[11px] font-black uppercase tracking-[0.24em] text-site-sub/80">
-                    {service.kicker}
-                  </p>
-                  <h3 class="mb-3 font-serif text-lg sm:text-xl font-black text-site-text tracking-tight group-hover:text-cta transition-colors">
-                    {service.title}
-                  </h3>
-                  <p class="mb-4 text-xs sm:text-sm leading-relaxed text-site-sub">
-                    {service.desc}
-                  </p>
-
-                  <span aria-hidden="true" class="mt-auto inline-flex items-center gap-3 text-xs font-black uppercase tracking-widest text-cta/80 group-hover:text-cta transition-colors">
-                    Explore {service.title}
-                    <span
-                      class="w-8 h-px bg-cta/30 group-hover:w-12 group-hover:bg-cta transition-all"
-                      aria-hidden="true"
-                    />
-                  </span>
+        <div class="bento-grid homepage-services-grid reveal-children w-full gap-5">
+          {services.map((service) => (
+            <a
+              href={service.link}
+              aria-label={`Explore ${service.title} in Kentucky`}
+              data-astro-prefetch="viewport"
+              class={`group homepage-service-card homepage-card-strong glass-card-premium ${service.cardClass ?? ""} relative flex h-full flex-col rounded-4xl p-6 sm:p-8 transition-all duration-500 min-h-44 hover:border-cta/20 active:scale-[0.98] hover:shadow-lg hover:shadow-cta/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2`}
+            >
+              <div class="relative z-10 flex h-full flex-col">
+                <div class="mb-3 flex items-center gap-2">
+                  <Icon
+                    name={service.icon}
+                    class="w-8 h-8 text-site-sub shrink-0"
+                    style="color: var(--color-icon);"
+                  />
                 </div>
-              </a>
-            ))
-          }
+                <p class="mb-3 text-[11px] font-black uppercase tracking-[0.24em] text-site-sub/80">
+                  {service.kicker}
+                </p>
+                <h3 class="mb-3 font-serif text-lg sm:text-xl font-black text-site-text tracking-tight group-hover:text-cta transition-colors">
+                  {service.title}
+                </h3>
+                <p class="mb-4 text-xs sm:text-sm leading-relaxed text-site-sub">
+                  {service.desc}
+                </p>
+
+                <span
+                  aria-hidden="true"
+                  class="mt-auto inline-flex items-center gap-3 text-xs font-black uppercase tracking-widest text-cta/80 group-hover:text-cta transition-colors"
+                >
+                  Explore {service.title}
+                  <span
+                    class="w-8 h-px bg-cta/30 group-hover:w-12 group-hover:bg-cta transition-all"
+                    aria-hidden="true"
+                  />
+                </span>
+              </div>
+            </a>
+          ))}
         </div>
         <div class="mt-8 flex flex-col items-center gap-3 text-center sm:flex-row sm:justify-between sm:text-left">
           <p class="m-0 text-sm text-site-sub">
-            Not sure which service fits? Start with the concern you want help with.
+            Not sure which service fits? Start with the concern you want help
+            with.
           </p>
           <a
             href="/catalog/"
@@ -344,37 +353,51 @@ const qualityCareItems = [
       aria-labelledby="specialty-heading"
       class="hp-section homepage-panel-care relative isolate overflow-hidden px-4"
     >
-      <CelestialDivider type="orbital" />
       <div class="sc-section-inner mx-auto max-w-5xl px-4 sm:px-6 w-full">
         <header class="hp-section-header">
           <div class="flex flex-wrap items-baseline gap-x-4 gap-y-2 mb-3">
             <p class="hp-eyebrow mb-0">Specialty Evaluations</p>
             <span class="hp-self-pay-badge">
-              <svg width="8" height="8" viewBox="0 0 8 8" fill="none" aria-hidden="true">
-                <circle cx="4" cy="4" r="3" fill="currentColor" opacity="0.8"/>
+              <svg
+                width="8"
+                height="8"
+                viewBox="0 0 8 8"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle cx="4" cy="4" r="3" fill="currentColor" opacity="0.8" />
               </svg>
-              Private pay · ~{SELF_PAY_WAITLIST_WEEKS} wk wait · {SELF_PAY_REPORT_TURNAROUND_DAYS}-day report
+              Private pay · ~{SELF_PAY_WAITLIST_WEEKS} wk wait ·{" "}
+              {SELF_PAY_REPORT_TURNAROUND_DAYS}-day report
             </span>
           </div>
           <h2 id="specialty-heading" class="hp-heading font-serif font-black">
-            Looking for Evaluations <span class="text-cta">Beyond Neurodiversity</span>
+            Specialty Evaluations{" "}
+            <span class="text-cta">Beyond Insurance Scope</span>
           </h2>
           <p class="mt-3 text-sm sm:text-base leading-relaxed text-site-sub max-w-2xl">
-            Evaluations that fall outside standard insurance definitions — no prior authorization, no managed-care restrictions. Transparent self-pay rates and most clients seen within {SELF_PAY_WAITLIST_WEEKS} weeks.
+            Psychoeducational, learning, PDA, IEE, adoption, guardianship, ESA,
+            and benefits evaluations — consolidated into clear referral paths.
+            Self-pay, no prior authorization, most clients seen within{" "}
+            {SELF_PAY_WAITLIST_WEEKS} weeks.
           </p>
         </header>
         <SpecialtyCompassWrapper />
       </div>
     </section>
 
-
     <!-- ════════════════ FROM OUR BLOG ════════════════ -->
-    <section aria-labelledby="blog-heading" class="hp-section hp-section--alt homepage-panel-blog relative isolate overflow-hidden px-4">
+    <section
+      aria-labelledby="blog-heading"
+      class="hp-section hp-section--alt homepage-panel-blog relative isolate overflow-hidden px-4"
+    >
       <div class="hp-section-inner mx-auto max-w-5xl px-4 sm:px-6">
         <header class="hp-section-header hp-section-header--row">
           <div>
             <p class="hp-eyebrow">From Our Blog</p>
-            <h2 id="blog-heading" class="hp-heading font-serif font-black">Insights &amp; Updates</h2>
+            <h2 id="blog-heading" class="hp-heading font-serif font-black">
+              Insights &amp; Updates
+            </h2>
           </div>
           <a
             href="/blog/"
@@ -386,47 +409,48 @@ const qualityCareItems = [
           </a>
         </header>
         <div class="hp-blog-grid">
-          {
-            recentPosts.map((post) => {
-              const meta = getCategoryMeta(post.data.category);
-              const colorClass =
-                categoryColorMap[
-                  post.data.category as keyof typeof categoryColorMap
-                ];
-              return (
-                <a
-                  href={`/blog/${post.id}/`}
-                  aria-label={`Read psychology article: ${post.data.title}`}
-                  data-astro-prefetch="viewport"
-                  class="hp-blog-card group"
-                >
-                  <div class="flex items-center gap-2 mb-3">
-                    <span
-                      class={`text-xs px-2.5 py-0.5 rounded-full font-semibold ${colorClass}`}
-                    >
-                      {meta.label}
-                    </span>
-                    <span class="text-xs text-site-sub">
-                      {post.data.pubDate.toLocaleDateString("en-US", {
-                        month: "short",
-                        day: "numeric",
-                        year: "numeric",
-                      })}
-                    </span>
-                  </div>
-                  <h3 class="font-serif text-lg font-black text-site-text tracking-tight group-hover:text-cta transition-colors mb-2">
-                    {post.data.title}
-                  </h3>
-                  <p class="text-xs text-site-sub leading-relaxed line-clamp-3 mb-4">
-                    {post.data.description}
-                  </p>
-                  <span aria-hidden="true" class="mt-auto text-xs font-black uppercase tracking-widest text-cta/80 group-hover:text-cta transition-colors">
-                    Continue reading
+          {recentPosts.map((post) => {
+            const meta = getCategoryMeta(post.data.category);
+            const colorClass =
+              categoryColorMap[
+                post.data.category as keyof typeof categoryColorMap
+              ];
+            return (
+              <a
+                href={`/blog/${post.id}/`}
+                aria-label={`Read psychology article: ${post.data.title}`}
+                data-astro-prefetch="viewport"
+                class="hp-blog-card group"
+              >
+                <div class="flex items-center gap-2 mb-3">
+                  <span
+                    class={`text-xs px-2.5 py-0.5 rounded-full font-semibold ${colorClass}`}
+                  >
+                    {meta.label}
                   </span>
-                </a>
-              );
-            })
-          }
+                  <span class="text-xs text-site-sub">
+                    {post.data.pubDate.toLocaleDateString("en-US", {
+                      month: "short",
+                      day: "numeric",
+                      year: "numeric",
+                    })}
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg font-black text-site-text tracking-tight group-hover:text-cta transition-colors mb-2">
+                  {post.data.title}
+                </h3>
+                <p class="text-xs text-site-sub leading-relaxed line-clamp-3 mb-4">
+                  {post.data.description}
+                </p>
+                <span
+                  aria-hidden="true"
+                  class="mt-auto text-xs font-black uppercase tracking-widest text-cta/80 group-hover:text-cta transition-colors"
+                >
+                  Continue reading
+                </span>
+              </a>
+            );
+          })}
         </div>
       </div>
     </section>
@@ -438,14 +462,10 @@ const qualityCareItems = [
     >
       <div class="hp-section-inner mx-auto max-w-5xl text-center">
         <p class="hp-eyebrow justify-center">Next Step</p>
-        <h2
-          class="display-gradient-text font-serif text-4xl md:text-5xl lg:text-6xl font-black mb-6"
-        >
+        <h2 class="display-gradient-text font-serif text-4xl md:text-5xl lg:text-6xl font-black mb-6">
           Ready to Get Started
         </h2>
-        <p
-          class="mx-auto mb-8 md:mb-16 max-w-2xl text-base leading-relaxed text-site-sub sm:text-lg"
-        >
+        <p class="mx-auto mb-8 md:mb-16 max-w-2xl text-base leading-relaxed text-site-sub sm:text-lg">
           Whether you are pursuing diagnostic clarity, individualized therapy,
           or psychiatric medication management, our team is prepared to guide
           you through a structured, seamless process.
@@ -453,14 +473,12 @@ const qualityCareItems = [
         <div class="mb-8 md:mb-16">
           <p class="hp-eyebrow justify-center mb-8">By the Numbers</p>
           <div class="hp-stats-grid" role="list">
-            {
-              stats.map((stat) => (
-                <div class="hp-stat-item" role="listitem">
-                  <p class="hp-stat-value font-serif">{stat.value}</p>
-                  <p class="hp-stat-label">{stat.label}</p>
-                </div>
-              ))
-            }
+            {stats.map((stat) => (
+              <div class="hp-stat-item" role="listitem">
+                <p class="hp-stat-value font-serif">{stat.value}</p>
+                <p class="hp-stat-label">{stat.label}</p>
+              </div>
+            ))}
           </div>
         </div>
         <div class="flex flex-col sm:flex-row gap-2 sm:gap-4 justify-center">
@@ -489,8 +507,12 @@ const qualityCareItems = [
   <style>
     @keyframes panelGlowBreath {
       0%,
-      100% { opacity: 0.28; }
-      50%   { opacity: 0.50; }
+      100% {
+        opacity: 0.28;
+      }
+      50% {
+        opacity: 0.5;
+      }
     }
 
     :global(body:has(.homepage-shell)) {
@@ -511,13 +533,17 @@ const qualityCareItems = [
     /* A single document-length gradient moves from pale midnight blue
        into deeper civil, nautical, and astronomical twilight. */
     :global(html.dark) .home-twilight {
-      --home-midnight: oklch(0.285 0.050 258);
-      --home-blue-hour: oklch(0.220 0.045 270);
+      --home-midnight: oklch(0.285 0.05 258);
+      --home-blue-hour: oklch(0.22 0.045 270);
       --home-civil: oklch(0.178 0.032 276);
       --home-nautical: oklch(0.132 0.015 268);
-      --home-astronomical: oklch(0.095 0.010 275);
+      --home-astronomical: oklch(0.095 0.01 275);
       background:
-        radial-gradient(ellipse 85% 18% at 12% 4%, oklch(0.62 0.10 250 / 0.18), transparent 72%),
+        radial-gradient(
+          ellipse 85% 18% at 12% 4%,
+          oklch(0.62 0.1 250 / 0.18),
+          transparent 72%
+        ),
         linear-gradient(
           180deg,
           var(--home-midnight) 0%,
@@ -534,13 +560,20 @@ const qualityCareItems = [
     :global(html.dark) .home-twilight .homepage-panel-care,
     :global(html.dark) .home-twilight .homepage-panel-blog,
     :global(html.dark) .home-twilight .homepage-panel-cta {
-      background-image:
-        radial-gradient(ellipse 65% 42% at 78% 18%, oklch(0.42 0.045 260 / 0.05), transparent 76%);
+      background-image: radial-gradient(
+        ellipse 65% 42% at 78% 18%,
+        oklch(0.42 0.045 260 / 0.05),
+        transparent 76%
+      );
     }
 
     :global(html.dark) .home-twilight :global(.qc-card),
     :global(html.dark) .home-twilight .homepage-service-card {
-      border-color: color-mix(in oklab, var(--theme-button-border) 64%, transparent);
+      border-color: color-mix(
+        in oklab,
+        var(--theme-button-border) 64%,
+        transparent
+      );
       box-shadow:
         inset 0 1px 0 oklch(0.68 0.026 245 / 0.07),
         0 18px 44px oklch(0.08 0.006 275 / 0.14);
@@ -555,7 +588,10 @@ const qualityCareItems = [
     }
 
     /* Celestial accent for specialty (orbital) — warm amber in dark mode */
-    :global(html.dark) .home-twilight .homepage-panel-care :global(.celestial-accent) {
+    :global(html.dark)
+      .home-twilight
+      .homepage-panel-care
+      :global(.celestial-accent) {
       color: oklch(0.68 0.045 38 / 0.72);
     }
 
@@ -570,7 +606,9 @@ const qualityCareItems = [
       z-index: 0;
     }
 
-    :root.light .homepage-shell::before { opacity: 0.01; }
+    :root.light .homepage-shell::before {
+      opacity: 0.01;
+    }
 
     /* ── Section base ────────────────────────────────────────────────── */
 
@@ -592,7 +630,7 @@ const qualityCareItems = [
     }
 
     :root.light .hp-section--alt {
-      background-color: rgba(var(--rgb-surface), 0.80);
+      background-color: rgba(var(--rgb-surface), 0.8);
     }
 
     .hp-section-inner {
@@ -606,7 +644,11 @@ const qualityCareItems = [
     /* ── Panel backgrounds — accent radial gradients only; bg-color handled by hp-section--alt ── */
 
     .homepage-panel-problem {
-      background-image: radial-gradient(ellipse 80% 60% at 15% 60%, rgba(var(--rgb-accent-alt), 0.09), transparent);
+      background-image: radial-gradient(
+        ellipse 80% 60% at 15% 60%,
+        rgba(var(--rgb-accent-alt), 0.09),
+        transparent
+      );
     }
 
     /* ── Decorative dot-grid for the gaps section ──────────────────── */
@@ -614,9 +656,17 @@ const qualityCareItems = [
       position: absolute;
       inset: 0;
       pointer-events: none;
-      background-image: radial-gradient(circle, rgba(var(--rgb-accent), 0.1) 1px, transparent 1px);
+      background-image: radial-gradient(
+        circle,
+        rgba(var(--rgb-accent), 0.1) 1px,
+        transparent 1px
+      );
       background-size: 28px 28px;
-      mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 30%, transparent 100%);
+      mask-image: radial-gradient(
+        ellipse 70% 70% at 50% 50%,
+        black 30%,
+        transparent 100%
+      );
       opacity: 0.35;
     }
 
@@ -625,21 +675,41 @@ const qualityCareItems = [
     }
 
     .homepage-panel-care {
-      background-image: radial-gradient(ellipse 70% 60% at 88% 50%, rgba(var(--rgb-accent-alt), 0.12), transparent);
+      background-image: radial-gradient(
+        ellipse 70% 60% at 88% 50%,
+        rgba(var(--rgb-accent-alt), 0.12),
+        transparent
+      );
     }
 
     .homepage-panel-services {
-      background-image: radial-gradient(ellipse 60% 60% at 88% 50%, rgba(var(--rgb-accent-alt), 0.08), transparent);
+      background-image: radial-gradient(
+        ellipse 60% 60% at 88% 50%,
+        rgba(var(--rgb-accent-alt), 0.08),
+        transparent
+      );
     }
 
     .homepage-panel-cta {
       background-image:
-        radial-gradient(ellipse 80% 65% at 50% 25%, rgba(var(--rgb-accent-alt), 0.10), transparent),
-        radial-gradient(ellipse 50% 40% at 10% 80%, rgba(var(--rgb-accent-alt), 0.05), transparent);
+        radial-gradient(
+          ellipse 80% 65% at 50% 25%,
+          rgba(var(--rgb-accent-alt), 0.1),
+          transparent
+        ),
+        radial-gradient(
+          ellipse 50% 40% at 10% 80%,
+          rgba(var(--rgb-accent-alt), 0.05),
+          transparent
+        );
     }
 
     .homepage-panel-blog {
-      background-image: radial-gradient(ellipse 60% 50% at 85% 40%, rgba(var(--rgb-accent-alt), 0.06), transparent);
+      background-image: radial-gradient(
+        ellipse 60% 50% at 85% 40%,
+        rgba(var(--rgb-accent-alt), 0.06),
+        transparent
+      );
     }
 
     /* ── Hero section ────────────────────────────────────────────────── */
@@ -665,7 +735,7 @@ const qualityCareItems = [
     }
 
     :global(html.dark) .homepage-panel-hero {
-      background: rgba(var(--rgb-bg), 0.70);
+      background: rgba(var(--rgb-bg), 0.7);
     }
 
     .homepage-hero-atmosphere {
@@ -681,7 +751,7 @@ const qualityCareItems = [
       background: linear-gradient(
         180deg,
         oklch(0.055 0.004 286 / 0.98) 0,
-        oklch(0.095 0.012 278 / 0.90) 72px,
+        oklch(0.095 0.012 278 / 0.9) 72px,
         oklch(0.18 0.038 266 / 0.42) 126px,
         transparent 170px
       );
@@ -695,7 +765,7 @@ const qualityCareItems = [
       background:
         radial-gradient(
           ellipse 42% 58% at 76% 34%,
-          oklch(0.58 0.10 250 / 0.15),
+          oklch(0.58 0.1 250 / 0.15),
           transparent 72%
         ),
         radial-gradient(
@@ -706,7 +776,7 @@ const qualityCareItems = [
         linear-gradient(
           180deg,
           transparent 0 54%,
-          oklch(0.60 0.085 250 / 0.08) 74%,
+          oklch(0.6 0.085 250 / 0.08) 74%,
           transparent 88%
         );
       filter: blur(18px);
@@ -858,18 +928,24 @@ const qualityCareItems = [
     }
 
     @media (min-width: 64rem) {
-      .bento-grid > .homepage-service-card--feature {
+      /* Reset global nth-child rules for the services bento grid */
+      .homepage-services-grid > .homepage-service-card {
+        grid-column: span 4;
+      }
+
+      .homepage-services-grid > .homepage-service-card--feature {
         grid-column: span 6;
         grid-row: span 2;
       }
 
-      .bento-grid > .homepage-service-card--tall {
+      /* 4 side cards (span 3 each) flank the feature across rows 1–2 */
+      .homepage-services-grid > .homepage-service-card--side {
         grid-column: span 3;
-        grid-row: span 2;
       }
 
-      .bento-grid > .homepage-service-card--wide {
-        grid-column: span 6;
+      /* Tighter padding for narrow side cards */
+      .homepage-service-card--side {
+        padding: 1.25rem 1.375rem;
       }
     }
 
@@ -924,14 +1000,15 @@ const qualityCareItems = [
       border-radius: 1rem;
       text-decoration: none;
       color: inherit;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
     }
 
     .hp-blog-card:hover {
       border-color: var(--color-cta);
       box-shadow: 0 4px 16px oklch(0 0 0 / 0.08);
     }
-
 
     /* ── Stats grid ──────────────────────────────────────────────────── */
 
@@ -954,7 +1031,7 @@ const qualityCareItems = [
       border-right: none;
     }
 
-    .hp-stat-item:nth-last-child(-n+2) {
+    .hp-stat-item:nth-last-child(-n + 2) {
       border-bottom: none;
     }
 
@@ -1053,11 +1130,11 @@ const qualityCareItems = [
         border-right: none;
       }
 
-      .hp-stat-item:nth-last-child(-n+2) {
+      .hp-stat-item:nth-last-child(-n + 2) {
         border-bottom: 1px solid rgba(var(--rgb-accent), 0.08);
       }
 
-      .hp-stat-item:nth-last-child(-n+1) {
+      .hp-stat-item:nth-last-child(-n + 1) {
         border-bottom: none;
       }
 
@@ -1126,7 +1203,6 @@ const qualityCareItems = [
       .glass-card-premium::before {
         opacity: 0;
       }
-
     }
 
     @media (min-width: 1280px) {
@@ -1157,7 +1233,6 @@ const qualityCareItems = [
       .hp-blog-card {
         transition: none;
       }
-
     }
 
     /* ═══════════════════════════════════════════════════════════════════
@@ -1167,7 +1242,6 @@ const qualityCareItems = [
     ═══════════════════════════════════════════════════════════════════ */
 
     @supports (animation-timeline: view()) {
-
       /* ── Section headers: stagger eyebrow → h2 → subtitle on entry ── */
       .hp-section-header > * {
         transform: translateY(1rem) scale(0.985);
@@ -1177,14 +1251,24 @@ const qualityCareItems = [
         animation-timing-function: linear;
         animation-timeline: view();
       }
-      .hp-section-header > *:nth-child(1) { animation-range: entry  5% cover 28%; }
-      .hp-section-header > *:nth-child(2) { animation-range: entry 11% cover 34%; }
-      .hp-section-header > *:nth-child(3) { animation-range: entry 17% cover 40%; }
-      .hp-section-header > *:nth-child(4) { animation-range: entry 23% cover 46%; }
+      .hp-section-header > *:nth-child(1) {
+        animation-range: entry 5% cover 28%;
+      }
+      .hp-section-header > *:nth-child(2) {
+        animation-range: entry 11% cover 34%;
+      }
+      .hp-section-header > *:nth-child(3) {
+        animation-range: entry 17% cover 40%;
+      }
+      .hp-section-header > *:nth-child(4) {
+        animation-range: entry 23% cover 46%;
+      }
 
       /* Row-variant: children sit side-by-side on desktop → reveal together */
       @media (min-width: 768px) {
-        .hp-section-header--row > * { animation-range: entry 8% cover 32%; }
+        .hp-section-header--row > * {
+          animation-range: entry 8% cover 32%;
+        }
       }
 
       /* ── Services bento: cascade each card over a wider scroll window ── */
@@ -1196,11 +1280,30 @@ const qualityCareItems = [
         animation-timing-function: linear;
         animation-timeline: view();
       }
-      .bento-grid.reveal-children > *:nth-child(1) { animation-range: entry  6% cover 28%; }
-      .bento-grid.reveal-children > *:nth-child(2) { animation-range: entry 10% cover 32%; }
-      .bento-grid.reveal-children > *:nth-child(3) { animation-range: entry 14% cover 36%; }
-      .bento-grid.reveal-children > *:nth-child(4) { animation-range: entry 18% cover 40%; }
-      .bento-grid.reveal-children > *:nth-child(5) { animation-range: entry 22% cover 44%; }
+      .bento-grid.reveal-children > *:nth-child(1) {
+        animation-range: entry 6% cover 28%;
+      }
+      .bento-grid.reveal-children > *:nth-child(2) {
+        animation-range: entry 10% cover 32%;
+      }
+      .bento-grid.reveal-children > *:nth-child(3) {
+        animation-range: entry 14% cover 36%;
+      }
+      .bento-grid.reveal-children > *:nth-child(4) {
+        animation-range: entry 18% cover 40%;
+      }
+      .bento-grid.reveal-children > *:nth-child(5) {
+        animation-range: entry 22% cover 44%;
+      }
+      .bento-grid.reveal-children > *:nth-child(6) {
+        animation-range: entry 26% cover 48%;
+      }
+      .bento-grid.reveal-children > *:nth-child(7) {
+        animation-range: entry 30% cover 52%;
+      }
+      .bento-grid.reveal-children > *:nth-child(8) {
+        animation-range: entry 34% cover 56%;
+      }
 
       /* ── Stats grid: stagger the four stat blocks ──────────────── */
       .hp-stats-grid > * {
@@ -1211,10 +1314,18 @@ const qualityCareItems = [
         animation-timing-function: linear;
         animation-timeline: view();
       }
-      .hp-stats-grid > *:nth-child(1) { animation-range: entry  8% cover 32%; }
-      .hp-stats-grid > *:nth-child(2) { animation-range: entry 12% cover 36%; }
-      .hp-stats-grid > *:nth-child(3) { animation-range: entry 16% cover 40%; }
-      .hp-stats-grid > *:nth-child(4) { animation-range: entry 20% cover 44%; }
+      .hp-stats-grid > *:nth-child(1) {
+        animation-range: entry 8% cover 32%;
+      }
+      .hp-stats-grid > *:nth-child(2) {
+        animation-range: entry 12% cover 36%;
+      }
+      .hp-stats-grid > *:nth-child(3) {
+        animation-range: entry 16% cover 40%;
+      }
+      .hp-stats-grid > *:nth-child(4) {
+        animation-range: entry 20% cover 44%;
+      }
 
       /* ── Blog grid: three-column stagger ───────────────────────── */
       .hp-blog-grid > * {
@@ -1225,9 +1336,15 @@ const qualityCareItems = [
         animation-timing-function: linear;
         animation-timeline: view();
       }
-      .hp-blog-grid > *:nth-child(1) { animation-range: entry  8% cover 32%; }
-      .hp-blog-grid > *:nth-child(2) { animation-range: entry 13% cover 37%; }
-      .hp-blog-grid > *:nth-child(3) { animation-range: entry 18% cover 42%; }
+      .hp-blog-grid > *:nth-child(1) {
+        animation-range: entry 8% cover 32%;
+      }
+      .hp-blog-grid > *:nth-child(2) {
+        animation-range: entry 13% cover 37%;
+      }
+      .hp-blog-grid > *:nth-child(3) {
+        animation-range: entry 18% cover 42%;
+      }
     }
 
     /* ── Fallback for browsers without animation-timeline support ───── */
@@ -1270,8 +1387,9 @@ const qualityCareItems = [
     // Count-up animation for the "By the Numbers" stats.
     // Triggers once per stat when it enters the viewport at ≥60% visibility.
     // Fully skipped when prefers-reduced-motion is set.
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      const statValues = document.querySelectorAll<HTMLElement>('.hp-stat-value');
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const statValues =
+        document.querySelectorAll<HTMLElement>(".hp-stat-value");
 
       const observer = new IntersectionObserver(
         (entries) => {
@@ -1283,8 +1401,8 @@ const qualityCareItems = [
             const match = el.textContent?.trim().match(/^([\d,]+)(\D*)$/);
             if (!match) continue;
 
-            const target = parseInt(match[1].replace(/,/g, ''), 10);
-            const suffix = match[2] ?? '';
+            const target = parseInt(match[1].replace(/,/g, ""), 10);
+            const suffix = match[2] ?? "";
             // Short duration for small numbers (3, 7) to avoid slow single-digit count
             const dur = target < 20 ? 700 : 1400;
             const t0 = performance.now();
@@ -1292,7 +1410,8 @@ const qualityCareItems = [
             const tick = (now: number) => {
               const p = Math.min((now - t0) / dur, 1);
               const eased = 1 - Math.pow(1 - p, 3); // easeOutCubic
-              el.textContent = Math.round(eased * target).toLocaleString() + suffix;
+              el.textContent =
+                Math.round(eased * target).toLocaleString() + suffix;
               if (p < 1) requestAnimationFrame(tick);
             };
             requestAnimationFrame(tick);

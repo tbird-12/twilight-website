@@ -2,6 +2,8 @@ export interface ServiceLink {
   name: string;
   slug: string;
   desc: string;
+  /** Optional URL override — used when a consolidated page replaces individual specialty pages */
+  href?: string;
 }
 
 export const specialties: ServiceLink[] = [
@@ -9,10 +11,10 @@ export const specialties: ServiceLink[] = [
   { name: 'Psychoeducational Evaluations', slug: 'psychoeducational-evaluations', desc: 'The private specialty school evaluation most practices refer out — for 2e, giftedness, and accommodation-ready documentation' },
   { name: 'PDA Profile', slug: 'pda-profile', desc: 'A rare in-house specialty: demand-avoidant and high-masking autism profiles assessed with clinical depth' },
   { name: 'IEE in Kentucky', slug: 'iee', desc: 'Independent Educational Evaluations for special education advocacy' },
-  { name: 'Adoption Evaluations', slug: 'adoption-evaluations', desc: 'Adoption evaluations prepared for agency and court requirements' },
-  { name: 'Psych Evaluations for Benefits', slug: 'benefits-evaluations', desc: 'Evaluations for disability benefits and accommodation requests' },
-  { name: 'Guardianship Evaluations', slug: 'guardianship-evaluations', desc: 'Court-informed evaluations for guardianship questions' },
-  { name: 'ESA Evaluations', slug: 'esa-evaluations', desc: 'Clinician-led emotional support animal evaluations' },
+  { name: 'Adoption Evaluations', slug: 'adoption-evaluations', desc: 'Agency-ready adoption evaluations with on-site notarization — domestic and international adoptions accepted', href: '/specialties/documentation-evaluations/#adoption' },
+  { name: 'Benefits Evaluations', slug: 'benefits-evaluations', desc: 'Psychological evaluations for private disability benefits applications and employer accommodation requests', href: '/specialties/documentation-evaluations/#benefits' },
+  { name: 'Guardianship Evaluations', slug: 'guardianship-evaluations', desc: 'Independent capacity evaluations for guardianship proceedings — young adults and older adults', href: '/specialties/documentation-evaluations/#guardianship' },
+  { name: 'ESA Evaluations', slug: 'esa-evaluations', desc: 'Clinician-led emotional support animal evaluations with Fair Housing Act documentation', href: '/specialties/documentation-evaluations/#esa' },
 ];
 
 export const services: ServiceLink[] = [

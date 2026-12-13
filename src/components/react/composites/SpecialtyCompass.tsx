@@ -10,6 +10,7 @@ interface CompassNode {
   slug: string;
   desc: string;
   direction: DirectionKey;
+  href?: string;
 }
 
 interface SpecialtyCompassProps {
@@ -216,7 +217,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
               return (
                 <a
                   key={node.direction}
-                  href={`/specialties/${node.slug}/`}
+                  href={node.href ?? `/specialties/${node.slug}/`}
                   tabIndex={-1}
                   style={{ cursor: 'pointer' }}
                   onMouseEnter={() => setHovered(node.direction)}
@@ -294,7 +295,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
             return (
               <a
                 key={node.direction}
-                href={`/specialties/${node.slug}/`}
+                href={node.href ?? `/specialties/${node.slug}/`}
                 className={`sc-list-item${isLit ? ' sc-list-item--active' : ''}`}
                 aria-label={`Explore ${node.name} in Kentucky`}
                 data-astro-prefetch="viewport"
@@ -413,7 +414,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
 
         <a
           className="sc-feature-card"
-          href={`/specialties/${activeNode.slug}/`}
+          href={activeNode.href ?? `/specialties/${activeNode.slug}/`}
           aria-label={`Explore ${activeNode.name} in Kentucky`}
           data-astro-prefetch="viewport"
         >

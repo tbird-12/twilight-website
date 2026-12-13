@@ -187,6 +187,13 @@ function buildServicesMenuItems(items: NavigationLinkItem[]): NavigationMenuItem
 }
 
 export const servicesMenuItems: NavigationMenuItem[] = buildServicesMenuItems(services.slice(0, 4));
-export const specialtiesMenuItems: NavigationLinkItem[] = specialties.slice(0, 4);
+export const specialtiesMenuItems: NavigationLinkItem[] = [
+  ...specialties.slice(0, 4),
+  {
+    name: "Documentation Evaluations",
+    slug: "documentation-evaluations",
+    desc: "Adoption, guardianship, ESA, and benefits documentation",
+  },
+];
 export const allServicesMenuItems: NavigationMenuItem[] = buildServicesMenuItems(services);
 export const allSpecialtiesMenuItems: NavigationLinkItem[] = specialties;

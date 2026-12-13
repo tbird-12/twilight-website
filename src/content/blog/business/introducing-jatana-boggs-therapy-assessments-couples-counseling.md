@@ -58,11 +58,11 @@ That means couples work is often handled on a **self-pay basis**, even when one 
 
 ## How to Learn More or Get Started
 
-If you want to learn more about Jatana's background and services, visit her [clinician profile](/about/clinicians/jatana-boggs). If you are ready to begin, you can also reach out through our [contact page](/contact) or review our [new client guide](/resources/new-client).
+Jatana is no longer seeing clients at Twilight Psychology. To review current providers and services, visit our [therapy clinicians directory](/services/therapy/clinicians). If you are ready to begin, you can also reach out through our [contact page](/contact) or review our [new client guide](/resources/new-client).
 
 ## Related Resources
 
-- [Jatana Boggs's clinician profile](/about/clinicians/jatana-boggs) — Learn more about her services, background, and approach.
+- [Current Therapy Clinicians](/services/therapy/clinicians) — Compare the clinicians currently available for therapy and counseling.
 - [Fees & Insurance](/resources/fees) — Review current self-pay pricing for therapy, evaluations, and medication management.
 - [Telehealth Services](/services/telehealth) — How telehealth works at Twilight Psychology, including which states each provider can serve.
 - [New Client Guide](/resources/new-client) — See what to expect before your first appointment.

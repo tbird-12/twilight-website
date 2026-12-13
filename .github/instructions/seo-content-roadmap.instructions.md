@@ -82,7 +82,6 @@ High-impression queries at positions 1–3 with 0 clicks confirm the snippet doe
 
 ### Days 31–60
 - **Action 6:** Upgrade `/blog/clinical/what-is-pda-profile/` into the single hybrid educational + evaluation booking destination. Keep the informational sections intact, add an evaluation-inquiry section below them, and retain the FAQ schema and cross-links needed for adult-autism/PDA intent. Do not create a competing PDA specialty route.
-- **Action 7:** Establish a consistent structure across the consolidated specialty evaluation set only: `/specialties/psychoeducational-evaluations/` plus one lightweight documentation page for adoption, guardianship, ESA, and benefits. Each page needs a clear referral question, components, payment path, and next action; no separate full-content pages for the thin specialty variants.
 - **Action 8:** Integrate adult high-masking content into `/services/adhd-testing/` and `/services/autism-testing/` distinctly — do not copy the same section verbatim between them.
 - **Action 9:** Build the masking-to-evaluation funnel: inventory → interpretation article → adult eval page → intake CTA.
 - **Action 10:** CPT post answer-first revision — concise definitions at the very top, payer-unit limits explained, one contextual CTA to evaluation-path page.

@@ -44,7 +44,7 @@ At Twilight Psychology, our evaluators are trained to:
 
 A formal evaluation that identifies a PDA profile can open access to appropriate educational accommodations, therapeutic strategies, and, where applicable, disability support services.
 
-If you believe you or your child may have a PDA profile, please visit our [PDA Profile](/specialties/pda-profile) page for more information or contact our office to schedule an intake.
+If you believe you or your child may have a PDA profile, review our [autism testing services](/services/autism-testing) for the current evaluation process or contact our office to schedule an intake.
 
 ## Scheduling a PDA profile evaluation
 
@@ -57,7 +57,6 @@ If you believe you or your child may have a PDA profile, Twilight Psychology off
 ## Related Resources
 
 - [Autism Testing](/services/autism-testing) — Learn about our comprehensive autism spectrum evaluations, including ADOS-2 and MIGDAS-2 assessments.
-- [Autism Evaluation in Lexington, KY — Children and Adults](/blog/clinical/autism-evaluation-lexington-ky) — What the evaluation process at Twilight Psychology involves, including high-masking adults, AuDHD presentations, and the diagnostic timeline.
-- [PDA Profile](/specialties/pda-profile) — Dedicated overview of the PDA profile and how we approach demand-avoidance presentations in our evaluations.
+- [Autism Testing](/services/autism-testing) — What the evaluation process involves, including high-masking adults, AuDHD presentations, and the diagnostic timeline.
 - [New Client Guide](/resources/new-client) — Steps to schedule your first evaluation at Twilight Psychology.
 - [Frequently Asked Questions](/resources/faq) — Common questions about testing timelines, insurance coverage, and our process.

@@ -1,0 +1,414 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { WIDGET_LINK } from '../../data/resource';
+import PageHeroWrapper from "../../components/PageHeroWrapper.astro";
+import AnimatedSection from "../../components/react/primitives/AnimatedSection";
+
+const adoptionComponents = [
+  {
+    title: "Clinical Interview",
+    detail: "In-depth interviews with each prospective parent to assess family dynamics, personal history, emotional readiness, and parenting strengths."
+  },
+  {
+    title: "Psychological Testing",
+    detail: "A psychologist-selected battery evaluating personality, emotional regulation, and stability to the standard adoption agencies expect."
+  },
+  {
+    title: "Collateral Review",
+    detail: "Thoughtful review of records, references, and supporting documentation so the final opinion reflects the full context."
+  },
+  {
+    title: "Agency-Ready Report",
+    detail: "Formatted for domestic and international submission with on-site notarization available."
+  }
+];
+
+const guardianshipComponents = [
+  {
+    title: "Capacity Assessment",
+    detail: "Evaluation of the person's ability to understand, appreciate, reason through, and communicate decisions in key life domains."
+  },
+  {
+    title: "Cognitive & Functional Review",
+    detail: "Memory, executive functioning, judgment, and day-to-day functioning relevant to safety, finances, and medical care."
+  },
+  {
+    title: "Risk & Vulnerability Analysis",
+    detail: "Clinical review of exploitation risk, self-neglect concerns, and barriers to independent living."
+  },
+  {
+    title: "Court-Ready Report",
+    detail: "Clear written findings formatted for Kentucky guardianship proceedings. No legal representation provided."
+  }
+];
+
+const esaComponents = [
+  {
+    title: "Mental Health Assessment",
+    detail: "Clinical interview and history review to establish diagnosis and functional impact."
+  },
+  {
+    title: "Therapeutic Necessity Review",
+    detail: "Evaluation of whether an ESA plays a meaningful therapeutic role in functioning."
+  },
+  {
+    title: "FHA Documentation",
+    detail: "Professionally written letter on official letterhead, structured for housing authority review."
+  },
+  {
+    title: "Renewal Evaluations",
+    detail: "Updated documentation for clients who need ongoing housing accommodation support."
+  }
+];
+
+const benefitsComponents = [
+  {
+    title: "Clinical Interview",
+    detail: "Comprehensive history and current functioning review."
+  },
+  {
+    title: "Psychological Testing",
+    detail: "Standardized assessment battery as indicated by the referral question."
+  },
+  {
+    title: "Functional Capacity Documentation",
+    detail: "Clear clinical findings relevant to the benefits question."
+  },
+  {
+    title: "Detailed Written Report",
+    detail: "Formatted for submission to the requesting entity."
+  }
+];
+
+const faqs = [
+  {
+    q: "Are these evaluations covered by insurance?",
+    a: "No. Documentation evaluations serve administrative, legal, or housing purposes rather than diagnosing or treating a condition. Because they fall outside the scope of medical treatment, health insurance does not typically cover them. Each evaluation is offered on a self-pay basis."
+  },
+  {
+    q: "How do I know which evaluation I need?",
+    a: "Each evaluation type above includes a referral question that describes who it is for and why. If you are still unsure after reviewing them, contact our office and we will help you identify the right fit."
+  },
+  {
+    q: "How long does the process take?",
+    a: "It varies by type. Adoption and guardianship evaluations involve multiple sessions and a detailed written report, typically requiring two to four weeks from intake to delivery. ESA and benefits evaluations are generally completed in one or two sessions with documentation prepared within a few business days."
+  },
+  {
+    q: "Can I get more than one documentation evaluation?",
+    a: "Yes. Some clients need multiple types — for example, an ESA letter and a benefits evaluation. Each is handled as a separate clinical service with its own referral question, process, and documentation."
+  },
+  {
+    q: "Are these related to treatment at Twilight Psychology?",
+    a: "Existing clients are prioritized where possible, and documentation evaluations can complement ongoing care. However, they are also available to new clients who have a specific documentation need. Existing clients seeking ESA documentation in particular are given scheduling priority."
+  }
+];
+---
+
+<Layout
+  title="Documentation Evaluations in Kentucky"
+  description="Adoption, guardianship, ESA, and disability benefits evaluations in Lexington, KY. Self-pay documentation services by licensed psychologists."
+>
+
+  <PageHeroWrapper
+    title="Documentation Evaluations"
+    accentWord="Evaluations"
+    badge="Self-Pay Specialty"
+    subtitle="Four documentation-focused evaluations — adoption, guardianship, ESA, and disability benefits — each with a clear referral question, clinical components, and a straightforward self-pay path. No insurance authorization. No managed-care restrictions."
+    size="lg"
+  />
+
+  <!-- Intro -->
+  <div class="max-w-5xl mx-auto px-4 mt-20">
+    <AnimatedSection client:visible animation="fadeInUp" delay={100}>
+      <section
+        class="theme-surface-soft border theme-border p-10 rounded-[2.5rem]"
+        aria-labelledby="intro-heading"
+      >
+        <h2 id="intro-heading" class="font-serif text-3xl md:text-4xl font-black text-site-text mb-6 tracking-tighter leading-tight">
+          Clinical Evaluations for <span class="text-cta">Documentation Purposes.</span>
+        </h2>
+        <div class="space-y-5 text-site-text leading-relaxed text-lg">
+          <p>
+            Some evaluations exist not to initiate treatment, but to produce a document — a court-ready report, an agency submission, a housing letter, or a written statement of functional capacity. These are documentation evaluations, and they operate outside the scope of insurance-authorized clinical care.
+          </p>
+          <p>
+            Twilight Psychology offers four of them: <strong>adoption evaluations</strong> for prospective parents, <strong>guardianship evaluations</strong> for capacity proceedings, <strong>emotional support animal (ESA) evaluations</strong> for housing accommodation, and <strong>benefits evaluations</strong> for private disability programs. Each type has a defined referral question, a clear clinical process, and a self-pay path with no managed-care restrictions.
+          </p>
+          <p>
+            Use the section links below to navigate directly to the evaluation type you need.
+          </p>
+        </div>
+        <nav aria-label="Jump to evaluation type" class="mt-8 flex flex-wrap gap-3">
+          {[
+            { label: "Adoption", href: "#adoption" },
+            { label: "Guardianship", href: "#guardianship" },
+            { label: "ESA", href: "#esa" },
+            { label: "Benefits", href: "#benefits" },
+            { label: "FAQ", href: "#faq" },
+          ].map(link => (
+            <a
+              href={link.href}
+              class="px-5 py-2 text-sm font-black theme-surface-2 border theme-border rounded-full text-site-text hover:border-cta/40 transition-all"
+            >
+              {link.label}
+            </a>
+          ))}
+        </nav>
+      </section>
+    </AnimatedSection>
+  </div>
+
+  <!-- Main sections -->
+  <div class="max-w-5xl mx-auto px-4 py-16 space-y-0">
+
+    <!-- ── Adoption ──────────────────────────────────── -->
+    <section id="adoption" aria-labelledby="adoption-heading">
+      <AnimatedSection client:visible animation="fadeInUp" delay={100}>
+        <div class="py-16">
+          <span class="inline-block text-xs font-black uppercase tracking-[0.3em] text-cta mb-4">Self-Pay Specialty</span>
+          <h2 id="adoption-heading" class="font-serif text-3xl md:text-4xl font-black text-site-text mb-4 tracking-tight">
+            Adoption Evaluations
+          </h2>
+          <p class="text-site-sub text-sm font-bold mb-2 uppercase tracking-widest">Who is this for?</p>
+          <p class="text-site-text text-lg leading-relaxed mb-10 max-w-3xl">
+            Prospective adoptive parents who need a psychological evaluation required by their domestic or international adoption agency, court, or program.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            {adoptionComponents.map((item, idx) => (
+              <div class="group p-8 theme-surface-soft border theme-border rounded-4xl hover:border-cta/30 transition-all">
+                <div class="w-10 h-10 rounded-xl bg-cta/10 flex items-center justify-center mb-6 border border-cta/20 group-hover:bg-cta transition-all">
+                  <span class="text-cta group-hover:text-cta-fg font-black text-sm">{String(idx + 1).padStart(2, '0')}</span>
+                </div>
+                <h3 class="font-serif text-site-text font-black mb-2">{item.title}</h3>
+                <p class="text-site-sub text-sm leading-relaxed">{item.detail}</p>
+              </div>
+            ))}
+          </div>
+
+          <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+            <span class="inline-flex items-center gap-2 text-xs font-bold text-site-sub bg-surface-2 border theme-border rounded-full px-4 py-2">
+              Self-pay · $900 per parent · Not covered by health insurance
+            </span>
+            <a
+              href={WIDGET_LINK}
+              aria-label="Request an appointment for an adoption evaluation at Twilight Psychology"
+              class="inline-block px-8 py-3 bg-cta text-cta-fg font-black rounded-full hover:bg-cta/80 transition-all text-sm shadow-lg shadow-cta/10"
+            >
+              Request Appointment
+            </a>
+          </div>
+        </div>
+      </AnimatedSection>
+    </section>
+
+    <hr class="border-t theme-border my-0" />
+
+    <!-- ── Guardianship ──────────────────────────────── -->
+    <section id="guardianship" aria-labelledby="guardianship-heading">
+      <AnimatedSection client:visible animation="fadeInUp" delay={100}>
+        <div class="py-16">
+          <span class="inline-block text-xs font-black uppercase tracking-[0.3em] text-cta mb-4">Self-Pay Specialty</span>
+          <h2 id="guardianship-heading" class="font-serif text-3xl md:text-4xl font-black text-site-text mb-4 tracking-tight">
+            Guardianship Evaluations
+          </h2>
+          <p class="text-site-sub text-sm font-bold mb-2 uppercase tracking-widest">Who is this for?</p>
+          <p class="text-site-text text-lg leading-relaxed mb-10 max-w-3xl">
+            Families, attorneys, or care teams who need an independent clinical opinion on decision-making capacity for a guardianship proceeding — young adults or older adults.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            {guardianshipComponents.map((item, idx) => (
+              <div class="group p-8 theme-surface-soft border theme-border rounded-4xl hover:border-cta/30 transition-all">
+                <div class="w-10 h-10 rounded-xl bg-cta/10 flex items-center justify-center mb-6 border border-cta/20 group-hover:bg-cta transition-all">
+                  <span class="text-cta group-hover:text-cta-fg font-black text-sm">{String(idx + 1).padStart(2, '0')}</span>
+                </div>
+                <h3 class="font-serif text-site-text font-black mb-2">{item.title}</h3>
+                <p class="text-site-sub text-sm leading-relaxed">{item.detail}</p>
+              </div>
+            ))}
+          </div>
+
+          <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+            <span class="inline-flex items-center gap-2 text-xs font-bold text-site-sub bg-surface-2 border theme-border rounded-full px-4 py-2">
+              Self-pay or third-party funded (attorney, estate) · Not covered by health insurance — purpose is legal, not medical treatment
+            </span>
+            <a
+              href={WIDGET_LINK}
+              aria-label="Request an appointment for a guardianship evaluation at Twilight Psychology"
+              class="inline-block px-8 py-3 bg-cta text-cta-fg font-black rounded-full hover:bg-cta/80 transition-all text-sm shadow-lg shadow-cta/10 shrink-0"
+            >
+              Request Appointment
+            </a>
+          </div>
+        </div>
+      </AnimatedSection>
+    </section>
+
+    <hr class="border-t theme-border my-0" />
+
+    <!-- ── ESA ───────────────────────────────────────── -->
+    <section id="esa" aria-labelledby="esa-heading">
+      <AnimatedSection client:visible animation="fadeInUp" delay={100}>
+        <div class="py-16">
+          <span class="inline-block text-xs font-black uppercase tracking-[0.3em] text-cta mb-4">Self-Pay Specialty</span>
+          <h2 id="esa-heading" class="font-serif text-3xl md:text-4xl font-black text-site-text mb-4 tracking-tight">
+            Emotional Support Animal Evaluations
+          </h2>
+          <p class="text-site-sub text-sm font-bold mb-2 uppercase tracking-widest">Who is this for?</p>
+          <p class="text-site-text text-lg leading-relaxed mb-10 max-w-3xl">
+            Clients who need clinically credible housing documentation for an emotional support animal under the Fair Housing Act.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            {esaComponents.map((item, idx) => (
+              <div class="group p-8 theme-surface-soft border theme-border rounded-4xl hover:border-cta/30 transition-all">
+                <div class="w-10 h-10 rounded-xl bg-cta/10 flex items-center justify-center mb-6 border border-cta/20 group-hover:bg-cta transition-all">
+                  <span class="text-cta group-hover:text-cta-fg font-black text-sm">{String(idx + 1).padStart(2, '0')}</span>
+                </div>
+                <h3 class="font-serif text-site-text font-black mb-2">{item.title}</h3>
+                <p class="text-site-sub text-sm leading-relaxed">{item.detail}</p>
+              </div>
+            ))}
+          </div>
+
+          <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+            <span class="inline-flex items-center gap-2 text-xs font-bold text-site-sub bg-surface-2 border theme-border rounded-full px-4 py-2">
+              Self-pay · Not covered by health insurance — documentation serves a housing purpose, not medical treatment
+            </span>
+            <a
+              href={WIDGET_LINK}
+              aria-label="Request an appointment for an ESA evaluation at Twilight Psychology"
+              class="inline-block px-8 py-3 bg-cta text-cta-fg font-black rounded-full hover:bg-cta/80 transition-all text-sm shadow-lg shadow-cta/10 shrink-0"
+            >
+              Request Appointment
+            </a>
+          </div>
+        </div>
+      </AnimatedSection>
+    </section>
+
+    <hr class="border-t theme-border my-0" />
+
+    <!-- ── Benefits ──────────────────────────────────── -->
+    <section id="benefits" aria-labelledby="benefits-heading">
+      <AnimatedSection client:visible animation="fadeInUp" delay={100}>
+        <div class="py-16">
+          <span class="inline-block text-xs font-black uppercase tracking-[0.3em] text-cta mb-4">Self-Pay Specialty</span>
+          <h2 id="benefits-heading" class="font-serif text-3xl md:text-4xl font-black text-site-text mb-4 tracking-tight">
+            Benefits &amp; Disability Evaluations
+          </h2>
+          <p class="text-site-sub text-sm font-bold mb-2 uppercase tracking-widest">Who is this for?</p>
+          <p class="text-site-text text-lg leading-relaxed mb-4 max-w-3xl">
+            Individuals who need a psychological evaluation to support a private disability benefits application, employer accommodation request, or non-government benefits program.
+          </p>
+          <p class="text-site-sub text-sm leading-relaxed mb-10 max-w-3xl">
+            Note: SSA consultative exams and VA C&amp;P exams are funded separately by those agencies. This page covers private or self-requested evaluations only.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            {benefitsComponents.map((item, idx) => (
+              <div class="group p-8 theme-surface-soft border theme-border rounded-4xl hover:border-cta/30 transition-all">
+                <div class="w-10 h-10 rounded-xl bg-cta/10 flex items-center justify-center mb-6 border border-cta/20 group-hover:bg-cta transition-all">
+                  <span class="text-cta group-hover:text-cta-fg font-black text-sm">{String(idx + 1).padStart(2, '0')}</span>
+                </div>
+                <h3 class="font-serif text-site-text font-black mb-2">{item.title}</h3>
+                <p class="text-site-sub text-sm leading-relaxed">{item.detail}</p>
+              </div>
+            ))}
+          </div>
+
+          <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+            <span class="inline-flex items-center gap-2 text-xs font-bold text-site-sub bg-surface-2 border theme-border rounded-full px-4 py-2">
+              Self-pay · Not covered by health insurance — purpose is administrative, not medical treatment
+            </span>
+            <a
+              href={WIDGET_LINK}
+              aria-label="Request an appointment for a benefits or disability evaluation at Twilight Psychology"
+              class="inline-block px-8 py-3 bg-cta text-cta-fg font-black rounded-full hover:bg-cta/80 transition-all text-sm shadow-lg shadow-cta/10 shrink-0"
+            >
+              Request Appointment
+            </a>
+          </div>
+        </div>
+      </AnimatedSection>
+    </section>
+
+  </div>
+
+  <!-- FAQ -->
+  <section id="faq" class="max-w-4xl mx-auto px-4 py-16" aria-labelledby="faq-heading">
+    <h2 id="faq-heading" class="font-serif text-3xl font-black text-site-text mb-12 text-center tracking-tight">
+      Frequently Asked <span class="text-sand italic text-4xl">Questions</span>
+    </h2>
+    <div class="space-y-6">
+      {faqs.map(faq => (
+        <div class="p-8 theme-surface-soft border theme-border rounded-3xl group hover:border-cta/30 transition-all">
+          <h3 class="font-serif text-sand font-black mb-3 text-lg">{faq.q}</h3>
+          <p class="text-site-sub text-sm leading-relaxed">{faq.a}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Get Started -->
+  <section id="get-started" class="max-w-5xl mx-auto px-4 py-16 text-center" aria-labelledby="get-started-heading">
+    <div class="theme-surface-2 p-16 rounded-[4rem] text-site-text border theme-border">
+      <span class="text-cta font-black tracking-[0.3em] uppercase text-xs mb-6 block">Next Step</span>
+      <h2 id="get-started-heading" class="font-serif text-3xl md:text-5xl font-black mb-6 tracking-tight text-site-text">
+        Ready to Get Started?
+      </h2>
+      <p class="text-lg font-medium mb-10 max-w-xl mx-auto text-site-sub leading-relaxed">
+        Select the evaluation type that fits your situation above and request an appointment. Our team will confirm the right process and next steps from there.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a
+          href={WIDGET_LINK}
+          aria-label="Request an appointment for a documentation evaluation at Twilight Psychology"
+          class="inline-block px-10 py-4 bg-cta text-cta-fg font-black rounded-full hover:bg-cta/80 transition-all shadow-lg shadow-cta/20"
+        >
+          Request an Appointment
+        </a>
+        <a
+          href="/resources/new-client"
+          class="inline-block px-10 py-4 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all"
+        >
+          Steps for New Clients
+        </a>
+      </div>
+      <div class="mt-10 pt-8 border-t theme-border flex flex-wrap justify-center gap-4">
+        <a
+          href="/services/psychological-evaluations"
+          class="px-6 py-3 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all text-sm"
+          data-astro-prefetch="viewport"
+        >
+          Psychological Evaluations
+        </a>
+        <a
+          href="/specialties/psychoeducational-evaluations"
+          class="px-6 py-3 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all text-sm"
+          data-astro-prefetch="viewport"
+        >
+          Psychoeducational Evaluations
+        </a>
+        <a
+          href="/specialties/iee"
+          class="px-6 py-3 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all text-sm"
+          data-astro-prefetch="viewport"
+        >
+          Independent Educational Evaluations
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <nav class="max-w-4xl mx-auto px-6 mt-4 mb-8" aria-label="Back to specialties">
+    <a href="/specialties" class="inline-flex items-center gap-2 text-sm font-bold text-cta hover:text-cta/80 transition-colors">
+      <svg class="w-4 h-4 rotate-180" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path d="M9 5l7 7-7 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      View All Specialties
+    </a>
+  </nav>
+
+</Layout>

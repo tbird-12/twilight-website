@@ -36,7 +36,7 @@ To learn more about Elise's services or to request an appointment, visit her cli
 
 - [Elise Van Meter's clinician profile](/about/clinicians/elise-vanmeter) — Full bio, services, and current availability
 - [Adult Autism Testing in Kentucky](/blog/clinical/adult-autism-testing-kentucky) — How Twilight approaches adult autism evaluation, including high-masking presentations
-- [ADHD Testing in Lexington, KY](/blog/clinical/adhd-testing-lexington-ky) — Comprehensive ADHD assessment process for children, adolescents, and adults
+- [ADHD Testing](/services/adhd-testing) — Comprehensive ADHD assessment for children, adolescents, and adults
 - [Therapy Services](/services/therapy) — Full therapy services overview at Twilight Psychology
 - [New Client Guide](/resources/new-client) — What to expect during intake and the therapy or evaluation process
 
