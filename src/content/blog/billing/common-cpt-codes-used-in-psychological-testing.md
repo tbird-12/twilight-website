@@ -10,6 +10,16 @@ tags: ["cpt-codes", "psychological-testing", "billing", "medicaid"]
 draft: false
 ---
 
+## Quick reference — psychological testing codes
+
+| Code | What it usually means | Typical billing pattern |
+|---|---|---|
+| **90791** | Psychiatric diagnostic evaluation / intake | Usually billed once at the start of care when a diagnostic interview is completed |
+| **96136** | Test administration and scoring by a psychologist or other qualified professional, first 30 minutes | Usually the first unit for face-to-face testing time |
+| **96137** | Each additional 30 minutes of test administration and scoring | **Multiple units are commonly billed** when testing extends beyond the first 30 minutes |
+| **96130** | Testing evaluation services, first hour | Usually the first unit for clinical interpretation, record review, report writing, and feedback preparation |
+| **96131** | Each additional hour of testing evaluation services | **Multiple units are commonly billed** when interpretation and reporting require more than the first hour |
+
 **Looking to schedule or asking about a recent bill?** Our intake and billing team can help directly — [contact our office](/contact), [view our evaluation services](/services/psychological-evaluations), or [check accepted insurances](/resources/insurances-accepted) before reading on.
 
 ---
@@ -19,16 +29,6 @@ draft: false
 When families review a superbill, statement, or Explanation of Benefits, one of the most common questions is: **what do all of these codes mean?** This page explains the main codes commonly used for **psychological testing**, **developmental testing**, and the **feedback sessions** that often follow testing at Twilight Psychology. These services are billed by licensed clinicians such as LPs, T-LPs, LPAs, T-LPAs, and LPPs in Kentucky.
 
 If you are ready to schedule or have questions about billing for a specific evaluation, [contact our office](/contact) or visit our [psychological evaluations page](/services/psychological-evaluations) to learn more about our testing services. If you'd prefer to understand your insurance coverage first, see our [accepted insurances page](/resources/insurances-accepted).
-
-## Psychological testing codes
-
-| Code | What it usually means | Typical billing pattern |
-|---|---|---|
-| **90791** | Psychiatric diagnostic evaluation / intake | Usually billed once at the start of care when a diagnostic interview is completed |
-| **96136** | Test administration and scoring by a psychologist or other qualified professional, first 30 minutes | Usually the first unit for face-to-face testing time |
-| **96137** | Each additional 30 minutes of test administration and scoring | **Multiple units are commonly billed** when testing extends beyond the first 30 minutes |
-| **96130** | Testing evaluation services, first hour | Usually the first unit for clinical interpretation, record review, report writing, and feedback preparation |
-| **96131** | Each additional hour of testing evaluation services | **Multiple units are commonly billed** when interpretation and reporting require more than the first hour |
 
 ## What these psychological testing codes cover
 
@@ -124,6 +124,12 @@ Those dedicated guides are now available:
 
 - [Therapy CPT Codes Explained](/blog/billing/cpt-codes-therapy-services) — 90837, 90834, 90832, 90791, 90846, 90785, 96127, and H0032 explained
 - [Medication Management CPT Codes Explained](/blog/billing/cpt-codes-medication-management) — E/M codes and the 90833 add-on used in psychiatric prescribing visits
+
+## Ready for an evaluation?
+
+If you are navigating insurance, Medicaid, or self-pay options for a psychological evaluation, our intake team can answer specific questions about your plan and expected codes before testing begins.
+
+[View our evaluation services](/services/psychological-evaluations/) · [Contact our office](/contact/) · [Check accepted insurances](/resources/insurances-accepted/)
 
 ## Related resources
 

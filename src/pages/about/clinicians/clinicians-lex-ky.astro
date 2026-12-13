@@ -2,6 +2,63 @@
 import Layout from "../../../layouts/Layout.astro";
 import { providers, type ServiceCategory } from "../../../data/staff";
 import { Image } from "astro:assets";
+import Schema from "~/components/Schema.astro";
+import {
+  MAIN_OFFICE_STREET_ADDRESS_SCHEMA,
+  MAIN_OFFICE_CITY_STATE_ZIP,
+  PHONE_NUMBER,
+  MAIN_OFFICE_MAP_LINK,
+} from "~/data/resource";
+import { siteConfig } from "~/data/siteConfig";
+
+const [addressLocality, addressRegionAndPostalCode] = MAIN_OFFICE_CITY_STATE_ZIP.split(", ");
+const [addressRegion, postalCode] = addressRegionAndPostalCode.split(" ");
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  name: "Twilight Psychology",
+  url: siteConfig.siteUrl,
+  telephone: PHONE_NUMBER,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: MAIN_OFFICE_STREET_ADDRESS_SCHEMA,
+    addressLocality,
+    addressRegion,
+    postalCode,
+    addressCountry: "US",
+  },
+  areaServed: [
+    {
+      "@type": "City",
+      name: "Lexington",
+      containedInPlace: { "@type": "State", name: "Kentucky" },
+    },
+    {
+      "@type": "State",
+      name: "Kentucky",
+      sameAs: "https://en.wikipedia.org/wiki/Kentucky",
+    },
+  ],
+  knowsAbout: [
+    "ADHD Testing",
+    "Autism Evaluation",
+    "Psychological Evaluations",
+    "Psychoeducational Evaluations",
+    "Neuro-affirming Therapy",
+    "Child and Teen Therapy",
+    "Medication Management",
+    "Learning Disability Testing",
+  ],
+};
+
+const serviceLinks = [
+  { href: "/services/adhd-testing/", label: "ADHD Testing & Evaluation" },
+  { href: "/services/autism-testing/", label: "Autism Testing & Evaluation" },
+  { href: "/services/therapy/child-and-teen-therapy/", label: "Child & Teen Therapy" },
+  { href: "/services/psychological-evaluations/", label: "Psychological Evaluations" },
+  { href: "/services/medication-management/", label: "Medication Management" },
+];
 
 const clinicianCategories: {
   id: string;
@@ -37,6 +94,7 @@ const clinicianCategories: {
   title="Clinical Psychologists & Therapists in Lexington, KY"
   description="Meet Twilight Psychology's clinical psychologists, therapists, and prescribers in Lexington, KY for evaluations, neuro-affirming therapy, and medication support."
 >
+  <Schema slot="page-schema" schema={localBusinessSchema} />
     <div class="max-w-4xl mx-auto px-6">
       <div
         class="prose prose-lg max-w-none prose-custom
@@ -70,6 +128,36 @@ const clinicianCategories: {
             management — explore the directory below to find the right clinical match and move into the intake
             process with confidence.
           </p>
+
+          <p class="not-prose text-center mb-10">
+            <a
+              href={MAIN_OFFICE_MAP_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Get directions to Twilight Psychology on Google Maps"
+              class="text-sm font-medium text-site-sub hover:text-cta transition-colors"
+            >
+              503 Darby Creek Rd., Suite B · Lexington, KY 40509
+            </a>
+          </p>
+
+          <section aria-label="Find care by service" class="not-prose mb-10">
+            <p class="text-center text-xs font-black uppercase tracking-[0.18em] text-cta mb-4">Find care by service</p>
+            <div class="flex flex-wrap justify-center gap-3">
+              {
+                serviceLinks.map(({ href, label }) => (
+                  <a
+                    href={href}
+                    data-astro-prefetch="viewport"
+                    aria-label={`Browse ${label} at Twilight Psychology`}
+                    class="bg-surface-2 border border-border text-site-text rounded-full px-4 py-2 text-sm font-semibold hover:border-cta/40 hover:text-cta transition-colors"
+                  >
+                    {label}
+                  </a>
+                ))
+              }
+            </div>
+          </section>
 
           <nav
             class="not-prose flex flex-wrap justify-center gap-3 mb-16"

@@ -21,10 +21,16 @@ const autismSchema = {
     "adult autism testing Lexington KY",
     "autism evaluation for children Kentucky",
     "autism testing near me",
+    "autism evaluation near me Kentucky",
+    "autism screening near me",
     "ASD evaluation Lexington KY",
+    "autism testing Medicaid Kentucky",
+    "adult autism diagnosis near me",
+    "AuDHD evaluation Lexington",
+    "high masking autism evaluation Kentucky",
   ],
   description:
-    "Neuro-affirming autism evaluations in Lexington, KY at Twilight Psychology. Comprehensive ASD testing for children, teens, and adults, including high-masking presentations.",
+    "Neuro-affirming autism evaluations in Lexington, KY at Twilight Psychology. Comprehensive ASD testing for children, teens, and adults, including high-masking presentations. Insurance and Kentucky Medicaid accepted.",
   provider: {
     "@type": "MedicalOrganization",
     name: "Twilight Psychology",
@@ -33,6 +39,9 @@ const autismSchema = {
   areaServed: [
     { "@type": "City", name: "Lexington", containedIn: { "@type": "State", name: "Kentucky" } },
     { "@type": "State", name: "Kentucky" },
+    { "@type": "City", name: "Richmond", containedIn: { "@type": "State", name: "Kentucky" } },
+    { "@type": "City", name: "Georgetown", containedIn: { "@type": "State", name: "Kentucky" } },
+    { "@type": "City", name: "Nicholasville", containedIn: { "@type": "State", name: "Kentucky" } },
   ],
 };
 
@@ -129,6 +138,46 @@ const evaluationSteps = [
                 <p class="text-site-sub text-sm leading-relaxed">{step.detail}</p>
               </div>
             ))}
+          </div>
+        </section>
+        </AnimatedSection>
+
+        <AnimatedSection client:visible animation="fadeInUp" delay={350}>
+        <section class="bg-surface-soft border border-border p-10 rounded-[2.5rem]" aria-labelledby="audhd-heading">
+          <h2 id="audhd-heading" class="font-serif text-2xl font-black text-site-text mb-6 tracking-tight">
+            Autism and ADHD overlap — AuDHD
+          </h2>
+          <div class="space-y-5 text-site-text leading-relaxed">
+            <p>
+              Autism and ADHD co-occur more often than many people expect. The combination — sometimes called <strong>AuDHD</strong> — can be harder to identify because symptoms of one condition can mask or amplify symptoms of the other. Impulsivity that looks like ADHD may have an autistic driver. Attention difficulties may relate more to sensory overwhelm or executive function differences tied to autism.
+            </p>
+            <p>
+              An evaluation that considers both — rather than forcing a single-diagnosis frame — produces a more accurate clinical picture and more useful recommendations. Several of our clinicians specialize specifically in this overlap.
+            </p>
+          </div>
+          <div class="mt-6">
+            <a href="/services/adhd-testing/" class="text-cta font-black text-xs uppercase tracking-widest hover:text-site-text transition-colors">
+              ADHD Testing & Evaluation →
+            </a>
+          </div>
+        </section>
+        </AnimatedSection>
+
+        <AnimatedSection client:visible animation="fadeInUp" delay={400}>
+        <section class="bg-surface-soft border border-border-strong p-10 rounded-[2.5rem]" aria-labelledby="adult-autism-heading">
+          <h2 id="adult-autism-heading" class="font-serif text-2xl font-black text-site-text mb-6 tracking-tight">
+            Adult and high-masking autism evaluations near Lexington, KY
+          </h2>
+          <div class="space-y-5 text-site-text leading-relaxed">
+            <p>
+              Autism in adults — especially women, nonbinary individuals, and people who developed strong coping strategies early — often presents very differently from the childhood presentations that traditional screening tools were designed to capture. Many adults arrive at an evaluation after years of managing social demands, sensory experiences, and executive function challenges in ways that look "functional" from the outside.
+            </p>
+            <p>
+              Standard ADOS-2 protocols and behavioral questionnaires were developed primarily with male children in mind, which means they can miss high-masking adults even when autism is genuinely present. Our evaluators are experienced with high-masking presentations and supplement standardized tools with clinical judgment and collateral information to produce a more accurate picture.
+            </p>
+            <p>
+              Twilight Psychology serves clients from Lexington and surrounding Kentucky communities — including Richmond, Georgetown, Nicholasville, and beyond — with telehealth autism evaluations available statewide and in 40+ states via PSYPACT.
+            </p>
           </div>
         </section>
         </AnimatedSection>

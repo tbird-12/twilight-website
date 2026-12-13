@@ -1,7 +1,7 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
 import Schema from "../../../components/Schema.astro";
-import { WIDGET_LINK } from "../../../data/resource";
+import { WIDGET_LINK, PHONE_NUMBER } from "../../../data/resource";
 import PageHeroWrapper from "../../../components/PageHeroWrapper.astro";
 import AnimatedSection from "../../../components/react/primitives/AnimatedSection";
 import SidebarCta from "../../../components/react/composites/SidebarCta";
@@ -276,7 +276,23 @@ const childTherapySchema = {
             buttonHref={WIDGET_LINK}
             target="_blank"
             rel="noopener noreferrer"
+            buttonAriaLabel="Schedule a child or teen therapy intake at Twilight Psychology in Lexington, KY"
           />
+
+          <div class="bg-surface-soft border border-border p-6 rounded-3xl">
+            <p class="text-xs font-black uppercase tracking-widest text-cta mb-2">Call our office</p>
+            <p class="text-sm text-site-sub leading-relaxed mb-3">
+              Prefer to speak with someone before scheduling? Our intake team can answer questions about clinician fit, insurance, and current availability.
+            </p>
+            <a
+              href={`tel:${PHONE_NUMBER}`}
+              aria-label="Call Twilight Psychology to ask about child and teen therapy in Lexington, KY"
+              class="inline-flex items-center gap-2 text-sm font-black text-cta hover:text-site-text transition-colors"
+            >
+              (859) 687-5843
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
 
           <div class="p-6 bg-cta/10 rounded-3xl border border-cta/20">
             <p class="text-xs font-black uppercase tracking-[0.24em] text-cta mb-2">
@@ -325,6 +341,7 @@ const childTherapySchema = {
                 href={WIDGET_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Request a child or teen therapy intake at Twilight Psychology"
                 class="inline-flex items-center gap-2 rounded-full bg-cta px-5 py-2.5 text-sm font-black text-cta-fg hover:bg-cta/80 transition-all"
               >
                 Request an intake

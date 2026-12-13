@@ -5,6 +5,7 @@ interface SidebarCtaProps {
   description?: string;
   buttonLabel: string;
   buttonHref: string;
+  buttonAriaLabel?: string;
   variant?: 'default' | 'highlight';
   items?: Array<{ text: string }>;
   className?: string;
@@ -17,6 +18,7 @@ export default function SidebarCta({
   description,
   buttonLabel,
   buttonHref,
+  buttonAriaLabel,
   variant = 'default',
   items,
   className = '',
@@ -67,6 +69,7 @@ export default function SidebarCta({
           href={buttonHref}
           target={target}
           rel={rel}
+          aria-label={buttonAriaLabel}
           className={`inline-flex items-center rounded-xl px-6 py-3 text-sm font-black transition-all duration-200 hover:scale-[1.02] ${
             isHighlight
               ? 'bg-site-bg text-cta hover:bg-site-bg/90'

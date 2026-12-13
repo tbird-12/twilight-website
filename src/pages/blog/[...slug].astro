@@ -45,6 +45,7 @@ const {
   category,
   author,
   tags,
+  faqItems,
   heroImage,
   heroImageAlt,
 } = post.data;
@@ -180,6 +181,16 @@ const breadcrumbSchema = {
   ],
 };
 
+const faqSchema = faqItems ? {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map(({ q, a }) => ({
+    "@type": "Question",
+    name: q,
+    acceptedAnswer: { "@type": "Answer", text: a },
+  })),
+} : null;
+
 // Contextual site links based on blog category (4–5 per category, most relevant first)
 const categoryResourceLinks: Record<string, Array<{ label: string; href: string; desc: string }>> = {
   billing: [
@@ -233,7 +244,7 @@ const resourceLinks = categoryResourceLinks[category] || categoryResourceLinks.a
   image={ogImage}
   imageAlt={heroImageAlt || `${title} preview image`}
 >
-  <Schema slot="page-schema" schemas={[articleSchema, breadcrumbSchema]} />
+  <Schema slot="page-schema" schemas={faqSchema ? [articleSchema, breadcrumbSchema, faqSchema] : [articleSchema, breadcrumbSchema]} />
   <article class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
     <!-- Breadcrumb -->
     <nav class="flex items-center gap-2 text-xs text-site-sub mb-8" aria-label="Breadcrumb">

@@ -46,8 +46,30 @@ const faqs = [
   {
     q: "How much does it cost for a learning disability evaluation?",
     a: "Learning disability evaluations are tailored to the complexity of the referral question and the assessment battery required. We review the expected scope with families up front so they understand the level of testing and documentation involved."
-  }
+  },
+  {
+    q: "Can a dyslexia evaluation help with school accommodations and IEP planning?",
+    a: "Yes. A comprehensive dyslexia evaluation at Twilight Psychology produces written documentation that meets the evidence standards Kentucky schools require for IEP, 504, and accommodation decisions. The report details reading, phonological processing, spelling, and related scores so the school team has what they need to act."
+  },
+  {
+    q: "Does dyslexia testing also cover dyscalculia and dysgraphia?",
+    a: "Our evaluations can assess dyslexia, dyscalculia (mathematics), and dysgraphia (written expression) within the same battery when multiple concerns are present. The specific measures depend on the referral question and what the clinical picture suggests."
+  },
+  {
+    q: "Is dyslexia testing available near me in central Kentucky?",
+    a: "Twilight Psychology is located in Lexington, KY and serves families from Lexington, Richmond, Georgetown, Nicholasville, and surrounding central Kentucky communities. We also offer telehealth options for portions of the evaluation process when clinically appropriate."
+  },
 ];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map(({ q, a }) => ({
+    "@type": "Question",
+    name: q,
+    acceptedAnswer: { "@type": "Answer", text: a },
+  })),
+};
 
 const siteUrl = Astro.site || new URL("https://www.twilightpsychology.com");
 const pageUrl = new URL(Astro.url.pathname, siteUrl).href;
@@ -66,6 +88,10 @@ const dyslexiaSchema = {
     "dyslexia evaluation Lexington",
     "IEP evaluation near me",
     "504 evaluation Lexington KY",
+    "dyscalculia testing near me Kentucky",
+    "dysgraphia evaluation near me",
+    "twice exceptional testing Kentucky",
+    "2e evaluation Lexington KY",
   ],
   description:
     "Dyslexia and learning disability testing in Lexington, KY at Twilight Psychology, including dysgraphia, dyscalculia, and IEP/504 documentation for schools.",
@@ -77,6 +103,9 @@ const dyslexiaSchema = {
   areaServed: [
     { "@type": "City", name: "Lexington", containedIn: { "@type": "State", name: "Kentucky" } },
     { "@type": "State", name: "Kentucky" },
+    { "@type": "City", name: "Richmond", containedIn: { "@type": "State", name: "Kentucky" } },
+    { "@type": "City", name: "Georgetown", containedIn: { "@type": "State", name: "Kentucky" } },
+    { "@type": "City", name: "Nicholasville", containedIn: { "@type": "State", name: "Kentucky" } },
   ],
 };
 ---
@@ -86,6 +115,7 @@ const dyslexiaSchema = {
   description="Learning disability testing in Lexington, KY — dyslexia, dysgraphia, dyscalculia evaluations with IEP or 504 documentation. Schedule an evaluation today."
 >
   <Schema slot="page-schema" schema={dyslexiaSchema} />
+  <Schema slot="page-schema" schema={faqSchema} />
     
     <PageHeroWrapper
       title="Learning Disabilities"
@@ -96,8 +126,8 @@ const dyslexiaSchema = {
     />
 
     <AnimatedSection client:visible animation="fadeInUp" delay={100}>
-    <section class="max-w-7xl mx-auto px-4 py-24">
-        <h2 class="font-serif text-4xl font-black text-site-text mb-16 text-center lg:text-left">Learning Profiles We <span class="text-cta">Differentiate</span></h2>
+    <section class="max-w-7xl mx-auto px-4 py-24" aria-labelledby="learning-profiles-heading">
+        <h2 id="learning-profiles-heading" class="font-serif text-4xl font-black text-site-text mb-16 text-center lg:text-left">Learning Profiles We <span class="text-cta">Differentiate</span></h2>
         <div class="grid md:grid-cols-3 gap-8">
             {learningDisabilities.map(ld => (
               <div class="p-10 theme-surface-soft border theme-border rounded-[2.5rem] theme-hover-surface transition-all">
@@ -110,12 +140,34 @@ const dyslexiaSchema = {
     </section>
     </AnimatedSection>
 
+    <AnimatedSection client:visible animation="fadeInUp" delay={150}>
+    <section class="max-w-7xl mx-auto px-4 mb-16" aria-labelledby="geo-heading">
+        <div class="bg-surface-soft border border-border p-10 rounded-[2.5rem]">
+            <h2 id="geo-heading" class="font-serif text-2xl font-black text-site-text mb-5 tracking-tight">
+                Dyslexia testing near Lexington, KY
+            </h2>
+            <div class="space-y-4 text-site-text leading-relaxed">
+                <p>
+                    Twilight Psychology offers dyslexia and learning disability evaluations in Lexington, KY, serving families from Lexington, Richmond, Georgetown, Nicholasville, and surrounding central Kentucky communities. If you are searching for dyslexia testing near you, our Lexington office provides the comprehensive, school-ready documentation that families need.
+                </p>
+                <p>
+                    Our evaluations are self-pay specialty services. Families who need broader psychoeducational testing — including IQ, achievement, and processing scores for IEP or 504 planning — can pair a dyslexia evaluation with our full{" "}
+                    <a href="/specialties/psychoeducational-evaluations/" class="text-cta hover:underline font-semibold" data-astro-prefetch="viewport">
+                        psychoeducational evaluation
+                    </a>
+                    , which covers the complete battery most school teams require.
+                </p>
+            </div>
+        </div>
+    </section>
+    </AnimatedSection>
+
     <AnimatedSection client:visible animation="fadeInUp" delay={200}>
-    <section class="max-w-7xl mx-auto px-4 mb-24">
+    <section class="max-w-7xl mx-auto px-4 mb-24" aria-labelledby="integrated-heading">
           <div class="theme-surface-2 border border-cta/20 p-12 rounded-[3rem] relative overflow-hidden">
             <div class="absolute top-0 right-0 p-12 text-8xl text-site-text/5 font-black">ADHD</div>
             <div class="max-w-2xl relative z-10">
-                <h2 class="font-serif text-3xl font-black text-site-text mb-6">Integrated Understanding</h2>
+                <h2 id="integrated-heading" class="font-serif text-3xl font-black text-site-text mb-6">Integrated Understanding</h2>
                 <p class="text-site-text text-lg leading-relaxed">
                   We believe the strongest evaluations do more than assign a label. They clarify whether a learning disability stands alone or whether it overlaps with <strong>ADHD</strong>, anxiety, giftedness, or another factor that changes how support should be designed.
                 </p>
@@ -132,8 +184,8 @@ const dyslexiaSchema = {
     </section>
     </AnimatedSection>
 
-    <section id="faq" class="max-w-4xl mx-auto px-4 py-24">
-        <h2 class="font-serif text-3xl font-black text-site-text mb-12 text-center tracking-tight">Frequently Asked <span class="text-sand italic text-4xl">Questions</span></h2>
+    <section id="faq" class="max-w-4xl mx-auto px-4 py-24" aria-labelledby="faq-heading">
+        <h2 id="faq-heading" class="font-serif text-3xl font-black text-site-text mb-12 text-center tracking-tight">Frequently Asked <span class="text-sand italic text-4xl">Questions</span></h2>
         <div class="space-y-6">
             {faqs.map(faq => (
                 <div class="p-8 theme-surface-soft border theme-border rounded-3xl group hover:border-cta/30 transition-all">
@@ -144,9 +196,9 @@ const dyslexiaSchema = {
         </div>
     </section>
 
-    <section class="max-w-4xl mx-auto px-4 pb-8">
+    <section class="max-w-4xl mx-auto px-4 pb-8" aria-labelledby="blog-resources-heading">
       <div class="bg-surface-soft border border-border p-8 rounded-[2.5rem]">
-        <h3 class="font-serif text-lg font-black text-site-text mb-4">From Our Blog</h3>
+        <h3 id="blog-resources-heading" class="font-serif text-lg font-black text-site-text mb-4">From Our Blog</h3>
         <ul class="space-y-3 text-sm">
           <li>
             <a href="/blog/clinical/dyslexia-learning-disability-testing-lexington-ky" class="text-cta hover:underline font-semibold">Dyslexia and Learning Disability Testing in Lexington, KY</a>
@@ -160,18 +212,18 @@ const dyslexiaSchema = {
       </div>
     </section>
 
-    <section class="max-w-7xl mx-auto px-4 py-24 text-center">
+    <section class="max-w-7xl mx-auto px-4 py-24 text-center" aria-labelledby="cta-heading">
         <div class="theme-surface-2 p-16 rounded-[4rem] text-site-text border theme-border">
-          <h2 class="font-serif text-3xl md:text-4xl font-bold mb-8 tracking-tight text-site-text">Ready for a clearer learning picture?</h2>
+          <h2 id="cta-heading" class="font-serif text-3xl md:text-4xl font-bold mb-8 tracking-tight text-site-text">Ready for a clearer learning picture?</h2>
           <p class="text-lg font-medium mb-10 max-w-xl mx-auto text-site-sub italic">Schedule a comprehensive evaluation to better understand strengths, barriers, and the kind of support that will actually fit.</p>
             <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
-                <a href={WIDGET_LINK} class="inline-block px-10 py-4 bg-cta/90 text-cta-fg font-bold rounded-full hover:bg-cta transition-all">
+                <a href={WIDGET_LINK} aria-label="Request a dyslexia or learning disability evaluation appointment" class="inline-block px-10 py-4 bg-cta/90 text-cta-fg font-bold rounded-full hover:bg-cta transition-all" data-astro-prefetch="viewport">
                     Request Appointment
                 </a>
-                <a href="/services/psychological-evaluations" class="inline-block px-8 py-4 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all">
-                    Psychological Evaluations
+                <a href="/specialties/psychoeducational-evaluations/" aria-label="Learn about full psychoeducational evaluations including IQ and achievement testing" class="inline-block px-8 py-4 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all" data-astro-prefetch="viewport">
+                    Psychoeducational Evaluations
                 </a>
-                <a href="/specialties/iee" class="inline-block px-8 py-4 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all">
+                <a href="/specialties/iee/" aria-label="Learn about Independent Educational Evaluations (IEE) in Kentucky" class="inline-block px-8 py-4 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all" data-astro-prefetch="viewport">
                     IEE in Kentucky
                 </a>
             </div>

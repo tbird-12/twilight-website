@@ -12,7 +12,15 @@
 /about/samantha-rodarte         /about/staff/samantha-rodarte          301
 /about/stephen-shu              /contact                               301
 /about/tiffany-roundtree        /about/clinicians/tiffany-roundtree    301
-/about/mission-vision-values    /about/twilight-psychology             301
+# Single-hop to /about/ — avoids the two-hop chain through /about/twilight-psychology/
+/about/mission-vision-values    /about/                                301
+/about/mission-vision-values/   /about/                                301
+
+# ── Legacy /about/staff/ slugs (still drawing Search Console impressions) ────
+/about/staff/ashley-perkins     /about/clinicians/clinicians-lex-ky    301
+/about/staff/ashley-perkins/    /about/clinicians/clinicians-lex-ky/   301
+/about/staff/samantha-rodarte   /about/clinicians/clinicians-lex-ky    301
+/about/staff/samantha-rodarte/  /about/clinicians/clinicians-lex-ky/   301
 
 # ── Legacy /specialities/ (misspelled) → /specialties/ ──────────────────────
 /specialities                              /specialties                              301

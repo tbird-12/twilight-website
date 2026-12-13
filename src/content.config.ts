@@ -25,6 +25,7 @@ const blog = defineCollection({
       category: z.enum(BLOG_CATEGORIES),
       author: z.string().default("Twilight Psychology Team"),
       tags: z.array(z.string()).optional(),
+      faqItems: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
       heroImage: image().optional(),
       heroImageAlt: z.string().optional(),
       draft: z.boolean().default(false),

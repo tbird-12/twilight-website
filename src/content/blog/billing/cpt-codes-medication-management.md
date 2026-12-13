@@ -12,6 +12,8 @@ draft: false
 
 > **Disclaimer:** CPT and HCPCS coding depends on medical necessity, documentation, payer rules, and the services actually provided. This page is for general education only and is not a guarantee of coverage or payment.
 
+If you are ready to schedule or have questions about medication management services and billing, visit our [Medication Management service page](/services/medication-management/) or [contact our office](/contact/).
+
 If you have received services with our psychiatric Nurse Practitioner, your [Explanation of Benefits (EOB)](/blog/billing/understanding-your-eob) may show codes that look different from therapy or testing codes. Medication management visits use **Evaluation and Management (E/M)** codes — a different code family from psychotherapy — along with add-ons when psychotherapy is provided during the same encounter. This guide explains each of the codes you are most likely to see.
 
 Insurance and Kentucky Medicaid are accepted for medication management services. See our [accepted insurance page](/resources/insurances-accepted) for the current panel list, and our [Medication Management](/services/medication-management) service page for a general overview.
@@ -184,6 +186,10 @@ Controlled substance prescriptions (e.g., stimulants for ADHD) are subject to yo
 If you have questions about coverage for a specific code, our billing team can help. [Contact us](/contact) before or after your visit.
 
 ---
+
+## Schedule medication management
+
+Insurance and Kentucky Medicaid are accepted for medication management. [View our Medication Management page](/services/medication-management/) for clinician details, age ranges, and scheduling information.
 
 ## Related resources
 
