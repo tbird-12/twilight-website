@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 
 type DirectionKey = 'N' | 'NE' | 'E' | 'SE' | 'S' | 'SW' | 'W' | 'NW';
@@ -89,10 +89,24 @@ function labelPosition(dir: DirectionKey): {
 export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: SpecialtyCompassProps) {
   const [hovered, setHovered] = useState<DirectionKey | null>(null);
   const [active,  setActive]  = useState<DirectionKey>(() => nodes[0]?.direction ?? 'N');
+  const [isVisible, setIsVisible] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
   const reduced = useReducedMotion();
 
+  // Track viewport visibility to pause the auto-rotate interval when off-screen
   useEffect(() => {
-    if (reduced) return;
+    const el = rootRef.current;
+    if (!el) return;
+    const obs = new IntersectionObserver(
+      ([entry]) => setIsVisible(entry.isIntersecting),
+      { threshold: 0.1 },
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (reduced || !isVisible) return;
     const dirs = [...nodes]
       .sort((a, b) => CLOCK_ANGLES[a.direction] - CLOCK_ANGLES[b.direction])
       .map(n => n.direction);
@@ -104,13 +118,13 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
       });
     }, 2400);
     return () => window.clearInterval(id);
-  }, [nodes, reduced]);
+  }, [nodes, reduced, isVisible]);
 
   const highlighted = hovered ?? active;
   const activeNode  = nodes.find(n => n.direction === active) ?? nodes[0];
 
   return (
-    <div className="sc-root">
+    <div className="sc-root" ref={rootRef}>
 
       {/* ══ DESKTOP: compass left · specialty list right ══════════════ */}
       <div className="sc-desktop">

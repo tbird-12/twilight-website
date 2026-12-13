@@ -127,7 +127,7 @@ const qualityCareItems = [
   <div class="home-twilight homepage-shell bg-site-bg">
     <section
       aria-label="Neuro-affirming psychology services in Kentucky"
-      class="homepage-panel homepage-panel-hero aurora-surface relative isolate overflow-hidden px-4"
+      class="homepage-panel homepage-panel-hero relative isolate overflow-hidden px-4"
     >
       <div class="homepage-hero-atmosphere" aria-hidden="true"></div>
       <CelestialDivider type="noctilucent" />
@@ -149,7 +149,6 @@ const qualityCareItems = [
       ></div>
       <!-- Decorative dot-grid background -->
       <div class="qc-dot-grid" aria-hidden="true"></div>
-      <CelestialDivider type="compass" />
       <div class="hp-section-inner mx-auto max-w-5xl px-4 sm:px-6">
         <header class="hp-section-header">
           <p class="hp-eyebrow">Sound Familiar?</p>
@@ -180,7 +179,6 @@ const qualityCareItems = [
       aria-labelledby="services-heading"
       class="hp-section hp-section--alt homepage-panel-services relative isolate overflow-hidden px-4"
     >
-      <CelestialDivider type="comet" />
       <div class="hp-section-inner mx-auto max-w-5xl px-4 sm:px-6">
         <header class="hp-section-header hp-section-header--row">
           <div>
@@ -252,7 +250,7 @@ const qualityCareItems = [
       aria-labelledby="specialty-heading"
       class="hp-section homepage-panel-care relative isolate overflow-hidden px-4"
     >
-      <CelestialDivider type="crescent" />
+      <CelestialDivider type="orbital" />
       <div class="sc-section-inner mx-auto max-w-5xl px-4 sm:px-6 w-full">
         <header class="hp-section-header">
           <div class="flex flex-wrap items-baseline gap-x-4 gap-y-2 mb-3">
@@ -278,7 +276,6 @@ const qualityCareItems = [
 
     <!-- ════════════════ FROM OUR BLOG ════════════════ -->
     <section aria-labelledby="blog-heading" class="hp-section hp-section--alt homepage-panel-blog relative isolate overflow-hidden px-4">
-      <CelestialDivider type="orbital" />
       <div class="hp-section-inner mx-auto max-w-5xl px-4 sm:px-6">
         <header class="hp-section-header hp-section-header--row">
           <div>
@@ -345,7 +342,6 @@ const qualityCareItems = [
       aria-label="Get started with Twilight Psychology"
       class="hp-section homepage-panel-cta relative isolate overflow-hidden px-4"
     >
-      <CelestialDivider type="ursa-minor" />
       <div class="hp-section-inner mx-auto max-w-5xl text-center">
         <p class="hp-eyebrow justify-center">Next Step</p>
         <h2
@@ -379,7 +375,7 @@ const qualityCareItems = [
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Request an appointment with Twilight Psychology"
-            class="px-4 sm:px-10 py-2.5 sm:py-4 text-xs sm:text-base bg-cta text-cta-fg border border-button-border font-black rounded-full transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-cta/50 shadow-lg hover:shadow-2xl hover:shadow-cta/30 hover:-translate-y-1 hover:scale-105"
+            class="px-4 sm:px-10 py-2.5 sm:py-4 text-sm sm:text-base bg-cta text-cta-fg border border-button-border font-black rounded-full transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-cta/50 shadow-lg hover:shadow-2xl hover:shadow-cta/30 hover:-translate-y-1 hover:scale-105"
           >
             Request an Appointment
           </a>
@@ -387,7 +383,7 @@ const qualityCareItems = [
             href="/resources/new-client/"
             aria-label="Read the Twilight Psychology new client guide"
             data-astro-prefetch="viewport"
-            class="px-4 sm:px-10 py-2.5 sm:py-4 text-xs sm:text-base theme-surface-2 text-site-text border theme-border-strong font-black rounded-full theme-hover-surface transition-all hover:scale-105 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2"
+            class="px-4 sm:px-10 py-2.5 sm:py-4 text-sm sm:text-base theme-surface-2 text-site-text border theme-border-strong font-black rounded-full theme-hover-surface transition-all hover:scale-105 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2"
           >
             New Client Guide
           </a>
@@ -444,7 +440,6 @@ const qualityCareItems = [
     :global(html.dark) .home-twilight .homepage-panel-care,
     :global(html.dark) .home-twilight .homepage-panel-blog,
     :global(html.dark) .home-twilight .homepage-panel-cta {
-      background-color: transparent;
       background-image:
         radial-gradient(ellipse 65% 42% at 78% 18%, oklch(0.42 0.045 260 / 0.05), transparent 76%);
     }
@@ -465,15 +460,9 @@ const qualityCareItems = [
       filter: drop-shadow(0 0 1rem oklch(0.42 0.026 245 / 0.08));
     }
 
-    :global(html.dark) .home-twilight .homepage-panel-problem :global(.celestial-accent),
-    :global(html.dark) .home-twilight .homepage-panel-services :global(.celestial-accent),
+    /* Celestial accent for specialty (orbital) — warm amber in dark mode */
     :global(html.dark) .home-twilight .homepage-panel-care :global(.celestial-accent) {
       color: oklch(0.68 0.045 38 / 0.72);
-    }
-
-    :global(html.dark) .home-twilight .homepage-panel-blog :global(.celestial-accent),
-    :global(html.dark) .home-twilight .homepage-panel-cta :global(.celestial-accent) {
-      color: oklch(0.72 0.032 245 / 0.72);
     }
 
     .homepage-shell::before {
@@ -499,6 +488,13 @@ const qualityCareItems = [
 
     .hp-section--alt {
       background-color: var(--theme-surface);
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    /* Prevent double border where two alt sections are adjacent (Problem → Services) */
+    .hp-section--alt + .hp-section--alt {
+      border-top: none;
     }
 
     :root.light .hp-section--alt {
@@ -513,10 +509,9 @@ const qualityCareItems = [
       padding-bottom: 3.5rem;
     }
 
-    /* ── Panel backgrounds ───────────────────────────────────────────── */
+    /* ── Panel backgrounds — accent radial gradients only; bg-color handled by hp-section--alt ── */
 
     .homepage-panel-problem {
-      background-color: oklch(0.175 0.010 285);
       background-image: radial-gradient(ellipse 80% 60% at 15% 60%, rgba(var(--rgb-accent-alt), 0.09), transparent);
     }
 
@@ -536,25 +531,20 @@ const qualityCareItems = [
     }
 
     .homepage-panel-care {
-      background-color: oklch(0.163 0.013 240);
       background-image: radial-gradient(ellipse 70% 60% at 88% 50%, rgba(var(--rgb-accent-alt), 0.12), transparent);
     }
 
     .homepage-panel-services {
-      background-color: oklch(0.150 0.007 265);
       background-image: radial-gradient(ellipse 60% 60% at 88% 50%, rgba(var(--rgb-accent-alt), 0.08), transparent);
     }
 
     .homepage-panel-cta {
-      background-color: oklch(0.155 0.015 278);
       background-image:
         radial-gradient(ellipse 80% 65% at 50% 25%, rgba(var(--rgb-accent-alt), 0.10), transparent),
         radial-gradient(ellipse 50% 40% at 10% 80%, rgba(var(--rgb-accent-alt), 0.05), transparent);
     }
 
-    /* Blog section — no panel class in HTML; own class added below */
     .homepage-panel-blog {
-      background-color: oklch(0.172 0.008 292);
       background-image: radial-gradient(ellipse 60% 50% at 85% 40%, rgba(var(--rgb-accent-alt), 0.06), transparent);
     }
 
@@ -664,15 +654,6 @@ const qualityCareItems = [
       width: 32rem;
       height: 32rem;
       background: rgba(var(--rgb-accent-alt), 0.32);
-    }
-
-    .homepage-panel-glow-right {
-      right: -8%;
-      top: 20%;
-      width: 32rem;
-      height: 32rem;
-      background: rgba(var(--rgb-accent-alt), 0.24);
-      animation-delay: 8s;
     }
 
     /* ── Eyebrow / section label ─────────────────────────────────────── */
@@ -834,17 +815,25 @@ const qualityCareItems = [
     .hp-blog-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 0;
+      gap: 1rem;
     }
 
+    /* Mobile: card-style blog posts for visual richness */
     .hp-blog-card {
       display: flex;
       flex-direction: column;
-      padding: 1.75rem 0;
-      border-top: 1px solid rgba(var(--rgb-accent), 0.07);
+      padding: 1.5rem;
+      background-color: var(--color-surface-2);
+      border: 1px solid var(--color-border);
+      border-radius: 1rem;
       text-decoration: none;
       color: inherit;
-      transition: border-color 0.2s ease;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .hp-blog-card:hover {
+      border-color: var(--color-cta);
+      box-shadow: 0 4px 16px oklch(0 0 0 / 0.08);
     }
 
 
@@ -935,26 +924,25 @@ const qualityCareItems = [
         gap: 2rem;
       }
 
-      .hp-list-item {
-        grid-template-columns: 3.5rem 1fr 1.25rem;
-        gap: 1.25rem 2rem;
-        padding: 2.25rem 0;
-      }
-
       .hp-blog-grid {
         grid-template-columns: repeat(3, 1fr);
         gap: 0 2rem;
       }
 
+      /* Desktop: left-border list style, reset mobile card treatment */
       .hp-blog-card {
-        padding: 0 0 0 1.5rem;
-        border-top: none;
+        padding: 1.75rem 0 1.75rem 1.5rem;
+        background-color: transparent;
+        border: none;
+        border-radius: 0;
         border-left: 2px solid rgba(var(--rgb-accent), 0.08);
-        border-bottom: none;
+        box-shadow: none;
       }
 
       .hp-blog-card:hover {
-        border-left-color: var(--theme-cta);
+        border-color: transparent;
+        border-left-color: var(--color-cta);
+        box-shadow: none;
       }
 
       .hp-stats-grid {
@@ -1006,13 +994,13 @@ const qualityCareItems = [
       /* Restore sane vertical spacing — the in-flow celestial art
          provides the visual section opener above the heading. */
       .hp-section-inner {
-        padding-top: 3rem;
-        padding-bottom: 5.5rem;
+        padding-top: 4rem;
+        padding-bottom: 4rem;
       }
 
       .sc-section-inner {
-        padding-top: 3rem;
-        padding-bottom: 5.5rem;
+        padding-top: 4rem;
+        padding-bottom: 4rem;
       }
 
       .homepage-panel-inner {
@@ -1051,23 +1039,15 @@ const qualityCareItems = [
       }
     }
 
-    /* ── Light-mode resets for dark-specific panel backgrounds ─────── */
-    /* The oklch background-color values above are dark-mode only.
-       In light mode, transparent restores the normal light surface colors. */
-    :root.light .homepage-panel-problem,
-    :root.light .homepage-panel-services,
-    :root.light .homepage-panel-care,
-    :root.light .homepage-panel-blog,
-    :root.light .homepage-panel-cta {
-      background-color: transparent;
-    }
-
+    /* ── Light-mode resets for panel accent gradients ─────────────── */
     :root.light .homepage-panel-glow-left {
       background: rgba(var(--rgb-accent), 0.12);
     }
 
-    :root.light .homepage-panel-glow-right {
-      background: rgba(var(--rgb-accent-alt), 0.10);
+    /* Suppress continuous gradientShift on the CTA section heading — it's
+       not visible at that scroll depth and wastes GPU cycles. */
+    .homepage-panel-cta .display-gradient-text {
+      animation: none;
     }
 
     /* ── Reduced motion ──────────────────────────────────────────────── */

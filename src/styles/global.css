@@ -482,11 +482,44 @@
 
   .site-footer {
     background-color: var(--theme-site-footer);
-    border-top: 1px solid var(--theme-border);
+    border-top: 1px solid var(--theme-border-strong);
     min-height: 100vh;
     display: flex;
     align-items: center;
     @apply py-20 px-6 md:py-24 lg:py-28;
+  }
+
+  .site-footer::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: clamp(3.5rem, 8vw, 6rem);
+    pointer-events: none;
+    z-index: 1;
+    background: linear-gradient(
+      180deg,
+      color-mix(in oklab, var(--theme-site-bg) 42%, transparent),
+      transparent
+    );
+  }
+
+  .site-footer::after {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 1px;
+    pointer-events: none;
+    z-index: 1;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      color-mix(in oklab, var(--theme-icon) 26%, transparent) 25%,
+      color-mix(in oklab, var(--theme-icon) 68%, transparent) 50%,
+      color-mix(in oklab, var(--theme-icon) 26%, transparent) 75%,
+      transparent
+    );
+    box-shadow:
+      0 0 1rem color-mix(in oklab, var(--theme-icon) 12%, transparent);
   }
 
   :root.dark .site-footer {
@@ -495,7 +528,7 @@
     --theme-site-footer: oklch(0.095 0.010 275);
     --theme-border: oklch(0.68 0.025 250 / 0.24);
     --theme-icon: oklch(0.746 0.16 233);
-    border-top-color: transparent;
+    border-top-color: color-mix(in oklab, var(--theme-icon) 18%, transparent);
   }
 
   @media (max-width: 767px) {
@@ -734,7 +767,7 @@
     .aurora-surface::after  { animation: auroraDriftReverse 28s ease-in-out infinite alternate; }
   }
 
-  @media (min-width: 40rem) {
+  @media (min-width: 30rem) {
     .bento-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
