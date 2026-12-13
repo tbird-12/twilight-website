@@ -96,6 +96,14 @@ These conventions have been reviewed and applied across all pages. Do not sugges
 ### Routing
 - Specialty pages live at `/specialties/` (correct spelling). Never use `/specialities/` (misspelling — corrected sitewide in May 2026).
 
+### Search Intent Ownership
+- Give every indexable URL one primary search intent and one core phrase. Do not create or revise service, specialty, blog, and clinician URLs to compete for the same phrase and geography.
+- Service and specialty pages own transactional phrases: the service, primary geography, eligibility, availability, insurance/payment path, and the action to start care.
+- Blog posts own informational questions around that service: what it is, signs and symptoms, what to expect, comparisons, and decision guidance. Link to the service page instead of repeating its complete transactional copy.
+- Clinician pages own provider-specific intent: credentials, age ranges, conditions treated, modalities, license states, insurance participation, and clinician-specific availability. Do not use them to duplicate a service landing page.
+- Before adding a core phrase to a page, identify the existing page that owns it. Update that owner and link related pages with distinct anchor text rather than creating a near-duplicate URL.
+- When changing an established page's primary intent, verify existing internal links, blog links, schema `name` and keywords, title, H1, description, and any legacy URL redirects remain aligned.
+
 ### Messaging Conventions
 - Turnaround for self-pay evaluations: **7 days** from intake to report delivery.
 - Self-pay waitlist: **3 weeks**.

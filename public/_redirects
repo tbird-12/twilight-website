@@ -29,3 +29,11 @@
 /client-resources/fees-and-insurance                /resources/fees    301
 /client-resources/location                          /about/locations   301
 /client-resources/online-testing-and-insurance-faq  /resources/faq     301
+
+# ── Legacy /services/ aliases ────────────────────────────────────────────────
+/services/adhd-testing-ky              /services/adhd-testing              301
+/services/autism-testing-ky            /services/autism-testing            301
+/services/autism-therapy-ky            /services/therapy                   301
+/services/diagnostic-interviews-ky     /services/psychological-evaluations 301
+/services/intellectual-disabilities-ky /services/psychological-evaluations 301
+/services/notary-services             /specialties/adoption-evaluations   301

@@ -279,10 +279,14 @@ Before committing any change that touches layouts, blog pages, or new pages, run
 - [ ] `description` prop / frontmatter is 140–160 chars, no trailing period
 - [ ] `title` / frontmatter `title` is sentence case, ≤70 chars
 - [ ] All `noindex` pages are in `sitemapExcludedPaths`
+- [ ] Every indexable URL has one primary search intent and one owning page for its core phrase
+- [ ] Service pages target transactional/local intent; blog posts target distinct informational questions
+- [ ] Related service, blog, and clinician pages link together without duplicating the same title, H1, or primary phrase
 
 **Redirects**
 - [ ] New legacy alias has a `301` line in `public/_redirects`
 - [ ] Old URL added to `sitemapExcludedPaths`
+- [ ] Every existing `LegacyRedirectPage` path has a matching server-level `301` redirect
 
 **Security**
 - [ ] Every `target="_blank"` in `.astro`/`.tsx` has `rel="noopener noreferrer"`
