@@ -4,7 +4,7 @@
 
 # ── Legacy /about/ clinician slugs ──────────────────────────────────────────
 /about/emeli-evans              /about/clinicians/emeli-evans          301
-/about/heather-cornett          /about/clinicians/heather-cornett      301
+/about/heather-cornett          /about/clinicians/heather-cornett/     301
 /about/jatana-boggs             /services/therapy/clinicians           301
 /about/jonica-davis             /about/clinicians/jonica-davis         301
 /about/mike-burns               /about/clinicians/michael-burns        301
@@ -37,3 +37,22 @@
 /services/diagnostic-interviews-ky     /services/psychological-evaluations 301
 /services/intellectual-disabilities-ky /services/psychological-evaluations 301
 /services/notary-services             /specialties/adoption-evaluations   301
+
+# ── Cannibalizing blog posts → canonical service/specialty pages ─────────────
+# These posts outrank their own service pages for local queries; redirect both
+# slash and no-slash forms so Cloudflare intercepts them before serving static HTML.
+/blog/clinical/adhd-testing-lexington-ky                                  /services/adhd-testing/               301
+/blog/clinical/adhd-testing-lexington-ky/                                 /services/adhd-testing/               301
+/blog/clinical/autism-evaluation-lexington-ky                             /services/autism-testing/             301
+/blog/clinical/autism-evaluation-lexington-ky/                            /services/autism-testing/             301
+/blog/clinical/dyslexia-learning-disability-testing-lexington-ky          /specialties/dyslexia-testing/        301
+/blog/clinical/dyslexia-learning-disability-testing-lexington-ky/         /specialties/dyslexia-testing/        301
+/blog/clinical/couples-counseling-lexington-ky                            /services/therapy/couples-counseling/ 301
+/blog/clinical/couples-counseling-lexington-ky/                           /services/therapy/couples-counseling/ 301
+
+# ── Additional missing old-site URLs ─────────────────────────────────────────
+/catalog/                      /resources/              301
+/catalog                       /resources/              301
+/about/twilight-psychology/    /about/                  301
+/specialties/IEE/              /specialties/iee/        301
+/specialties/pda-profile/      /specialties/            301

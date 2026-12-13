@@ -7,7 +7,7 @@ pubDate: 2026-05-28
 category: clinical
 author: "Twilight Psychology Team"
 tags: ["dyslexia", "learning-disability", "psychoeducational", "lexington-ky", "iep", "504", "reading"]
-draft: false
+draft: true
 ---
 
 When a child is struggling to read, keep up with schoolwork, or perform in ways that do not match what parents and teachers know the child is capable of, families often reach a point where they need a clear answer. **Dyslexia testing** and **learning disability evaluations** are the formal way to get that answer — and to produce documentation that schools and other providers can actually use.

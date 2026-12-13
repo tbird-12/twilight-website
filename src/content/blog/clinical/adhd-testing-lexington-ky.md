@@ -7,7 +7,7 @@ pubDate: 2026-05-27
 category: clinical
 author: "Twilight Psychology Team"
 tags: ["adhd", "adhd-testing", "adhd-evaluation", "lexington-ky", "adult-adhd", "neurodivergent"]
-draft: false
+draft: true
 ---
 
 Searching for **ADHD testing in Lexington, KY** usually means one of two things: a family is trying to understand a child's behavior at school or home, or an adult is trying to explain a pattern that has followed them for years without a clear name. Either way, the evaluation process starts with the same question — not "does this person have ADHD," but "what is actually going on, and what does this person need?"

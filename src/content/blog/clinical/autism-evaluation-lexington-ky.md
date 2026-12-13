@@ -7,7 +7,7 @@ pubDate: 2026-05-27
 category: clinical
 author: "Twilight Psychology Team"
 tags: ["autism", "autism-testing", "autism-evaluation", "lexington-ky", "adult-autism", "asd", "neurodivergent"]
-draft: false
+draft: true
 ---
 
 People searching for **autism testing in Lexington, KY** arrive at that search from very different places. Some are parents whose child has been flagged by a school or pediatrician and needs a formal evaluation. Some are teenagers who have started to recognize something about themselves that feels important to name. And a growing number are adults — often women, often people who spent decades masking — who are finally asking a question they have wondered about for a long time.
