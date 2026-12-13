@@ -101,8 +101,9 @@ const specialtyEvaluationLinks = [
       <AnimatedSection client:visible animation="fadeInUp" delay={100}>
       <section
         class="bg-surface-soft backdrop-blur-md border border-border p-6 md:p-10 rounded-[2.5rem]"
+        aria-labelledby="eval-intro-heading"
       >
-        <h2 class="font-serif text-3xl font-black text-site-text mb-6 tracking-tight">
+        <h2 id="eval-intro-heading" class="font-serif text-3xl font-black text-site-text mb-6 tracking-tight">
           Specialty Depth, Faster Access, Clearer Reports
         </h2>
         <p class="text-site-text leading-relaxed text-base md:text-lg mb-6">
@@ -125,8 +126,8 @@ const specialtyEvaluationLinks = [
       </AnimatedSection>
 
       <AnimatedSection client:visible animation="fadeInUp" delay={200}>
-      <section>
-        <h2 class="font-serif text-2xl font-black text-site-text mb-10 tracking-tight">
+      <section aria-labelledby="eval-areas-heading">
+        <h2 id="eval-areas-heading" class="font-serif text-2xl font-black text-site-text mb-10 tracking-tight">
           Areas of Specialization
         </h2>
         <div class="grid sm:grid-cols-2 gap-6">
@@ -158,8 +159,8 @@ const specialtyEvaluationLinks = [
       </AnimatedSection>
 
       <AnimatedSection client:visible animation="fadeInUp" delay={300}>
-      <section class="bg-surface-2 border border-border-strong p-6 md:p-10 rounded-[2.5rem]">
-        <h2 class="font-serif text-2xl font-black text-site-text mb-6 tracking-tight">
+      <section class="bg-surface-2 border border-border-strong p-6 md:p-10 rounded-[2.5rem]" aria-labelledby="eval-insurance-heading">
+        <h2 id="eval-insurance-heading" class="font-serif text-2xl font-black text-site-text mb-6 tracking-tight">
           When insurance may apply
         </h2>
         <div class="space-y-5 text-site-text leading-relaxed">
@@ -188,6 +189,48 @@ const specialtyEvaluationLinks = [
             path that matches that purpose instead of presenting it as covered
             treatment.
           </p>
+        </div>
+      </section>
+      </AnimatedSection>
+
+      <AnimatedSection client:visible animation="fadeInUp" delay={400}>
+      <section class="bg-surface-soft border border-border p-6 md:p-10 rounded-[2.5rem]" aria-labelledby="child-eval-pathway-heading">
+        <h2 id="child-eval-pathway-heading" class="font-serif text-2xl font-black text-site-text mb-6 tracking-tight">
+          Evaluation pathways for children and teens
+        </h2>
+        <div class="space-y-5 text-site-text leading-relaxed">
+          <p>
+            Referrals for children and teens often come from schools, pediatricians, or parents who have noticed academic, behavioral, or developmental concerns. Each service below answers a different question — evaluation determines what is present, therapy builds skills and support, and medication management addresses neurobiological factors when appropriate.
+          </p>
+          <div class="grid sm:grid-cols-3 gap-4 mt-6">
+            <a
+              href="/services/adhd-testing/"
+              data-astro-prefetch="viewport"
+              class="p-5 bg-surface-2/50 border border-border hover:border-cta/30 rounded-2xl text-sm font-bold text-site-text hover:text-cta transition-colors"
+              aria-label="ADHD and autism evaluations for children and teens"
+            >
+              <span class="block text-xs font-black uppercase tracking-widest text-cta mb-2">Diagnostic</span>
+              ADHD & Autism Evaluations
+            </a>
+            <a
+              href="/specialties/psychoeducational-evaluations/"
+              data-astro-prefetch="viewport"
+              class="p-5 bg-surface-2/50 border border-border hover:border-cta/30 rounded-2xl text-sm font-bold text-site-text hover:text-cta transition-colors"
+              aria-label="Psychoeducational evaluations for school and IEP planning"
+            >
+              <span class="block text-xs font-black uppercase tracking-widest text-cta mb-2">School & Learning</span>
+              Psychoeducational Evaluations
+            </a>
+            <a
+              href="/services/therapy/child-and-teen-therapy/"
+              data-astro-prefetch="viewport"
+              class="p-5 bg-surface-2/50 border border-border hover:border-cta/30 rounded-2xl text-sm font-bold text-site-text hover:text-cta transition-colors"
+              aria-label="Therapy and support for children and teens"
+            >
+              <span class="block text-xs font-black uppercase tracking-widest text-cta mb-2">Treatment</span>
+              Child & Teen Therapy
+            </a>
+          </div>
         </div>
       </section>
       </AnimatedSection>

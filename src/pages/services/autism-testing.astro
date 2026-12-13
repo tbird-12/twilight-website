@@ -66,7 +66,7 @@ const evaluationSteps = [
 ---
 
 <Layout
-  title="Autism Testing Lexington KY"
+  title="Autism Testing KY"
   description="Neuro-affirming autism evaluations in Lexington, KY. Insurance and Kentucky Medicaid accepted. High-masking and PDA-trait presentations welcome."
 >
   <Schema slot="page-schema" schema={autismSchema} />
@@ -84,8 +84,8 @@ const evaluationSteps = [
       <div class="lg:col-span-2 space-y-12">
         
         <AnimatedSection client:visible animation="fadeInUp" delay={100}>
-        <section class="bg-surface-soft backdrop-blur-md border border-border p-10 rounded-[2.5rem]">
-          <h2 class="font-serif text-3xl font-black text-site-text mb-6 tracking-tight">Autism testing in Lexington, KY</h2>
+        <section class="bg-surface-soft backdrop-blur-md border border-border p-10 rounded-[2.5rem]" aria-labelledby="autism-intro-heading">
+          <h2 id="autism-intro-heading" class="font-serif text-3xl font-black text-site-text mb-6 tracking-tight">Autism testing in Lexington, KY</h2>
           <div class="space-y-6 text-site-text leading-relaxed text-lg">
             <p>
               Twilight Psychology provides comprehensive autism evaluations in Lexington, KY for
@@ -106,8 +106,8 @@ const evaluationSteps = [
         </AnimatedSection>
 
         <AnimatedSection client:visible animation="fadeInUp" delay={200}>
-        <section class="bg-surface-soft border border-border-strong p-10 rounded-[2.5rem]">
-          <h2 class="font-serif text-2xl font-black text-site-text mb-8 tracking-tight">Our Diagnostic Approach</h2>
+        <section class="bg-surface-soft border border-border-strong p-10 rounded-[2.5rem]" aria-labelledby="diagnostic-approach-heading">
+          <h2 id="diagnostic-approach-heading" class="font-serif text-2xl font-black text-site-text mb-8 tracking-tight">Our Diagnostic Approach</h2>
           <p class="text-site-sub mb-8">
             While ADOS-2 is available for diagnosis, we prefer to use state-of-the-art testing tools including but not
             limited to ADOS-2, ADI-R, MIGDAS-2, CARS-2, or a tailored combination depending on presenting concerns, age,
@@ -128,8 +128,8 @@ const evaluationSteps = [
         </AnimatedSection>
 
         <AnimatedSection client:visible animation="fadeInUp" delay={300}>
-        <section>
-          <h2 class="font-serif text-2xl font-black text-site-text mb-10 text-center lg:text-left tracking-tight">The Testing Timeline</h2>
+        <section aria-labelledby="testing-timeline-heading">
+          <h2 id="testing-timeline-heading" class="font-serif text-2xl font-black text-site-text mb-10 text-center lg:text-left tracking-tight">The Testing Timeline</h2>
           <div class="grid sm:grid-cols-2 gap-6">
             {evaluationSteps.map((step, i) => (
               <div class="group p-8 bg-surface-soft hover:bg-surface-2/50 border border-border hover:border-cta/30 rounded-3xl transition-all duration-300">
@@ -178,6 +178,38 @@ const evaluationSteps = [
             <p>
               Twilight Psychology serves clients from Lexington and surrounding Kentucky communities — including Richmond, Georgetown, Nicholasville, and beyond — with telehealth autism evaluations available statewide and in 40+ states via PSYPACT.
             </p>
+          </div>
+        </section>
+        </AnimatedSection>
+
+        <AnimatedSection client:visible animation="fadeInUp" delay={450}>
+        <section class="bg-surface-soft border border-border p-10 rounded-[2.5rem]" aria-labelledby="child-autism-heading">
+          <h2 id="child-autism-heading" class="font-serif text-2xl font-black text-site-text mb-6 tracking-tight">
+            Autism evaluations for children and teens
+          </h2>
+          <div class="space-y-5 text-site-text leading-relaxed">
+            <p>
+              Autism presents differently across age groups, and a child's evaluation looks meaningfully different from an adult's. For younger children, we incorporate parent interviews, developmental history, and behavioral observation; for school-age children and teens, teacher input, school records, and collateral information help build a complete picture.
+            </p>
+            <p>
+              Families often come to us after a school suggested testing, after another provider's assessment felt incomplete, or after a child received a diagnosis of ADHD or anxiety without exploring whether autism — including PDA-trait presentations — was part of the picture. Insurance and Kentucky Medicaid are accepted for covered pediatric referrals; self-pay is available when the referral needs a broader battery.
+            </p>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-4">
+            <a
+              href="/services/therapy/child-and-teen-therapy/"
+              class="text-cta font-black text-xs uppercase tracking-widest hover:text-site-text transition-colors"
+              data-astro-prefetch="viewport"
+            >
+              Child & Teen Therapy →
+            </a>
+            <a
+              href="/specialties/psychoeducational-evaluations/"
+              class="text-cta font-black text-xs uppercase tracking-widest hover:text-site-text transition-colors"
+              data-astro-prefetch="viewport"
+            >
+              Psychoeducational Evaluations →
+            </a>
           </div>
         </section>
         </AnimatedSection>
@@ -235,7 +267,8 @@ const evaluationSteps = [
           <p class="font-bold inverted-text text-sm mb-8 opacity-80 italic">
             Self-pay autism evaluations can often be completed with a full report within {SELF_PAY_REPORT_TURNAROUND_DAYS} days of intake. Insurance timelines depend on authorization and the testing hours your plan approves.
           </p>
-          <a href={WIDGET_LINK} 
+          <a href={WIDGET_LINK}
+             aria-label="Book an autism evaluation at Twilight Psychology"
              class="block w-full py-4 bg-site-bg text-site-text text-center font-black rounded-xl hover:scale-105 transition-all duration-300 shadow-lg shadow-black/10">
             Book Evaluation
           </a>

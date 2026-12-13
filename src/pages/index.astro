@@ -18,6 +18,37 @@ const recentPosts = (await getCollection("blog", ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, 3);
 
+const pathways = [
+  {
+    tag: "Specialty & Documentation",
+    title: "I need a specialty evaluation or independent documentation",
+    desc: "School, legal, benefits, adoption, guardianship, ESA, IEE, or any referral needing a broader battery or formal documentation beyond standard insurance scope.",
+    icon: "lucide:file-text",
+    link: "/specialties/",
+  },
+  {
+    tag: "ADHD & Autism",
+    title: "I need ADHD or autism diagnostic clarity",
+    desc: "Comprehensive evaluations for children, teens, and adults — including high-masking presentations and AuDHD. Insurance and Kentucky Medicaid accepted.",
+    icon: "lucide:brain",
+    link: "/services/psychological-evaluations/",
+  },
+  {
+    tag: "Child & Teen",
+    title: "I need help for my child or teen",
+    desc: "Evaluation, therapy, and medication support for children and teens — ADHD, autism, anxiety, school challenges, and behavioral concerns. Insurance accepted.",
+    icon: "lucide:baby",
+    link: "/services/therapy/child-and-teen-therapy/",
+  },
+  {
+    tag: "Therapy & Medication",
+    title: "I need therapy or medication support",
+    desc: "Evidence-based, neuro-affirming therapy and psychiatric medication management for adults — virtual appointments available across Kentucky.",
+    icon: "lucide:heart-handshake",
+    link: "/services/therapy/",
+  },
+];
+
 const stats = [
   { label: "Evaluations", value: "2400+" },
   { label: "Years Experience", value: "8+" },
@@ -149,6 +180,55 @@ const qualityCareItems = [
         class="homepage-panel-inner homepage-hero-inner relative z-10 mx-auto max-w-6xl text-center px-4 sm:px-6"
       >
         <HeroSectionWrapper />
+      </div>
+    </section>
+
+    <!-- ════════════════ PATHWAY CHOOSER ════════════════ -->
+    <section
+      aria-labelledby="pathway-heading"
+      class="hp-section hp-section--alt relative isolate overflow-hidden px-4"
+    >
+      <div class="hp-section-inner mx-auto max-w-5xl px-4 sm:px-6">
+        <header class="hp-section-header">
+          <p class="hp-eyebrow">Find the Right Starting Point</p>
+          <h2 id="pathway-heading" class="hp-heading font-serif font-black">
+            What brings you here?
+          </h2>
+        </header>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          {
+            pathways.map((p) => (
+              <a
+                href={p.link}
+                aria-label={`${p.title} — explore ${p.tag} at Twilight Psychology`}
+                data-astro-prefetch="viewport"
+                class="group flex flex-col gap-3 p-7 bg-surface-soft hover:bg-surface-2/50 border border-border hover:border-cta/30 rounded-3xl transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2"
+              >
+                <div class="flex items-center gap-3 mb-1">
+                  <Icon
+                    name={p.icon}
+                    class="w-5 h-5 shrink-0"
+                    style="color: var(--color-icon);"
+                    aria-hidden="true"
+                  />
+                  <span class="text-[11px] font-black uppercase tracking-widest text-site-sub/80">
+                    {p.tag}
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg font-black text-site-text tracking-tight group-hover:text-cta transition-colors">
+                  {p.title}
+                </h3>
+                <p class="text-sm text-site-sub leading-relaxed">{p.desc}</p>
+                <span
+                  aria-hidden="true"
+                  class="mt-auto text-xs font-black uppercase tracking-widest text-cta/80 group-hover:text-cta transition-colors"
+                >
+                  Learn more →
+                </span>
+              </a>
+            ))
+          }
+        </div>
       </div>
     </section>
 
