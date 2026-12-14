@@ -31,7 +31,13 @@ function WordReveal({ text, accentWord, baseDelay = 0 }: { text: string; accentW
         return (
           <span
             key={idx}
-            style={{ display: 'inline-block', overflow: 'hidden', verticalAlign: 'baseline' }}
+            style={{
+              display: 'inline-block',
+              overflow: 'hidden',
+              verticalAlign: 'baseline',
+              padding: '0.12em 0',
+              margin: '-0.12em 0',
+            }}
           >
             <span
               className={`${isAccent ? 'text-cta' : ''} motion-reduce:[animation:none!important]`}
