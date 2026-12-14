@@ -36,12 +36,54 @@ function ArrowIcon({ direction }: { direction: CarouselDirection }) {
   );
 }
 
+function PauseIcon() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      aria-hidden="true"
+    >
+      <path
+        d="M6 3v14M14 3v14"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+function PlayIcon() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      aria-hidden="true"
+    >
+      <path
+        d="M5 3l12 7-12 7V3z"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        fill="currentColor"
+      />
+    </svg>
+  );
+}
+
 export default function QualityCareCards({ items }: QualityCareCardsProps) {
   const [activeIndex, setActiveIndex] = useState(items.length > 1 ? 1 : 0);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
   const [isHovered, setIsHovered] = useState(false);
   const [isFocused, setIsFocused] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(true);
   const rootRef = useRef<HTMLDivElement>(null);
   const movingRef = useRef(false);
   const reduced = useReducedMotion();
@@ -56,7 +98,12 @@ export default function QualityCareCards({ items }: QualityCareCardsProps) {
     if (!root || itemCount < 2) return;
 
     const observer = new IntersectionObserver(
-      ([entry]) => setIsVisible(entry.isIntersecting),
+      ([entry]) => {
+        setIsVisible(entry.isIntersecting);
+        if (entry.isIntersecting) {
+          setIsPlaying(true);
+        }
+      },
       { threshold: 0.2 },
     );
 
@@ -87,6 +134,7 @@ export default function QualityCareCards({ items }: QualityCareCardsProps) {
     if (
       reduced ||
       !isVisible ||
+      !isPlaying ||
       isHovered ||
       isFocused ||
       isTransitioning ||
@@ -104,6 +152,7 @@ export default function QualityCareCards({ items }: QualityCareCardsProps) {
   }, [
     isFocused,
     isHovered,
+    isPlaying,
     isTransitioning,
     isVisible,
     itemCount,
@@ -218,6 +267,15 @@ export default function QualityCareCards({ items }: QualityCareCardsProps) {
         </div>
 
         <div className="qc-carousel-controls">
+          <button
+            type="button"
+            className="qc-carousel-button"
+            aria-label={isPlaying ? 'Pause autoplay' : 'Resume autoplay'}
+            disabled={itemCount < 2}
+            onClick={() => setIsPlaying(!isPlaying)}
+          >
+            {isPlaying ? <PauseIcon /> : <PlayIcon />}
+          </button>
           <button
             type="button"
             className="qc-carousel-button"

@@ -63,7 +63,6 @@ const services = [
   {
     title: "High-Masking & Specialty Evaluations",
     kicker: "Autism · ADHD · PDA-informed",
-    desc: `Specialty-depth evaluations for high-masking autism, ADHD, and PDA profiles that most practices refer out. Children, teens, and adults. Self-pay reports in ${SELF_PAY_REPORT_TURNAROUND_DAYS} days.`,
     icon: "lucide:brain",
     link: "/services/psychological-evaluations/",
     cardClass: "homepage-service-card--feature",
@@ -71,7 +70,6 @@ const services = [
   {
     title: "ADHD Testing & Evaluation",
     kicker: "All ages · Insurance + Medicaid",
-    desc: `Comprehensive ADHD evaluations — neuro-affirming, covering children, teens, and adults. Insurance and Kentucky Medicaid accepted. Self-pay reports in ${SELF_PAY_REPORT_TURNAROUND_DAYS} days.`,
     icon: "lucide:zap",
     link: "/services/adhd-testing/",
     cardClass: "homepage-service-card--side",
@@ -79,7 +77,6 @@ const services = [
   {
     title: "Psychoeducational Evaluations",
     kicker: "IEP, 504 & school advocacy",
-    desc: "Full psychoeducational battery — IQ, achievement, and processing scores that school teams need for IEP, 504, and accommodation decisions.",
     icon: "lucide:graduation-cap",
     link: "/specialties/psychoeducational-evaluations/",
     cardClass: "homepage-service-card--side",
@@ -87,7 +84,6 @@ const services = [
   {
     title: "Child & Teen Therapy",
     kicker: "Ages 3–18 · Insurance",
-    desc: "Neuro-affirming therapy for children and teens — ADHD, autism, anxiety, school refusal, and behavioral challenges. Insurance and Kentucky Medicaid accepted.",
     icon: "lucide:baby",
     link: "/services/therapy/child-and-teen-therapy/",
     cardClass: "homepage-service-card--side",
@@ -95,7 +91,6 @@ const services = [
   {
     title: "Therapy",
     kicker: "Ages 3–99 · Insurance accepted",
-    desc: "Evidence-based, neuro-affirming therapy for ages 3–99 with broad insurance participation — often the natural next step after an evaluation.",
     icon: "lucide:heart-handshake",
     link: "/services/therapy/",
     cardClass: "homepage-service-card--side",
@@ -103,21 +98,18 @@ const services = [
   {
     title: "Medication Management",
     kicker: "Virtual options · Insurance accepted",
-    desc: "Individualized psychiatric care through two Nurse Practitioners — including virtual appointments and stimulant prescriptions for ADHD when clinically appropriate.",
     icon: "lucide:stethoscope",
     link: "/services/medication-management/",
   },
   {
     title: "Group Therapy",
     kicker: "Adult & Teen Groups · In-Person",
-    desc: "Neuro-affirming group therapy in Lexington — adult skills group focused on parasocial relationships, and a teen social skills group built around D&D. Insurance accepted.",
     icon: "lucide:users",
     link: "/services/therapy/group-therapy/",
   },
   {
     title: "Couples Counseling",
     kicker: "Adults · Self-pay · Immediate Openings",
-    desc: "Neuro-affirming couples counseling for adults with Danielle Morgan, LCSW — focused on communication, intimacy, conflict resolution, and affirming care for LGBTQIA+ and non-traditional relationships.",
     icon: "lucide:users-2",
     link: "/services/therapy/couples-counseling/",
   },
@@ -341,16 +333,13 @@ const qualityCareItems = [
                 </p>
                 <h3 class="mb-3 font-serif text-lg sm:text-xl font-black text-site-text tracking-tight group-hover:text-cta transition-colors">
                   {service.title}
-                </h3>
-                <p class="mb-4 text-xs sm:text-sm leading-relaxed text-site-sub">
-                  {service.desc}
-                </p>
+                </h3>                
 
                 <span
                   aria-hidden="true"
                   class="mt-auto inline-flex items-center gap-3 text-xs font-black uppercase tracking-widest text-cta/80 group-hover:text-cta transition-colors"
                 >
-                  Explore {service.title}
+                  Explore More
                   <span
                     class="w-8 h-px bg-cta/30 group-hover:w-12 group-hover:bg-cta transition-all"
                     aria-hidden="true"
