@@ -326,7 +326,7 @@ const faqs = [
   </div>
 
   <!-- FAQ -->
-  <section id="faq" class="max-w-4xl mx-auto px-4 py-16" aria-labelledby="faq-heading">
+  <section id="faq" class="scroll-mt-28 max-w-4xl mx-auto px-4 py-16" aria-labelledby="faq-heading">
     <h2 id="faq-heading" class="font-serif text-3xl font-black text-site-text mb-12 text-center tracking-tight">
       Frequently Asked <span class="text-sand italic text-4xl">Questions</span>
     </h2>
@@ -341,7 +341,7 @@ const faqs = [
   </section>
 
   <!-- Get Started -->
-  <section id="get-started" class="max-w-5xl mx-auto px-4 py-16 text-center" aria-labelledby="get-started-heading">
+  <section id="get-started" class="scroll-mt-28 max-w-5xl mx-auto px-4 py-16 text-center" aria-labelledby="get-started-heading">
     <div class="theme-surface-2 p-16 rounded-[4rem] text-site-text border theme-border">
       <span class="text-cta font-black tracking-[0.3em] uppercase text-xs mb-6 block">Next Step</span>
       <h2 id="get-started-heading" class="font-serif text-3xl md:text-5xl font-black mb-6 tracking-tight text-site-text">
@@ -401,25 +401,3 @@ const faqs = [
   </nav>
 
 </Layout>
-
-<script>
-  const hashTargets = new Set(["adoption", "guardianship", "esa", "benefits", "faq", "get-started"]);
-
-  function alignDocumentationHash(): void {
-    const hash = decodeURIComponent(window.location.hash.slice(1));
-    if (!hashTargets.has(hash)) return;
-
-    const target = document.getElementById(hash);
-    if (!target) return;
-
-    requestAnimationFrame(() => {
-      target.scrollIntoView({ block: "start", behavior: "auto" });
-    });
-  }
-
-  if (document.readyState === "complete") {
-    alignDocumentationHash();
-  } else {
-    window.addEventListener("load", alignDocumentationHash, { once: true });
-  }
-</script>

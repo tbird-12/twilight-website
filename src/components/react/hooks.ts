@@ -42,7 +42,9 @@ export function useScrollLock() {
   }, []);
 
   const unlock = useCallback(() => {
-    scrollLockCount = Math.max(0, scrollLockCount - 1);
+    if (scrollLockCount === 0) return;
+
+    scrollLockCount--;
     if (scrollLockCount === 0) {
       document.body.style.position = '';
       document.body.style.top = '';
