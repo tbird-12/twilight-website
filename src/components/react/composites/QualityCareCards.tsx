@@ -1,4 +1,4 @@
-import { useState, useCallback } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 
 interface QualityCareItem {
@@ -12,108 +12,232 @@ interface QualityCareCardsProps {
   items: QualityCareItem[];
 }
 
-export default function QualityCareCards({ items }: QualityCareCardsProps) {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
-  const reduced = useReducedMotion();
+type CarouselDirection = -1 | 1;
 
-  const toggle = useCallback((index: number) => {
-    setOpenIndex((prev) => (prev === index ? null : index));
-  }, []);
+const AUTOPLAY_DWELL_MS = 2000;
+
+function ArrowIcon({ direction }: { direction: CarouselDirection }) {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      aria-hidden="true"
+    >
+      <path
+        d={direction === -1 ? 'M12.5 4 6.5 10l6 6M7 10h8' : 'm7.5 4 6 6-6 6M13 10H5'}
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+export default function QualityCareCards({ items }: QualityCareCardsProps) {
+  const [activeIndex, setActiveIndex] = useState(items.length > 1 ? 1 : 0);
+  const [isTransitioning, setIsTransitioning] = useState(false);
+  const [isVisible, setIsVisible] = useState(false);
+  const [isHovered, setIsHovered] = useState(false);
+  const [isFocused, setIsFocused] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const movingRef = useRef(false);
+  const reduced = useReducedMotion();
+  const itemCount = items.length;
+  const slides = itemCount > 1 ? [items[itemCount - 1], ...items, items[0]] : items;
+  const currentItemIndex = itemCount
+    ? (activeIndex - 1 + itemCount) % itemCount
+    : 0;
+
+  useEffect(() => {
+    const root = rootRef.current;
+    if (!root || itemCount < 2) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => setIsVisible(entry.isIntersecting),
+      { threshold: 0.2 },
+    );
+
+    observer.observe(root);
+    return () => observer.disconnect();
+  }, [itemCount]);
+
+  const move = useCallback(
+    (direction: CarouselDirection) => {
+      if (itemCount < 2 || movingRef.current) return;
+
+      if (reduced) {
+        setActiveIndex((index) => {
+          const nextItemIndex = (index - 1 + direction + itemCount) % itemCount;
+          return nextItemIndex + 1;
+        });
+        return;
+      }
+
+      movingRef.current = true;
+      setIsTransitioning(true);
+      setActiveIndex((index) => index + direction);
+    },
+    [itemCount, reduced],
+  );
+
+  useEffect(() => {
+    if (
+      reduced ||
+      !isVisible ||
+      isHovered ||
+      isFocused ||
+      isTransitioning ||
+      itemCount < 2
+    ) {
+      return;
+    }
+
+    const timeoutId = window.setTimeout(
+      () => move(1),
+      AUTOPLAY_DWELL_MS,
+    );
+
+    return () => window.clearTimeout(timeoutId);
+  }, [
+    isFocused,
+    isHovered,
+    isTransitioning,
+    isVisible,
+    itemCount,
+    move,
+    reduced,
+  ]);
+
+  const handleTransitionEnd = () => {
+    if (activeIndex === 0 || activeIndex === itemCount + 1) {
+      setIsTransitioning(false);
+      setActiveIndex(activeIndex === 0 ? itemCount : 1);
+      window.requestAnimationFrame(() => {
+        movingRef.current = false;
+      });
+      return;
+    }
+
+    movingRef.current = false;
+    setIsTransitioning(false);
+  };
+
+  if (itemCount === 0) return null;
 
   return (
-    <div className="qc-grid">
-      {items.map((item, i) => {
-        const isOpen = openIndex === i;
-        return (
-          <div
-            key={i}
-            className={`qc-card${isOpen ? ' qc-card--open' : ''}`}
-            style={
-              reduced
-                ? undefined
-                : {
-                    animationName: 'blurIn',
-                    animationDuration: '480ms',
-                    animationFillMode: 'both',
-                    animationTimingFunction: 'cubic-bezier(0.4, 0, 0.2, 1)',
-                    animationDelay: `${i * 65}ms`,
-                  }
-            }
-          >
-            <button
-              id={`qc-trigger-${i}`}
-              type="button"
-              className="qc-card-trigger"
-              onClick={() => toggle(i)}
-              aria-expanded={isOpen}
-              aria-controls={`qc-panel-${i}`}
-            >
-              <div className="qc-card-header">
-                <span className="qc-card-num" aria-hidden="true">
-                  {String(i + 1).padStart(2, '0')}
-                </span>
-                <div className="qc-card-header-body">
-                  <p className="qc-card-issue">&ldquo;{item.issue}&rdquo;</p>
-                  <h3 className="qc-card-title">{item.title}</h3>
-                </div>
-              </div>
-              <div className="qc-card-explore-row">
-                <span className="qc-card-explore">Show details</span>
-                <span
-                  className={`qc-card-chevron${isOpen ? ' qc-card-chevron--open' : ''}`}
-                  aria-hidden="true"
-                >
-                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
-                    <path
-                      d="M4 6l4 4 4-4"
-                      stroke="currentColor"
-                      strokeWidth="1.75"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </span>
-              </div>
-            </button>
+    <div
+      ref={rootRef}
+      className="qc-carousel"
+      role="region"
+      aria-roledescription="carousel"
+      aria-label="The gaps we close"
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={() => setIsHovered(false)}
+      onFocusCapture={() => setIsFocused(true)}
+      onBlurCapture={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) {
+          setIsFocused(false);
+        }
+      }}
+    >
+      <div className="qc-viewport" aria-live="off">
+        <div
+          className={`qc-track${isTransitioning ? ' qc-track--transitioning' : ''}`}
+          style={{ transform: `translateX(-${activeIndex * 100}%)` }}
+          onTransitionEnd={handleTransitionEnd}
+        >
+          {slides.map((item, slideIndex) => {
+            const isActive = slideIndex === activeIndex;
+            const displayedNumber =
+              itemCount === 1
+                ? 1
+                : ((slideIndex - 1 + itemCount) % itemCount) + 1;
 
-            <div
-              id={`qc-panel-${i}`}
-              role="region"
-              aria-labelledby={`qc-trigger-${i}`}
-              aria-hidden={!isOpen}
-              className={`qc-card-panel${isOpen ? ' qc-card-panel--open' : ''}`}
-            >
-              <div className="qc-card-panel-inner">
-                <p className="qc-card-desc">{item.desc}</p>
-                <a
-                  href={item.link}
-                  className="qc-card-link"
-                  aria-label={`Learn about ${item.title}`}
-                  data-astro-prefetch="viewport"
-                  tabIndex={isOpen ? 0 : -1}
-                >
-                  Learn more
-                  <svg
-                    width="13"
-                    height="13"
-                    viewBox="0 0 16 16"
-                    fill="none"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M3 8h10M9 4l4 4-4 4"
-                      stroke="currentColor"
-                      strokeWidth="1.75"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </a>
+            return (
+              <div
+                className="qc-slide"
+                key={`${item.title}-${slideIndex}`}
+                role="group"
+                aria-roledescription="slide"
+                aria-label={`${displayedNumber} of ${itemCount}: ${item.title}`}
+                aria-hidden={!isActive}
+              >
+                <article className="qc-card">
+                  <div className="qc-card-heading">
+                    <span className="qc-card-num" aria-hidden="true">
+                      {String(displayedNumber).padStart(2, '0')}
+                    </span>
+                    <div>
+                      <p className="qc-card-issue">&ldquo;{item.issue}&rdquo;</p>
+                      <h3 className="qc-card-title">{item.title}</h3>
+                    </div>
+                  </div>
+
+                  <div className="qc-card-content">
+                    <p className="qc-card-desc">{item.desc}</p>
+                    <a
+                      href={item.link}
+                      className="qc-card-link"
+                      aria-label={`Learn more: ${item.title}`}
+                      data-astro-prefetch="viewport"
+                      tabIndex={isActive ? 0 : -1}
+                    >
+                      Learn more
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M3 8h10M9 4l4 4-4 4"
+                          stroke="currentColor"
+                          strokeWidth="1.75"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+                      </svg>
+                    </a>
+                  </div>
+                </article>
               </div>
-            </div>
-          </div>
-        );
-      })}
+            );
+          })}
+        </div>
+      </div>
+
+      <div className="qc-carousel-footer">
+        <div className="qc-carousel-count" aria-label={`Card ${currentItemIndex + 1} of ${itemCount}`}>
+          <span aria-hidden="true">{String(currentItemIndex + 1).padStart(2, '0')}</span>
+          <span className="qc-carousel-count-divider" aria-hidden="true" />
+          <span aria-hidden="true">{String(itemCount).padStart(2, '0')}</span>
+        </div>
+
+        <div className="qc-carousel-controls">
+          <button
+            type="button"
+            className="qc-carousel-button"
+            aria-label="Show previous gap"
+            disabled={itemCount < 2 || isTransitioning}
+            onClick={() => move(-1)}
+          >
+            <ArrowIcon direction={-1} />
+          </button>
+          <button
+            type="button"
+            className="qc-carousel-button"
+            aria-label="Show next gap"
+            disabled={itemCount < 2 || isTransitioning}
+            onClick={() => move(1)}
+          >
+            <ArrowIcon direction={1} />
+          </button>
+        </div>
+      </div>
     </div>
   );
 }
