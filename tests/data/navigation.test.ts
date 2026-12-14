@@ -2,6 +2,7 @@ import { describe, it, expect } from "vitest";
 import {
   aboutMenuItems,
   allServicesMenuItems,
+  allSpecialtiesMenuItems,
   clientResourcesMenuItems,
   getNavigationItemHref,
   isNavigationNestedItem,
@@ -53,6 +54,15 @@ describe("navigation data", () => {
   it("servicesMenuItems and specialtiesMenuItems are non-empty", () => {
     expect(servicesMenuItems.length).toBeGreaterThan(0);
     expect(specialtiesMenuItems.length).toBeGreaterThan(0);
+  });
+
+  it("mobile and desktop specialty menus use the same entries", () => {
+    expect(allSpecialtiesMenuItems).toEqual(specialtiesMenuItems);
+    expect(
+      allSpecialtiesMenuItems.some(
+        (item) => item.slug === "documentation-evaluations",
+      ),
+    ).toBe(true);
   });
 
   it("servicesMenuItems is capped at 4 items for the nav dropdown", () => {

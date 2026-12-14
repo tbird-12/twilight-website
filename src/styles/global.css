@@ -1517,6 +1517,7 @@ a[class*="rounded-"] {
   cursor: pointer;
   padding: 0.25rem;
   color: inherit;
+  text-decoration: none;
   touch-action: manipulation;
 }
 

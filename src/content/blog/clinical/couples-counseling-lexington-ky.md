@@ -52,7 +52,7 @@ This means couples counseling is handled on a **self-pay basis** in most cases, 
 
 Danielle specializes in working with neurodivergent couples, LGBTQIA+ relationships, and partners exploring kink and non-traditional structures. She helps couples reduce shame, navigate differences without requiring masking, and build connection that reflects both partners' values.
 
-**Couples counseling rates:** $120 per 60-minute session (self-pay). Contact our intake team or review Danielle's clinician profile for current availability.
+**Couples counseling rates:** $150 per 60-minute session (self-pay). Contact our intake team or review the current clinician profile for availability.
 
 ## How to get started
 

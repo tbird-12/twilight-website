@@ -34,6 +34,18 @@ const ACCENT_SUBTLE = 'color-mix(in srgb, var(--color-icon) 11%, transparent)';
 const ACCENT_MID    = 'color-mix(in srgb, var(--color-icon) 30%, transparent)';
 const DESKTOP_SPOKE_START = 10;
 const DESKTOP_SPOKE_END   = 37;
+const COALESCED_SPECIALTY_HREFS: Record<string, string> = {
+  'adoption-evaluations': '/specialties/documentation-evaluations/#adoption',
+  'benefits-evaluations': '/specialties/documentation-evaluations/#benefits',
+  'guardianship-evaluations': '/specialties/documentation-evaluations/#guardianship',
+  'esa-evaluations': '/specialties/documentation-evaluations/#esa',
+};
+
+function specialtyHref(node: CompassNode): string {
+  return node.href
+    ?? COALESCED_SPECIALTY_HREFS[node.slug]
+    ?? `/specialties/${node.slug}/`;
+}
 
 function radXY(dir: DirectionKey, r: number) {
   const a = CLOCK_ANGLES[dir] * Math.PI / 180;
@@ -217,7 +229,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
               return (
                 <a
                   key={node.direction}
-                  href={node.href ?? `/specialties/${node.slug}/`}
+                  href={specialtyHref(node)}
                   tabIndex={-1}
                   style={{ cursor: 'pointer' }}
                   onMouseEnter={() => setHovered(node.direction)}
@@ -295,7 +307,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
             return (
               <a
                 key={node.direction}
-                href={node.href ?? `/specialties/${node.slug}/`}
+                href={specialtyHref(node)}
                 className={`sc-list-item${isLit ? ' sc-list-item--active' : ''}`}
                 aria-label={`Explore ${node.name} in Kentucky`}
                 data-astro-prefetch="viewport"
@@ -387,22 +399,24 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
               <circle cx="50" cy="50" r="1.5" fill={ACCENT_GLOW} />
             </svg>
 
-            {/* Wheel node buttons — HTML buttons sit at the same r=40 as SVG spokes */}
+            {/* Wheel nodes are direct links, matching the desktop compass interaction. */}
             {nodes.map(node => {
               const a     = CLOCK_ANGLES[node.direction] * Math.PI / 180;
               const isLit = node.direction === active;
               return (
-                <button
+                <a
                   key={node.direction}
+                  href={specialtyHref(node)}
                   className={`sc-wheel-node${isLit ? ' sc-wheel-node--active' : ''}`}
                   style={{ left: `${50 + 40 * Math.sin(a)}%`, top: `${50 - 40 * Math.cos(a)}%` }}
-                  onClick={() => setActive(node.direction)}
-                  aria-label={`Select ${node.name}`}
-                  aria-pressed={isLit}
+                  onMouseEnter={() => setActive(node.direction)}
+                  onFocus={() => setActive(node.direction)}
+                  aria-label={`Explore ${node.name} in Kentucky`}
+                  data-astro-prefetch="viewport"
                 >
                   <span className={`sc-wheel-dot${isLit ? ' sc-wheel-dot--active' : ''}`} />
                   <span className="sc-wheel-dir" aria-hidden="true">{node.direction}</span>
-                </button>
+                </a>
               );
             })}
 
@@ -414,7 +428,7 @@ export default function SpecialtyCompass({ nodes, waitWeeks, reportDays }: Speci
 
         <a
           className="sc-feature-card"
-          href={activeNode.href ?? `/specialties/${activeNode.slug}/`}
+          href={specialtyHref(activeNode)}
           aria-label={`Explore ${activeNode.name} in Kentucky`}
           data-astro-prefetch="viewport"
         >

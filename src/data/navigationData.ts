@@ -196,4 +196,4 @@ export const specialtiesMenuItems: NavigationLinkItem[] = [
   },
 ];
 export const allServicesMenuItems: NavigationMenuItem[] = buildServicesMenuItems(services);
-export const allSpecialtiesMenuItems: NavigationLinkItem[] = specialties;
+export const allSpecialtiesMenuItems: NavigationLinkItem[] = specialtiesMenuItems;

@@ -5,8 +5,8 @@
 export const SELF_PAY_RATES = {
   therapy: "$120",
   therapy_45: "$120",
-  couplesCounseling: "$120",
-  intensive90: "$150",
+  couplesCounseling: "$150",
+  intensive90: "$180",
   intake: "$250",
   mm_followup: "$150",
   psychologicalEvaluation: "$1,500",

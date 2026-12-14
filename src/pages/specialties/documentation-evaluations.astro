@@ -2,7 +2,6 @@
 import Layout from '../../layouts/Layout.astro';
 import { WIDGET_LINK } from '../../data/resource';
 import PageHeroWrapper from "../../components/PageHeroWrapper.astro";
-import AnimatedSection from "../../components/react/primitives/AnimatedSection";
 
 const adoptionComponents = [
   {
@@ -113,17 +112,16 @@ const faqs = [
     title="Documentation Evaluations"
     accentWord="Evaluations"
     badge="Self-Pay Specialty"
-    subtitle="Four documentation-focused evaluations — adoption, guardianship, ESA, and disability benefits — each with a clear referral question, clinical components, and a straightforward self-pay path. No insurance authorization. No managed-care restrictions."
+    subtitle="Four documentation-focused evaluations, adoption, guardianship, ESA, and disability benefits, each with a clear referral question, clinical components, and a straightforward self-pay path. No insurance authorization. No managed-care restrictions."
     size="lg"
   />
 
   <!-- Intro -->
   <div class="max-w-5xl mx-auto px-4 mt-20">
-    <AnimatedSection client:visible animation="fadeInUp" delay={100}>
-      <section
-        class="theme-surface-soft border theme-border p-10 rounded-[2.5rem]"
-        aria-labelledby="intro-heading"
-      >
+    <section
+      class="theme-surface-soft border theme-border p-10 rounded-[2.5rem]"
+      aria-labelledby="intro-heading"
+    >
         <h2 id="intro-heading" class="font-serif text-3xl md:text-4xl font-black text-site-text mb-6 tracking-tighter leading-tight">
           Clinical Evaluations for <span class="text-cta">Documentation Purposes.</span>
         </h2>
@@ -154,17 +152,15 @@ const faqs = [
             </a>
           ))}
         </nav>
-      </section>
-    </AnimatedSection>
+    </section>
   </div>
 
   <!-- Main sections -->
   <div class="max-w-5xl mx-auto px-4 py-16 space-y-0">
 
     <!-- ── Adoption ──────────────────────────────────── -->
-    <section id="adoption" aria-labelledby="adoption-heading">
-      <AnimatedSection client:visible animation="fadeInUp" delay={100}>
-        <div class="py-16">
+    <section id="adoption" class="scroll-mt-28" aria-labelledby="adoption-heading">
+      <div class="py-16">
           <span class="inline-block text-xs font-black uppercase tracking-[0.3em] text-cta mb-4">Self-Pay Specialty</span>
           <h2 id="adoption-heading" class="font-serif text-3xl md:text-4xl font-black text-site-text mb-4 tracking-tight">
             Adoption Evaluations
@@ -188,7 +184,7 @@ const faqs = [
 
           <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
             <span class="inline-flex items-center gap-2 text-xs font-bold text-site-sub bg-surface-2 border theme-border rounded-full px-4 py-2">
-              Self-pay · $900 per parent · Not covered by health insurance
+              Self-pay · $1000 per parent · Not covered by health insurance
             </span>
             <a
               href={WIDGET_LINK}
@@ -198,16 +194,14 @@ const faqs = [
               Request Appointment
             </a>
           </div>
-        </div>
-      </AnimatedSection>
+      </div>
     </section>
 
     <hr class="border-t theme-border my-0" />
 
     <!-- ── Guardianship ──────────────────────────────── -->
-    <section id="guardianship" aria-labelledby="guardianship-heading">
-      <AnimatedSection client:visible animation="fadeInUp" delay={100}>
-        <div class="py-16">
+    <section id="guardianship" class="scroll-mt-28" aria-labelledby="guardianship-heading">
+      <div class="py-16">
           <span class="inline-block text-xs font-black uppercase tracking-[0.3em] text-cta mb-4">Self-Pay Specialty</span>
           <h2 id="guardianship-heading" class="font-serif text-3xl md:text-4xl font-black text-site-text mb-4 tracking-tight">
             Guardianship Evaluations
@@ -231,7 +225,7 @@ const faqs = [
 
           <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
             <span class="inline-flex items-center gap-2 text-xs font-bold text-site-sub bg-surface-2 border theme-border rounded-full px-4 py-2">
-              Self-pay or third-party funded (attorney, estate) · Not covered by health insurance — purpose is legal, not medical treatment
+              Self-pay or third-party funded (attorney, estate) · It is not covered by insurance.
             </span>
             <a
               href={WIDGET_LINK}
@@ -241,16 +235,14 @@ const faqs = [
               Request Appointment
             </a>
           </div>
-        </div>
-      </AnimatedSection>
+      </div>
     </section>
 
     <hr class="border-t theme-border my-0" />
 
     <!-- ── ESA ───────────────────────────────────────── -->
-    <section id="esa" aria-labelledby="esa-heading">
-      <AnimatedSection client:visible animation="fadeInUp" delay={100}>
-        <div class="py-16">
+    <section id="esa" class="scroll-mt-28" aria-labelledby="esa-heading">
+      <div class="py-16">
           <span class="inline-block text-xs font-black uppercase tracking-[0.3em] text-cta mb-4">Self-Pay Specialty</span>
           <h2 id="esa-heading" class="font-serif text-3xl md:text-4xl font-black text-site-text mb-4 tracking-tight">
             Emotional Support Animal Evaluations
@@ -274,7 +266,7 @@ const faqs = [
 
           <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
             <span class="inline-flex items-center gap-2 text-xs font-bold text-site-sub bg-surface-2 border theme-border rounded-full px-4 py-2">
-              Self-pay · Not covered by health insurance — documentation serves a housing purpose, not medical treatment
+              Self-pay · Not covered by health insurance as documentation is not deemed a medical necessity
             </span>
             <a
               href={WIDGET_LINK}
@@ -284,16 +276,14 @@ const faqs = [
               Request Appointment
             </a>
           </div>
-        </div>
-      </AnimatedSection>
+      </div>
     </section>
 
     <hr class="border-t theme-border my-0" />
 
     <!-- ── Benefits ──────────────────────────────────── -->
-    <section id="benefits" aria-labelledby="benefits-heading">
-      <AnimatedSection client:visible animation="fadeInUp" delay={100}>
-        <div class="py-16">
+    <section id="benefits" class="scroll-mt-28" aria-labelledby="benefits-heading">
+      <div class="py-16">
           <span class="inline-block text-xs font-black uppercase tracking-[0.3em] text-cta mb-4">Self-Pay Specialty</span>
           <h2 id="benefits-heading" class="font-serif text-3xl md:text-4xl font-black text-site-text mb-4 tracking-tight">
             Benefits &amp; Disability Evaluations
@@ -320,7 +310,7 @@ const faqs = [
 
           <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
             <span class="inline-flex items-center gap-2 text-xs font-bold text-site-sub bg-surface-2 border theme-border rounded-full px-4 py-2">
-              Self-pay · Not covered by health insurance — purpose is administrative, not medical treatment
+              Self-pay · Not covered by health insurance as purpose is administrative
             </span>
             <a
               href={WIDGET_LINK}
@@ -330,8 +320,7 @@ const faqs = [
               Request Appointment
             </a>
           </div>
-        </div>
-      </AnimatedSection>
+      </div>
     </section>
 
   </div>
@@ -412,3 +401,25 @@ const faqs = [
   </nav>
 
 </Layout>
+
+<script>
+  const hashTargets = new Set(["adoption", "guardianship", "esa", "benefits", "faq", "get-started"]);
+
+  function alignDocumentationHash(): void {
+    const hash = decodeURIComponent(window.location.hash.slice(1));
+    if (!hashTargets.has(hash)) return;
+
+    const target = document.getElementById(hash);
+    if (!target) return;
+
+    requestAnimationFrame(() => {
+      target.scrollIntoView({ block: "start", behavior: "auto" });
+    });
+  }
+
+  if (document.readyState === "complete") {
+    alignDocumentationHash();
+  } else {
+    window.addEventListener("load", alignDocumentationHash, { once: true });
+  }
+</script>

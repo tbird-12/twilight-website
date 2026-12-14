@@ -11,8 +11,8 @@ describe("SELF_PAY_RATES", () => {
   });
 
   it("exposes couples counseling and intensive session rates", () => {
-    expect(SELF_PAY_RATES.couplesCounseling).toBe("$120");
-    expect(SELF_PAY_RATES.intensive90).toBe("$150");
+    expect(SELF_PAY_RATES.couplesCounseling).toBe("$150");
+    expect(SELF_PAY_RATES.intensive90).toBe("$180");
   });
 
   it("has all rates formatted as dollar strings", () => {
