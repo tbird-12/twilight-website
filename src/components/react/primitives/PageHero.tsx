@@ -40,7 +40,7 @@ function WordReveal({ text, accentWord, baseDelay = 0 }: { text: string; accentW
             }}
           >
             <span
-              className={`${isAccent ? 'text-cta' : ''} motion-reduce:[animation:none!important]`}
+              className={`${isAccent ? 'text-cta' : ''} motion-reduce:animate-[none!important]`}
               style={{
                 display: 'inline-block',
                 animation: 'wordRevealSlideUp 800ms cubic-bezier(0.34, 1.56, 0.64, 1) both',
@@ -90,7 +90,7 @@ export default function PageHero({
         {/* Badge */}
         {badge && (
           <div
-            className="inline-block px-3 md:px-4 py-1.5 mb-5 md:mb-6 rounded-full bg-surface-2 border text-cta text-xs md:text-xs font-black uppercase tracking-widest motion-reduce:[animation:none!important]"
+            className="inline-block px-3 md:px-4 py-1.5 mb-5 md:mb-6 rounded-full bg-surface-2 border text-cta text-xs md:text-xs font-black uppercase tracking-widest motion-reduce:animate-[none!important]"
             style={{ borderColor: 'var(--color-border-strong)', ...buildAnimationStyle('blurIn', 50, 500) }}
           >
             {badge}
@@ -99,7 +99,7 @@ export default function PageHero({
 
         {/* Title */}
         <h1
-          className={`font-serif ${sizeClasses[size]} font-black text-site-text mb-4 md:mb-6 motion-reduce:[animation:none!important]`}
+          className={`font-serif ${sizeClasses[size]} font-black text-site-text mb-4 md:mb-6 motion-reduce:animate-[none!important]`}
           style={buildAnimationStyle('blurIn', 100, 500)}
         >
           {accentWord ? (
@@ -112,7 +112,7 @@ export default function PageHero({
         {/* Subtitle */}
         {subtitle && (
           <p
-            className="fluid-lead text-site-sub font-medium max-w-2xl mx-auto motion-reduce:[animation:none!important]"
+            className="fluid-lead text-site-sub font-medium max-w-2xl mx-auto motion-reduce:animate-[none!important]"
             style={buildAnimationStyle('blurIn', 250, 500)}
           >
             {subtitle}
@@ -121,7 +121,7 @@ export default function PageHero({
 
         {/* Extra content slot */}
         {children && (
-          <div className="motion-reduce:[animation:none!important]" style={buildAnimationStyle('blurIn', 350, 500)}>
+          <div className="motion-reduce:animate-[none!important]" style={buildAnimationStyle('blurIn', 350, 500)}>
             {children}
           </div>
         )}

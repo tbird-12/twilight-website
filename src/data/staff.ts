@@ -89,7 +89,7 @@ export const providers: Provider[] = [
     services_offered: ['Medication Management'],
     out_of_pocket_rates: { medication_intake: SELF_PAY_RATES.intake, medication_followup: SELF_PAY_RATES.mm_followup },
     states_served: ['Kentucky'],
-    ins: ['Traditional Medicaid', 'Aetna Commercial', 'Cigna Commercial', 'Medicare'],
+    ins: ['Traditional Medicaid', 'Aetna', 'Anthem', 'Cigna', 'Medicare'],
     wait_times: { medication_management: 'Immediate openings' },
     age_groups: ['Teen (12–17)', 'Adult (18–64)', 'Older Adult (65+)'],
     availability_note: 'Immediate openings',

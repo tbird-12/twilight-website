@@ -719,7 +719,7 @@ export const clinicianProfiles: ClinicianProfile[] = [
     slug: "sher-glaser",
     pageTitle: "Sher Glaser, PMHNP-BC | Medication Management — KY",
     pageDescription:
-      "Request medication management with Sher Glaser, PMHNP-BC in Kentucky. She accepts Traditional Medicaid, Aetna, Cigna, Medicare, and self-pay clients.",
+      "Request medication management with Sher Glaser, PMHNP-BC in Kentucky. She accepts Traditional Medicaid, Aetna, BCBS, Anthem, Cigna, Medicare, and self-pay clients.",
     jobTitle: "Psychiatric Mental Health Nurse Practitioner",
     badge: "Psychiatric Nurse Practitioner",
     headingPrimary: "Sher Glaser,",
@@ -809,7 +809,7 @@ export const clinicianProfiles: ClinicianProfile[] = [
       eyebrow: "Availability",
       title: "Immediate Openings",
       description:
-        "Sher is accepting new medication management clients in Kentucky with Traditional Medicaid, Aetna commercial, Cigna commercial, or Medicare, plus self-pay clients.",
+        "Sher is accepting new medication management clients in Kentucky with Traditional Medicaid, Aetna commercial, Anthem or BCBS commercial, Cigna commercial, or Medicare, plus self-pay clients.",
       ctaLabel: "Request Appointment",
       ctaHref: requestAppointmentPhoneHref,
       variant: "surface",

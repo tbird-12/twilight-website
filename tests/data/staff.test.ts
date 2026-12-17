@@ -73,6 +73,7 @@ describe("staff provider data", () => {
     expect(glaser!.ins).toEqual([
       "Traditional Medicaid",
       "Aetna Commercial",
+      "Anthem Commercial",
       "Cigna Commercial",
       "Medicare",
     ]);
