@@ -20,7 +20,7 @@ export const specialties: ServiceLink[] = [
 export const services: ServiceLink[] = [
   { name: 'Psychological Evaluations', slug: 'psychological-evaluations', desc: 'Specialty-depth evaluations for ADHD, autism, and complex referrals — self-pay reports often in 7 days' },
   { name: 'Autism Testing', slug: 'autism-testing', desc: 'Neuro-affirming autism evaluations including high-masking, PDA-trait, and AuDHD presentations' },
-  { name: 'Therapy', slug: 'therapy', desc: 'Neuro-affirming therapy for ages 3–99, often covered by insurance' },
+  { name: 'Therapy', slug: 'therapy', desc: 'Neuro-affirming therapy for children age 3+, teens, and adults, often covered by insurance' },
   { name: 'Medication Management', slug: 'medication-management', desc: 'Psychiatric prescribing — including controlled substances for ADHD — with a short current access wait' },
   { name: 'ADHD Testing', slug: 'adhd-testing', desc: 'ADHD evaluations for complex and high-masking presentations, with school documentation available' },
   { name: 'Personality Evaluations', slug: 'personality-profiles', desc: 'Assessments for personality, trauma, and differential diagnosis' },

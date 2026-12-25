@@ -23,7 +23,7 @@ All of our other services remain available and fully operational:
 
 - **Medication management** — Sher Glaser, PMHNP-BC accepts new patients for psychiatric medication management with immediate availability.
 - **Psychological evaluations** — comprehensive neuropsychological and psychoeducational assessments remain available across our clinician team.
-- **Therapy** — individual therapy for ages 3-99 across multiple insurances and self-pay rates.
+- **Therapy** — individual therapy for children age 3+, teens, and adults across multiple insurances and self-pay rates.
 
 We remain committed to accessible, high-quality psychiatric and psychological care for our community in Kentucky.
 

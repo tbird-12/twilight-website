@@ -3,7 +3,6 @@ import Layout from "../layouts/Layout.astro";
 import HeroSectionWrapper from "../components/HeroSectionWrapper.astro";
 import QualityCareCardsWrapper from "../components/QualityCareCardsWrapper.astro";
 import { Icon } from "astro-icon/components";
-import SpecialtyCompassWrapper from "../components/SpecialtyCompassWrapper.astro";
 import CelestialDivider from "../components/CelestialDivider.astro";
 
 import { getCollection } from "astro:content";
@@ -50,8 +49,8 @@ const pathways = [
 ];
 
 const stats = [
-  { label: "Evaluations", value: "2400+" },
-  { label: "Years Experience", value: "8+" },
+  { label: "Evaluations", value: "2500+" },
+  { label: "Years Experience", value: "9+" },
   { label: "Weeks Self-Pay Waitlist", value: String(SELF_PAY_WAITLIST_WEEKS) },
   {
     label: "Days to Self-Pay Report",
@@ -90,7 +89,7 @@ const services = [
   },
   {
     title: "Therapy",
-    kicker: "Ages 3–99 · Insurance accepted",
+    kicker: "Children 3+ · Teens & adults",
     icon: "lucide:heart-handshake",
     link: "/services/therapy/",
     cardClass: "homepage-service-card--side",
@@ -159,6 +158,32 @@ const qualityCareItems = [
     link: "/services/therapy/after-evaluation/",
   },
 ];
+
+// Three distilled specialty paths — collapses 8 individual specialties into
+// the three user journeys a visitor actually arrives with.
+const specialtyGroups = [
+  {
+    title: "School & Learning Evaluations",
+    desc: "Private evaluations for learning disabilities, dyslexia, 2e profiles, and giftedness.",
+    tags: ["Dyslexia & Learning Disabilities", "Psychoeducational", "IEE"],
+    href: "/specialties/psychoeducational-evaluations/",
+    featured: true,
+  },
+  {
+    title: "PDA & High-Masking Autism",
+    desc: "One of Kentucky's only in-house evaluations for demand-avoidant and high-masking autism profiles.",
+    tags: ["PDA Profile", "Demand Avoidance", "High-Masking"],
+    href: "/specialties/pda-profile/",
+    featured: false,
+  },
+  {
+    title: "Documentation Evaluations",
+    desc: "Clinician-prepared documentation for adoption agencies, housing accommodation, private disability benefits, and guardianship proceedings.",
+    tags: ["Adoption", "Benefits & Disability", "Guardianship", "ESA"],
+    href: "/specialties/documentation-evaluations/",
+    featured: false,
+  },
+];
 ---
 
 <Layout
@@ -186,7 +211,7 @@ const qualityCareItems = [
         <header class="hp-section-header">
           <p class="hp-eyebrow">Find the Right Starting Point</p>
           <h2 id="pathway-heading" class="hp-heading font-serif font-black">
-            Are you Looking for Services in Kentucky?
+            Are you looking for services in Kentucky?
           </h2>
         </header>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -319,8 +344,7 @@ const qualityCareItems = [
             </h2>
           </div>
           <p class="hp-section-lead">
-            Diagnostic clarity, evidence-based treatment, and in-house
-            follow-through.
+            Evaluations, therapy, and medication management — all under one roof, all serving Kentucky.
           </p>
         </header>
         <div class="bento-grid homepage-services-grid reveal-children w-full gap-5">
@@ -378,12 +402,12 @@ const qualityCareItems = [
       </div>
     </section>
 
-    <!-- ════════════════ SPECIALTY EVALUATIONS — COMPASS ════════════════ -->
+    <!-- ════════════════ SPECIALTY EVALUATIONS ════════════════ -->
     <section
       aria-labelledby="specialty-heading"
       class="hp-section homepage-panel-care relative isolate overflow-hidden px-4"
     >
-      <div class="sc-section-inner mx-auto max-w-5xl px-4 sm:px-6 w-full">
+      <div class="hp-section-inner mx-auto max-w-5xl px-4 sm:px-6">
         <header class="hp-section-header">
           <div class="flex flex-wrap items-baseline gap-x-4 gap-y-2 mb-3">
             <p class="hp-eyebrow mb-0">Specialty Evaluations</p>
@@ -406,13 +430,58 @@ const qualityCareItems = [
             <span class="text-cta">Beyond Insurance Scope</span>
           </h2>
           <p class="mt-3 text-sm sm:text-base leading-relaxed text-site-sub max-w-2xl">
-            Psychoeducational, learning, PDA, IEE, adoption, guardianship, ESA,
-            and benefits evaluations — consolidated into clear referral paths.
-            Self-pay, no prior authorization, most clients seen within{" "}
+            Three evaluation paths, all self-pay, no prior authorization, most clients seen within{" "}
             {SELF_PAY_WAITLIST_WEEKS} weeks.
           </p>
         </header>
-        <SpecialtyCompassWrapper />
+
+        <div class="sc-groups">
+          {specialtyGroups.map((group) => (
+            <a
+              href={group.href}
+              aria-label={`Explore ${group.title} at Twilight Psychology`}
+              data-astro-prefetch="viewport"
+              class={`group flex flex-col gap-3 p-6 sm:p-7 bg-surface-soft hover:bg-surface-2/50 border border-border hover:border-cta/30 rounded-3xl transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2${group.featured ? " sc-group-featured" : ""}`}
+            >
+              <h3 class={`font-serif font-black text-site-text tracking-tight group-hover:text-cta transition-colors leading-snug${group.featured ? " text-xl sm:text-2xl" : " text-lg"}`}>
+                {group.title}
+              </h3>
+              <p class="text-sm leading-relaxed text-site-sub grow">{group.desc}</p>
+              <div class="flex flex-wrap gap-1.5 mt-1" aria-hidden="true">
+                {group.tags.map((tag) => (
+                  <span class="px-2.5 py-0.5 text-[0.5rem] font-bold uppercase tracking-widest rounded-full bg-surface border border-border text-site-sub/70">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <span
+                aria-hidden="true"
+                class="mt-1 text-[0.5625rem] font-black uppercase tracking-widest text-cta/70 group-hover:text-cta transition-colors"
+              >
+                Learn more →
+              </span>
+            </a>
+          ))}
+        </div>
+
+        <div class="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:justify-between sm:items-center border-t border-border pt-6">
+          <a
+            href="/resources/fees/"
+            aria-label="View self-pay evaluation rates at Twilight Psychology"
+            data-astro-prefetch="viewport"
+            class="inline-flex items-center gap-2 text-sm font-black text-cta hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2 rounded-sm"
+          >
+            View self-pay evaluation rates →
+          </a>
+          <a
+            href="/specialties/"
+            aria-label="Browse all specialty evaluations at Twilight Psychology"
+            data-astro-prefetch="viewport"
+            class="text-sm font-semibold text-site-sub hover:text-cta hover:underline transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2 rounded-sm"
+          >
+            Browse all specialty evaluations →
+          </a>
+        </div>
       </div>
     </section>
 
@@ -1013,6 +1082,30 @@ const qualityCareItems = [
       white-space: nowrap;
     }
 
+    /* ── Specialty groups ────────────────────────────────────────────── */
+
+    .sc-groups {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+
+    @media (min-width: 640px) {
+      .sc-groups {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+      }
+      .sc-group-featured {
+        grid-column: span 2;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sc-groups a {
+        transition: none;
+      }
+    }
+
     /* ── Blog grid ───────────────────────────────────────────────────── */
 
     .hp-blog-grid {
@@ -1109,14 +1202,6 @@ const qualityCareItems = [
         padding-bottom: 9rem;
       }
 
-      .sc-section-inner {
-        position: relative;
-        z-index: 1;
-        width: 100%;
-        padding-top: 8rem;
-        padding-bottom: 8rem;
-      }
-
       .hp-section-header {
         margin-bottom: 3rem;
       }
@@ -1198,11 +1283,6 @@ const qualityCareItems = [
       /* Restore sane vertical spacing — the in-flow celestial art
          provides the visual section opener above the heading. */
       .hp-section-inner {
-        padding-top: 4rem;
-        padding-bottom: 4rem;
-      }
-
-      .sc-section-inner {
         padding-top: 4rem;
         padding-bottom: 4rem;
       }

@@ -44,40 +44,6 @@ Keep pediatric evaluation, pediatric therapy, and pediatric medication managemen
 
 ---
 
-## Cannibalization Reference Table
-
-| Query | Intended owner | Competing page | Month status |
-|---|---|---|---|
-| `adhd testing lexington ky` | `/services/adhd-testing/` | `/` (pos 5.7) | ✅ homepage signal to protect |
-| `pda profile` | `/blog/clinical/what-is-pda-profile/` (pos 9.9) | Do NOT add `/specialties/pda-evaluations/` | ✅ no split |
-
----
-
-## High-Impression Opportunity Gaps
-
-Queries generating substantial impressions with near-zero CTR — indicating a content or snippet gap rather than a ranking gap:
-
-| Query | Page | Month imp | Month pos | Action |
-|---|---|---|---|---|
-| `aetna neuropsychological testing` | — | 173 imp (year) | ~11 | Add Aetna + testing mention in ADHD/autism page body or a dedicated blog post |
-| `adhd treatment lexington ky` | `/` | 54 imp | ~16 | ADHD page or blog post |
-| `adhd assessment for adults near me` | `/services/adhd-testing/` | 40 imp | 6.0 | On-page — include in meta description |
-| `autism screening near me` | `/services/autism-testing/` | 545 imp | 35.8 | Near-me gap; add geographic + schema signals |
-| `autism testing near me` | `/services/autism-testing/` | 243 imp | 20.2 | Same — near-me signals needed |
-| `psychological testing near me` | `/` | 254 imp | 41.5 | Low priority — homepage can't own this alone |
-| `therapist lexington ky` | `/about/clinicians/clinicians-lex-ky/` | 275 imp | 9.6 | Priority 2 enrichment |
-
-### Medicaid keyword coverage (critical — data confirmed)
-High-impression queries at positions 1–3 with 0 clicks confirm the snippet doesn't signal Medicaid acceptance:
-
-- `adhd testing medicaid` — 63 impressions, 0 clicks, avg position **1.54**
-- `adult autism diagnosis near me medicaid` — 56 impressions, 0 clicks, avg position **1.50**
-- `adult autism testing near me medicaid` — 51 impressions, 0 clicks, avg position **2.80**
-
-**Rule:** Every service page meta description covering a Medicaid-accepted service **must** include "Insurance and Kentucky Medicaid accepted" or equivalent. Do not rely on `/resources/insurances-accepted` alone — each service page must carry its own Medicaid signal.
-
----
-
 ## Remaining Action Items — Days 31–90
 
 ### Days 31–60
