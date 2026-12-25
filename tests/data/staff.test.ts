@@ -72,9 +72,9 @@ describe("staff provider data", () => {
     expect(glaser!.out_of_pocket_rates.medication_followup).toBe("$150");
     expect(glaser!.ins).toEqual([
       "Traditional Medicaid",
-      "Aetna Commercial",
-      "Anthem Commercial",
-      "Cigna Commercial",
+      "Aetna",
+      "Anthem",
+      "Cigna",
       "Medicare",
     ]);
   });
