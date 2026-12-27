@@ -26,3 +26,23 @@ export const RESUME_UPLOAD_SCRIPT_URL = "https://script.google.com/macros/s/AKfy
 // these constants wherever copy references turnaround or waitlist duration.
 export const SELF_PAY_REPORT_TURNAROUND_DAYS = 7;
 export const SELF_PAY_WAITLIST_WEEKS = 3;
+
+// Self-pay payment tracks
+// — Pay-in-full track: full payment due at least SELF_PAY_PAY_IN_FULL_ADVANCE_HOURS before the
+//   appointment. Reports are targeted within SELF_PAY_REPORT_TURNAROUND_DAYS with no expedite fees.
+// — Payment plan track: 2–SELF_PAY_PAYMENT_PLAN_MAX_PAYMENTS payments spaced
+//   SELF_PAY_PAYMENT_PLAN_INTERVAL_WEEKS weeks apart. Each payment is paired with a session
+//   (intake, testing, feedback). The report is delivered at the final appointment — the
+//   SELF_PAY_REPORT_TURNAROUND_DAYS target does NOT apply to this track.
+export const SELF_PAY_PAY_IN_FULL_ADVANCE_HOURS = 24;
+export const SELF_PAY_PAYMENT_PLAN_MAX_PAYMENTS = 3;
+export const SELF_PAY_PAYMENT_PLAN_INTERVAL_WEEKS = 2;
+
+// Documentation requests outside the evaluation report
+// — Testing clients: documentation related to their evaluation (e.g. accommodation letters) is
+//   typically included at no additional charge.
+// — All other services (therapy, medication management): up to DOCUMENTATION_MAX_TURNAROUND_DAYS
+//   to complete; may incur a fee.
+// — Medicaid does NOT cover documentation outside the psychological evaluation itself, so this
+//   fee applies to all payers for non-evaluation documentation.
+export const DOCUMENTATION_MAX_TURNAROUND_DAYS = 15;

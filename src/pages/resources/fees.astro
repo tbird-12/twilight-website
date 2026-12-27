@@ -1,6 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { PHONE_NUMBER, PHONE_NUMBER_FORMATTED, WIDGET_LINK } from '../../data/resource';
+import { PHONE_NUMBER, PHONE_NUMBER_FORMATTED, WIDGET_LINK, SELF_PAY_REPORT_TURNAROUND_DAYS, SELF_PAY_PAY_IN_FULL_ADVANCE_HOURS, SELF_PAY_PAYMENT_PLAN_MAX_PAYMENTS, SELF_PAY_PAYMENT_PLAN_INTERVAL_WEEKS, DOCUMENTATION_MAX_TURNAROUND_DAYS } from '../../data/resource';
 import { SELF_PAY_RATES } from '../../data/selfPayRates';
 import { categoryColorMap } from '../../data/blogCategories';
 import PageHeroWrapper from '../../components/PageHeroWrapper.astro';
@@ -211,10 +211,34 @@ const relatedResourceLinks = [
             </div>
             <div>
               <h3 class="font-serif text-site-text font-black text-lg mb-3">ADHD Testing Cost</h3>
-              <p class="text-site-sub leading-relaxed mb-4">
-                ADHD evaluations are <strong class="text-site-text">{SELF_PAY_RATES.psychologicalEvaluation}</strong> on a self-pay basis and can be split into 2–3 payments across your appointments. Payment plans are available with no added fees.
+              <p class="text-site-sub leading-relaxed mb-3">
+                ADHD evaluations are <strong class="text-site-text">{SELF_PAY_RATES.psychologicalEvaluation}</strong> on a self-pay basis. Two payment paths are available — both with no added fees:
               </p>
+              <ul class="text-site-sub text-sm space-y-2 mb-4 leading-relaxed list-none">
+                <li class="flex gap-2 items-start"><span class="text-cta mt-0.5 shrink-0">✦</span><span><strong class="text-site-text">Pay in full</strong> — full payment due at least {SELF_PAY_PAY_IN_FULL_ADVANCE_HOURS} hours before your appointment. Reports are typically delivered within {SELF_PAY_REPORT_TURNAROUND_DAYS} days with no expedite fees.</span></li>
+                <li class="flex gap-2 items-start"><span class="text-cta mt-0.5 shrink-0">✦</span><span><strong class="text-site-text">Payment plan</strong> — {SELF_PAY_PAYMENT_PLAN_MAX_PAYMENTS} payments spaced ~{SELF_PAY_PAYMENT_PLAN_INTERVAL_WEEKS} weeks apart, each paired with a session (intake, testing, feedback). The report is delivered at the final appointment. The {SELF_PAY_REPORT_TURNAROUND_DAYS}-day turnaround advantage applies only to the pay-in-full track.</span></li>
+              </ul>
               <a href={WIDGET_LINK} aria-label="Schedule an intake appointment at Twilight Psychology" class="text-cta text-sm font-black uppercase tracking-widest hover:underline">Schedule an intake →</a>
+            </div>
+          </div>
+        </section>
+      </AnimatedSection>
+
+      <AnimatedSection client:visible animation="fadeInUp" delay={225}>
+        <section aria-labelledby="documentation-fees-heading" class="mt-10 bg-surface-soft border border-border rounded-[2.5rem] p-6 md:p-10">
+          <h2 id="documentation-fees-heading" class="font-serif text-site-text font-black text-2xl mb-6">Documentation Requests</h2>
+          <div class="grid md:grid-cols-2 gap-8">
+            <div>
+              <h3 class="font-serif text-site-text font-black text-lg mb-3">Testing Clients</h3>
+              <p class="text-site-sub leading-relaxed">
+                Clients who have completed a psychological evaluation with us typically receive documentation related to that evaluation — such as accommodation letters referencing your report's findings — at <strong class="text-site-text">no additional charge</strong>.
+              </p>
+            </div>
+            <div>
+              <h3 class="font-serif text-site-text font-black text-lg mb-3">Therapy &amp; Medication Clients</h3>
+              <p class="text-site-sub leading-relaxed">
+                Documentation requests outside a psychological evaluation — such as FMLA forms, ESA letters, or workplace accommodation letters — may take up to <strong class="text-site-text">{DOCUMENTATION_MAX_TURNAROUND_DAYS} days</strong> and may incur a fee. Because Medicaid does not cover documentation outside the evaluation itself, this fee applies to all payers including Medicaid clients.
+              </p>
             </div>
           </div>
         </section>

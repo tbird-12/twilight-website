@@ -192,6 +192,7 @@ export const clinicianProfiles: ClinicianProfile[] = [
           "As an AuDHD person myself, I am passionate about helping neurodiverse kids, adolescents, and adults find their identity. I take a neuro-affirming approach to both assessment and therapy, moving away from stereotypical views of autism.",
           "I specialize in identifying Pathological Demand Avoidance and working with high-masking individuals. My goal is to support clients in unmasking and advocating for their sensory and regulation needs.",
           "Families and adults often come to me after years of feeling misunderstood by more traditional approaches. I focus on making the evaluation or therapy process collaborative, validating, and practical so clients leave with language, recommendations, and next steps that genuinely fit their day-to-day life.",
+          "Many of my clients also find that technology — text-based communication, asynchronous interaction, or digital tools — meaningfully reduces the social pressure of traditional face-to-face demands. That is an entirely valid way of moving through the world, and it is something we can explore and support together without judgment.",
         ],
       },
       {
@@ -242,8 +243,9 @@ export const clinicianProfiles: ClinicianProfile[] = [
       "Neuro-Affirming Therapy",
       "Autism & ADHD Support",
       "Adult Therapy",
-      "Family Systems",
+      "AI & Technology Reliance",
       "Identity Exploration",
+      "Family Systems",
     ],
     contentBlocks: [
       {
@@ -259,6 +261,14 @@ export const clinicianProfiles: ClinicianProfile[] = [
         quote:
           "A lot of my clients come in carrying things that are hard to explain to other people — patterns that make complete sense once we look at them together.",
         variant: "soft",
+      },
+      {
+        type: "paragraphs",
+        title: "Technology, AI, and reduced social pressure — a judgment-free space.",
+        paragraphs: [
+          "Jonica works without judgment with clients who rely on technology and AI tools in their daily lives — whether for communication, social connection, creative output, or navigating a world that can feel overwhelming in person. For many neurodivergent individuals, technology offers reduced social pressure, predictable responses, and environments where they feel genuinely in control. That is not a problem to fix; it is a strategy to understand together.",
+          "Whether your reliance on AI feels useful, confusing, or hard to explain to the people around you, this is a space where it makes complete sense.",
+        ],
       },
       {
         type: "paragraphs",

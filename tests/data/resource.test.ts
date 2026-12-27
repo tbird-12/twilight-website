@@ -14,6 +14,10 @@ import {
   REFERRAL_LINK,
   SELF_PAY_REPORT_TURNAROUND_DAYS,
   SELF_PAY_WAITLIST_WEEKS,
+  SELF_PAY_PAY_IN_FULL_ADVANCE_HOURS,
+  SELF_PAY_PAYMENT_PLAN_MAX_PAYMENTS,
+  SELF_PAY_PAYMENT_PLAN_INTERVAL_WEEKS,
+  DOCUMENTATION_MAX_TURNAROUND_DAYS,
 } from "../../src/data/resource";
 
 describe("resource constants", () => {
@@ -50,5 +54,12 @@ describe("resource constants", () => {
   it("self-pay benchmarks are positive integers", () => {
     expect(SELF_PAY_REPORT_TURNAROUND_DAYS).toBe(7);
     expect(SELF_PAY_WAITLIST_WEEKS).toBe(3);
+  });
+
+  it("self-pay payment track constants are positive integers", () => {
+    expect(SELF_PAY_PAY_IN_FULL_ADVANCE_HOURS).toBeGreaterThan(0);
+    expect(SELF_PAY_PAYMENT_PLAN_MAX_PAYMENTS).toBeGreaterThan(1);
+    expect(SELF_PAY_PAYMENT_PLAN_INTERVAL_WEEKS).toBeGreaterThan(0);
+    expect(DOCUMENTATION_MAX_TURNAROUND_DAYS).toBeGreaterThan(0);
   });
 });

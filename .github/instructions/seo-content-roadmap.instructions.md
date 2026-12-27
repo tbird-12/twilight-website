@@ -77,5 +77,4 @@ Before publishing any new page or article:
 9. Use 4–5 related resources maximum.
 10. Add one clear next step that matches the reader's intent.
 11. Measure the landing page and follow-through action after publication.
-12. Verify meta description includes Medicaid language for any service that accepts Medicaid.
 

@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import Schema from '../../components/Schema.astro';
 import FaqAccordionWrapper from '../../components/interactive/FaqAccordionWrapper.astro';
-import { PHONE_NUMBER, PHONE_NUMBER_FORMATTED, EMAIL_ADDRESS, SELF_PAY_REPORT_TURNAROUND_DAYS, SELF_PAY_WAITLIST_WEEKS } from '../../data/resource';
+import { PHONE_NUMBER, PHONE_NUMBER_FORMATTED, EMAIL_ADDRESS, SELF_PAY_REPORT_TURNAROUND_DAYS, SELF_PAY_WAITLIST_WEEKS, DOCUMENTATION_MAX_TURNAROUND_DAYS } from '../../data/resource';
 import { categoryColorMap } from '../../data/blogCategories';
 import PageLinksSection from '../../components/PageLinksSection.astro';
 
@@ -29,7 +29,11 @@ const generalFaqs = [
   },
   {
     question: "How long does it take to receive a formal diagnosis?",
-    answer: `Self-pay evaluations can often move from intake to feedback and report in about ${SELF_PAY_REPORT_TURNAROUND_DAYS} days. Insurance-based timelines are usually longer because benefits review, authorization, and approved testing hours affect scheduling.`
+    answer: `Self-pay evaluations offer two payment tracks with different report timelines. When you pay in full at least 24 hours before your appointment, we target delivery of the report within ${SELF_PAY_REPORT_TURNAROUND_DAYS} days with no expedite fees — that is the full advantage of the pay-in-full track. With a payment plan, intake, testing, and feedback sessions are each paired with a payment spaced about 2 weeks apart; the report is delivered at the final appointment rather than within ${SELF_PAY_REPORT_TURNAROUND_DAYS} days. Insurance-based timelines are usually longer because benefits review, authorization, and approved testing hours affect scheduling.`
+  },
+  {
+    question: "Is there a fee for documentation requests like FMLA or accommodation letters?",
+    answer: `Testing clients typically receive documentation related to their evaluation — such as accommodation letters — at no additional charge. For therapy and medication management clients, documentation requests outside the evaluation (such as FMLA forms, ESA letters, or workplace accommodation letters) may take up to ${DOCUMENTATION_MAX_TURNAROUND_DAYS} days and may incur a fee. Because Medicaid does not cover documentation outside the psychological evaluation itself, this fee applies to all payers including Medicaid clients.`
   },
   {
     question: "Will insurance cover learning disability assessments?",

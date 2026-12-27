@@ -52,6 +52,11 @@ const faqItems = [
     answer:
       "Yes. Our reports are designed to provide clear findings, defensible documentation, and practical recommendations that can support school planning, accommodation requests, and related educational decision-making.",
   },
+  {
+    question: "How quickly will I receive my report?",
+    answer:
+      `Two payment paths are available. When you pay in full at least 24 hours before your appointment, reports are typically delivered within ${SELF_PAY_REPORT_TURNAROUND_DAYS} days — no expedite fees. A payment plan option is also available for families and adults who prefer to spread the cost across up to 3 payments spaced about 2 weeks apart; under that plan each payment is paired with a session and the report is delivered at the final appointment.`,
+  },
 ];
 
 const siteUrl = Astro.site || new URL("https://www.twilightpsychology.com");
@@ -120,7 +125,7 @@ const faqSchema = {
 
 <Layout
   title="Psychoeducational & 2E Evaluations KY"
-  description={`Private psychoeducational evaluations in Lexington, KY for dyslexia, 2e, giftedness, and accommodation planning. Self-pay reports typically delivered in ${SELF_PAY_REPORT_TURNAROUND_DAYS} days.`}
+  description={`Private psychoeducational evaluations in Lexington, KY for dyslexia, 2e, giftedness, and accommodation planning. Pay-in-full self-pay reports in ${SELF_PAY_REPORT_TURNAROUND_DAYS} days.`}
 >
   <Schema slot="page-schema" schemas={[serviceSchema, breadcrumbSchema, faqSchema]} />
     
@@ -133,7 +138,7 @@ const faqSchema = {
           Psychoeducational <span class="text-cta">Evaluations</span>
         </h1>
         <p class="text-xl text-site-sub font-medium max-w-2xl mx-auto leading-relaxed">
-          The private specialty school evaluation most general practices refer out. Built for IEP and 504 planning, twice-exceptional identification, college accommodations, and documentation-heavy referrals that need depth — with self-pay reports typically delivered in {SELF_PAY_REPORT_TURNAROUND_DAYS} days.
+          The private specialty school evaluation most general practices refer out. Built for IEP and 504 planning, twice-exceptional identification, college accommodations, and documentation-heavy referrals that need depth — with pay-in-full self-pay reports delivered in {SELF_PAY_REPORT_TURNAROUND_DAYS} days.
         </p>
       </div>
     </section>
