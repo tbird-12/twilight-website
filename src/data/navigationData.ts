@@ -51,7 +51,7 @@ const clinicalStaffServiceChildren: NavigationLinkItem[] =
 
     return {
       ...service,
-      href: `/about/clinicians/clinicians-lex-ky?service=${slug}`,
+      href: `/about/clinicians/clinicians-lex-ky/#${slug}`,
       desc:
         slug === "therapy"
           ? "Find individual, couples, and child therapy clinicians"
@@ -75,7 +75,7 @@ export const aboutMenuItems: NavigationMenuItem[] = [
     hasNested: true,
     children: clinicalStaffServiceChildren,
     childLabel: "Clinicians by Service",
-    childHrefBase: "/about/clinicians/clinicians-lex-ky",
+    childHrefBase: "/about/clinicians/clinicians-lex-ky/",
   },
   {
     name: "Admin Staff",
@@ -89,6 +89,7 @@ export const aboutMenuItems: NavigationMenuItem[] = [
   {
     name: "About Us",
     slug: "twilight-psychology",
+    href: "/about/twilight-psychology/",
     desc: "Learn about our mission and values",
   },
   {

@@ -144,16 +144,16 @@ describe("navigation data", () => {
       "psychological-evaluations",
     ]);
     expect(clinicalStaff?.childHrefBase).toBe(
-      "/about/clinicians/clinicians-lex-ky",
+      "/about/clinicians/clinicians-lex-ky/",
     );
     expect(
       clinicalStaff?.children.map((child) =>
         getNavigationItemHref(child, clinicalStaff.childHrefBase),
       ),
     ).toEqual([
-      "/about/clinicians/clinicians-lex-ky?service=therapy",
-      "/about/clinicians/clinicians-lex-ky?service=medication-management",
-      "/about/clinicians/clinicians-lex-ky?service=psychological-evaluations",
+      "/about/clinicians/clinicians-lex-ky/#therapy",
+      "/about/clinicians/clinicians-lex-ky/#medication-management",
+      "/about/clinicians/clinicians-lex-ky/#psychological-evaluations",
     ]);
   });
 });

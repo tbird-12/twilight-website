@@ -164,10 +164,17 @@ const clinicianCategories: {
             class="not-prose flex flex-wrap justify-center gap-3 mb-16"
             aria-label="Clinician service categories"
           >
+            <a
+              href="/about/clinicians/clinicians-lex-ky/"
+              data-clinician-service-link="all"
+              class="inline-flex items-center rounded-full border theme-border theme-surface px-5 py-2.5 text-sm font-bold text-site-text transition-colors hover:bg-surface-2 hover:text-cta"
+            >
+              All Clinicians
+            </a>
             {
               clinicianCategories.map(({ id, title }) => (
                 <a
-                  href={`/about/clinicians/clinicians-lex-ky?service=${id}`}
+                  href={`/about/clinicians/clinicians-lex-ky/#${id}`}
                   data-clinician-service-link={id}
                   class="inline-flex items-center rounded-full border theme-border theme-surface px-5 py-2.5 text-sm font-bold text-site-text transition-colors hover:bg-surface-2 hover:text-cta"
                 >
@@ -284,13 +291,24 @@ const clinicianCategories: {
       "medication-management",
       "psychological-evaluations",
     ]);
-    const service = new URLSearchParams(window.location.search).get("service");
+    const getSelectedService = () => {
+      const hashService = window.location.hash.slice(1);
+      if (hashService && validServiceIds.has(hashService)) {
+        return hashService;
+      }
 
-    if (service && validServiceIds.has(service)) {
+      const queryService = new URLSearchParams(window.location.search).get("service");
+      return queryService && validServiceIds.has(queryService) ? queryService : "all";
+    };
+
+    const updateServiceFilter = () => {
+      const service = getSelectedService();
+
       document
         .querySelectorAll<HTMLElement>("[data-clinician-service]")
         .forEach((section) => {
-          section.hidden = section.dataset.clinicianService !== service;
+          section.hidden =
+            service !== "all" && section.dataset.clinicianService !== service;
         });
 
       document
@@ -301,8 +319,13 @@ const clinicianCategories: {
           link.classList.toggle("text-cta", isCurrent);
           if (isCurrent) {
             link.setAttribute("aria-current", "page");
+          } else {
+            link.removeAttribute("aria-current");
           }
         });
-    }
+    };
+
+    updateServiceFilter();
+    window.addEventListener("hashchange", updateServiceFilter);
   </script>
 </Layout>

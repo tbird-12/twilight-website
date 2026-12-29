@@ -51,7 +51,7 @@ export const rightNavMenus: NavMenuConfig[] = [
     items: aboutMenuItems,
     baseHref: "/about",
     sectionLabel: "Practice Information",
-    moreLink: { href: "/about/clinicians/clinicians-lex-ky", label: "View All Clinicians" },
+    moreLink: { href: "/about/clinicians/clinicians-lex-ky/", label: "View All Clinicians" },
   },
 ];
 

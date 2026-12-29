@@ -12,9 +12,8 @@
 /about/samantha-rodarte         /about/staff/samantha-rodarte          301
 /about/stephen-shu              /contact                               301
 /about/tiffany-roundtree        /about/clinicians/tiffany-roundtree    301
-# Single-hop to /about/ — avoids the two-hop chain through /about/twilight-psychology/
-/about/mission-vision-values    /about/                                301
-/about/mission-vision-values/   /about/                                301
+/about/mission-vision-values    /about/twilight-psychology/            301
+/about/mission-vision-values/   /about/twilight-psychology/            301
 
 # ── Legacy /about/staff/ slugs (still drawing Search Console impressions) ────
 /about/staff/ashley-perkins     /about/clinicians/clinicians-lex-ky    301
@@ -71,6 +70,5 @@
 # ── Additional missing old-site URLs ─────────────────────────────────────────
 /catalog/                      /resources/              301
 /catalog                       /resources/              301
-/about/twilight-psychology/    /about/                  301
 /specialties/IEE/              /specialties/iee/        301
 /specialties/pda-profile/      /specialties/            301
