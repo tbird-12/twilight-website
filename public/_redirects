@@ -3,72 +3,72 @@
 # Cloudflare processes this file natively; no Worker code required.
 
 # ── Legacy /about/ clinician slugs ──────────────────────────────────────────
-/about/emeli-evans              /about/clinicians/emeli-evans          301
-/about/heather-cornett          /about/clinicians/heather-cornett/     301
-/about/jatana-boggs             /services/therapy/clinicians           301
-/about/jonica-davis             /about/clinicians/jonica-davis         301
-/about/mike-burns               /about/clinicians/michael-burns        301
-/about/nicola-allen             /about/clinicians/clinicians-lex-ky    301
-/about/samantha-rodarte         /about/staff/samantha-rodarte          301
-/about/stephen-shu              /contact                               301
-/about/tiffany-roundtree        /about/clinicians/tiffany-roundtree    301
-/about/mission-vision-values    /about/twilight-psychology/            301
-/about/mission-vision-values/   /about/twilight-psychology/            301
+/about/emeli-evans /about/clinicians/emeli-evans 301
+/about/heather-cornett /about/clinicians/heather-cornett/ 301
+/about/jatana-boggs /services/therapy/clinicians 301
+/about/jonica-davis /about/clinicians/jonica-davis 301
+/about/mike-burns /about/clinicians/michael-burns 301
+/about/nicola-allen /about/clinicians/clinicians-lex-ky 301
+/about/samantha-rodarte /about/staff/samantha-rodarte 301
+/about/stephen-shu /contact 301
+/about/tiffany-roundtree /about/clinicians/tiffany-roundtree 301
+/about/mission-vision-values /about/twilight-psychology/ 301
+/about/mission-vision-values/ /about/twilight-psychology/ 301
 
 # ── Legacy /about/staff/ slugs (still drawing Search Console impressions) ────
-/about/staff/ashley-perkins     /about/clinicians/clinicians-lex-ky    301
-/about/staff/ashley-perkins/    /about/clinicians/clinicians-lex-ky/   301
-/about/staff/samantha-rodarte   /about/clinicians/clinicians-lex-ky    301
-/about/staff/samantha-rodarte/  /about/clinicians/clinicians-lex-ky/   301
+/about/staff/ashley-perkins /about/clinicians/clinicians-lex-ky 301
+/about/staff/ashley-perkins/ /about/clinicians/clinicians-lex-ky/ 301
+/about/staff/samantha-rodarte /about/clinicians/clinicians-lex-ky 301
+/about/staff/samantha-rodarte/ /about/clinicians/clinicians-lex-ky/ 301
 
 # ── Legacy /specialities/ (misspelled) → /specialties/ ──────────────────────
-/specialities                              /specialties                                       301
-/specialities/adoption-evaluations         /specialties/documentation-evaluations/#adoption   301
-/specialities/benefits-evaluations         /specialties/documentation-evaluations/#benefits   301
-/specialities/dyslexia-testing             /specialties/dyslexia-testing                      301
-/specialities/esa-evaluations              /specialties/documentation-evaluations/#esa        301
-/specialities/guardianship-evaluations     /specialties/documentation-evaluations/#guardianship 301
-/specialities/iee                          /specialties/iee                                   301
-/specialities/pda-profile                  /specialties/pda-profile                           301
-/specialities/psychoeducational-evaluations /specialties/psychoeducational-evaluations        301
+/specialities /specialties 301
+/specialities/adoption-evaluations /specialties/documentation-evaluations/#adoption 301
+/specialities/benefits-evaluations /specialties/documentation-evaluations/#benefits 301
+/specialities/dyslexia-testing /specialties/dyslexia-testing 301
+/specialities/esa-evaluations /specialties/documentation-evaluations/#esa 301
+/specialities/guardianship-evaluations /specialties/documentation-evaluations/#guardianship 301
+/specialities/iee /specialties/iee 301
+/specialities/pda-profile /specialties/pda-profile 301
+/specialities/psychoeducational-evaluations /specialties/psychoeducational-evaluations 301
 
 # ── Consolidated documentation evaluations (thin pages removed) ──────────────
-/specialties/adoption-evaluations          /specialties/documentation-evaluations/#adoption      301
-/specialties/adoption-evaluations/         /specialties/documentation-evaluations/#adoption      301
-/specialties/benefits-evaluations          /specialties/documentation-evaluations/#benefits      301
-/specialties/benefits-evaluations/         /specialties/documentation-evaluations/#benefits      301
-/specialties/guardianship-evaluations      /specialties/documentation-evaluations/#guardianship  301
-/specialties/guardianship-evaluations/     /specialties/documentation-evaluations/#guardianship  301
-/specialties/esa-evaluations               /specialties/documentation-evaluations/#esa           301
-/specialties/esa-evaluations/              /specialties/documentation-evaluations/#esa           301
+/specialties/adoption-evaluations /specialties/documentation-evaluations/#adoption 301
+/specialties/adoption-evaluations/ /specialties/documentation-evaluations/#adoption 301
+/specialties/benefits-evaluations /specialties/documentation-evaluations/#benefits 301
+/specialties/benefits-evaluations/ /specialties/documentation-evaluations/#benefits 301
+/specialties/guardianship-evaluations /specialties/documentation-evaluations/#guardianship 301
+/specialties/guardianship-evaluations/ /specialties/documentation-evaluations/#guardianship 301
+/specialties/esa-evaluations /specialties/documentation-evaluations/#esa 301
+/specialties/esa-evaluations/ /specialties/documentation-evaluations/#esa 301
 
 # ── Legacy /client-resources/ ────────────────────────────────────────────────
-/client-resources/fees-and-insurance                /resources/fees    301
-/client-resources/location                          /about/locations   301
-/client-resources/online-testing-and-insurance-faq  /resources/faq     301
+/client-resources/fees-and-insurance /resources/fees 301
+/client-resources/location /about/locations 301
+/client-resources/online-testing-and-insurance-faq /resources/faq 301
 
 # ── Legacy /services/ aliases ────────────────────────────────────────────────
-/services/adhd-testing-ky              /services/adhd-testing              301
-/services/autism-testing-ky            /services/autism-testing            301
-/services/autism-therapy-ky            /services/therapy                   301
-/services/diagnostic-interviews-ky     /services/psychological-evaluations 301
+/services/adhd-testing-ky /services/adhd-testing 301
+/services/autism-testing-ky /services/autism-testing 301
+/services/autism-therapy-ky /services/therapy 301
+/services/diagnostic-interviews-ky /services/psychological-evaluations 301
 /services/intellectual-disabilities-ky /services/psychological-evaluations 301
-/services/notary-services             /specialties/documentation-evaluations/#adoption   301
+/services/notary-services /specialties/documentation-evaluations/#adoption 301
 
 # ── Cannibalizing blog posts → canonical service/specialty pages ─────────────
 # These posts outrank their own service pages for local queries; redirect both
 # slash and no-slash forms so Cloudflare intercepts them before serving static HTML.
-/blog/clinical/adhd-testing-lexington-ky                                  /services/adhd-testing/               301
-/blog/clinical/adhd-testing-lexington-ky/                                 /services/adhd-testing/               301
-/blog/clinical/autism-evaluation-lexington-ky                             /services/autism-testing/             301
-/blog/clinical/autism-evaluation-lexington-ky/                            /services/autism-testing/             301
-/blog/clinical/dyslexia-learning-disability-testing-lexington-ky          /specialties/dyslexia-testing/        301
-/blog/clinical/dyslexia-learning-disability-testing-lexington-ky/         /specialties/dyslexia-testing/        301
-/blog/clinical/couples-counseling-lexington-ky                            /services/therapy/couples-counseling/ 301
-/blog/clinical/couples-counseling-lexington-ky/                           /services/therapy/couples-counseling/ 301
+/blog/clinical/adhd-testing-lexington-ky /services/adhd-testing/ 301
+/blog/clinical/adhd-testing-lexington-ky/ /services/adhd-testing/ 301
+/blog/clinical/autism-evaluation-lexington-ky /services/autism-testing/ 301
+/blog/clinical/autism-evaluation-lexington-ky/ /services/autism-testing/ 301
+/blog/clinical/dyslexia-learning-disability-testing-lexington-ky /specialties/dyslexia-testing/ 301
+/blog/clinical/dyslexia-learning-disability-testing-lexington-ky/ /specialties/dyslexia-testing/ 301
+/blog/clinical/couples-counseling-lexington-ky /services/therapy/couples-counseling/ 301
+/blog/clinical/couples-counseling-lexington-ky/ /services/therapy/couples-counseling/ 301
 
 # ── Additional missing old-site URLs ─────────────────────────────────────────
-/catalog/                      /resources/              301
-/catalog                       /resources/              301
-/specialties/IEE/              /specialties/iee/        301
-/specialties/pda-profile/      /specialties/            301
+/catalog/ /resources/ 301
+/catalog /resources/ 301
+/specialties/IEE/ /specialties/iee/ 301
+/specialties/pda-profile/ /specialties/ 301
