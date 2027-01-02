@@ -2,6 +2,7 @@
 import Layout from "../layouts/Layout.astro";
 import HeroSectionWrapper from "../components/HeroSectionWrapper.astro";
 import QualityCareCardsWrapper from "../components/QualityCareCardsWrapper.astro";
+import ServiceHubWrapper from "../components/ServiceHubWrapper.astro";
 import { Icon } from "astro-icon/components";
 import CelestialDivider from "../components/CelestialDivider.astro";
 
@@ -60,57 +61,102 @@ const stats = [
 
 const services = [
   {
+    label: "Specialty Evaluations",
     title: "High-Masking & Specialty Evaluations",
-    kicker: "Autism · ADHD · PDA-informed",
-    icon: "lucide:brain",
-    link: "/services/psychological-evaluations/",
-    cardClass: "homepage-service-card--feature",
+    tag: "Autism · ADHD · PDA",
+    summary:
+      "Comprehensive diagnostic evaluations for nuanced, high-masking, and complex neurodivergent presentations across Kentucky.",
+    deliverables: [
+      "Differential assessment for ADHD, autism, PDA traits, and overlapping concerns",
+      "Integrated clinical report with practical recommendations",
+      "Feedback that connects findings to school, work, and daily life",
+    ],
+    href: "/services/psychological-evaluations/",
+    cta: "Explore Specialty Evaluations",
   },
   {
+    label: "ADHD Testing",
     title: "ADHD Testing & Evaluation",
-    kicker: "All ages · Insurance + Medicaid",
-    icon: "lucide:zap",
-    link: "/services/adhd-testing/",
-    cardClass: "homepage-service-card--side",
+    tag: "Children · Teens · Adults",
+    summary:
+      "Evidence-based ADHD assessment that looks beyond a checklist to clarify executive functioning and overlapping conditions.",
+    deliverables: [
+      "Clinical interview and relevant records review",
+      "Standardized cognitive, attention, and rating measures",
+      "Actionable recommendations for treatment and accommodations",
+    ],
+    href: "/services/adhd-testing/",
+    cta: "Explore ADHD Testing",
   },
   {
+    label: "Psychoeducational Testing",
     title: "Psychoeducational Evaluations",
-    kicker: "IEP, 504 & school advocacy",
-    icon: "lucide:graduation-cap",
-    link: "/specialties/psychoeducational-evaluations/",
-    cardClass: "homepage-service-card--side",
+    tag: "IEP · 504 · 2e",
+    summary:
+      "Private school-focused evaluations for learning differences, giftedness, twice-exceptionality, and accommodation decisions.",
+    deliverables: [
+      "Cognitive, achievement, and processing assessment",
+      "Learning disability and school-access findings",
+      "Documentation designed to support IEP and 504 planning",
+    ],
+    href: "/specialties/psychoeducational-evaluations/",
+    cta: "Explore Psychoeducational Testing",
   },
   {
+    label: "Child & Teen Therapy",
     title: "Child & Teen Therapy",
-    kicker: "Ages 3–18 · Insurance",
-    icon: "lucide:baby",
-    link: "/services/therapy/child-and-teen-therapy/",
-    cardClass: "homepage-service-card--side",
+    tag: "Ages 3+ · Insurance",
+    summary:
+      "Neuro-affirming therapy for children and adolescents navigating anxiety, ADHD, autism, trauma, and school stress.",
+    deliverables: [
+      "Developmentally appropriate, strengths-based care",
+      "Parent collaboration and practical home strategies",
+      "In-person and statewide telehealth options by clinician",
+    ],
+    href: "/services/therapy/child-and-teen-therapy/",
+    cta: "Explore Child & Teen Therapy",
   },
   {
+    label: "Therapy",
     title: "Therapy",
-    kicker: "Children 3+ · Teens & adults",
-    icon: "lucide:heart-handshake",
-    link: "/services/therapy/",
-    cardClass: "homepage-service-card--side",
+    tag: "Children · Teens · Adults",
+    summary:
+      "Individual therapy for neurodivergent clients and families, including support for anxiety, trauma, identity, and life transitions.",
+    deliverables: [
+      "Clinician matching based on age, goals, and specialty fit",
+      "Evidence-based and neuro-affirming treatment approaches",
+      "Insurance-supported and statewide telehealth options",
+    ],
+    href: "/services/therapy/",
+    cta: "Explore Therapy",
   },
   {
+    label: "Medication Management",
     title: "Medication Management",
-    kicker: "Virtual options · Insurance accepted",
-    icon: "lucide:stethoscope",
-    link: "/services/medication-management/",
+    tag: "Kentucky · Insurance",
+    summary:
+      "Collaborative psychiatric medication care for ADHD, anxiety, depression, and other mental health concerns.",
+    deliverables: [
+      "Psychiatric evaluation and medication planning",
+      "Follow-up monitoring for benefits and side effects",
+      "Coordination with therapy and evaluation providers when appropriate",
+    ],
+    href: "/services/medication-management/",
+    cta: "Explore Medication Management",
   },
   {
+    label: "Group Therapy",
     title: "Group Therapy",
-    kicker: "Adult & Teen Groups · In-Person",
-    icon: "lucide:users",
-    link: "/services/therapy/group-therapy/",
-  },
-  {
-    title: "Couples Counseling",
-    kicker: "Adults · Self-pay · Immediate Openings",
-    icon: "lucide:users-2",
-    link: "/services/therapy/couples-counseling/",
+    tag: "Adults · Teens · In-Person",
+    summary:
+      "Structured, neuro-affirming groups that build connection and practical skills in a supportive Lexington setting.",
+    deliverables: [
+      "Small groups with a consistent therapeutic focus",
+      "Skill practice, feedback, and peer connection",
+      "Clinician-led screening for group fit and readiness",
+    ],
+    href: "/services/therapy/group-therapy/",
+    cta: "Explore Group Therapy",
   },
 ];
 
@@ -347,43 +393,7 @@ const specialtyGroups = [
             Evaluations, therapy, and medication management — all under one roof, all serving Kentucky.
           </p>
         </header>
-        <div class="bento-grid homepage-services-grid reveal-children w-full gap-5">
-          {services.map((service) => (
-            <a
-              href={service.link}
-              aria-label={`Explore ${service.title} in Kentucky`}
-              data-astro-prefetch="viewport"
-              class={`group homepage-service-card homepage-card-strong glass-card-premium ${service.cardClass ?? ""} relative flex h-full flex-col rounded-4xl p-6 sm:p-8 transition-all duration-500 min-h-44 hover:border-cta/20 active:scale-[0.98] hover:shadow-lg hover:shadow-cta/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2`}
-            >
-              <div class="relative z-10 flex h-full flex-col">
-                <div class="mb-3 flex items-center gap-2">
-                  <Icon
-                    name={service.icon}
-                    class="w-8 h-8 text-site-sub shrink-0"
-                    style="color: var(--color-icon);"
-                  />
-                </div>
-                <p class="mb-3 text-[11px] font-black uppercase tracking-[0.24em] text-site-sub/80">
-                  {service.kicker}
-                </p>
-                <h3 class="mb-3 font-serif text-lg sm:text-xl font-black text-site-text tracking-tight group-hover:text-cta transition-colors">
-                  {service.title}
-                </h3>
-
-                <span
-                  aria-hidden="true"
-                  class="mt-auto inline-flex items-center gap-3 text-xs font-black uppercase tracking-widest text-cta/80 group-hover:text-cta transition-colors"
-                >
-                  Explore More
-                  <span
-                    class="w-8 h-px bg-cta/30 group-hover:w-12 group-hover:bg-cta transition-all"
-                    aria-hidden="true"
-                  />
-                </span>
-              </div>
-            </a>
-          ))}
-        </div>
+        <ServiceHubWrapper services={services} />
         <div class="mt-8 flex flex-col items-center gap-3 text-center sm:flex-row sm:justify-between sm:text-left">
           <p class="m-0 text-sm text-site-sub">
             Not sure which service fits? Start with the concern you want help

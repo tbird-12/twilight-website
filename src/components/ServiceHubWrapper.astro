@@ -1,0 +1,21 @@
+---
+import ServiceHub from "./react/composites/ServiceHub";
+
+interface Service {
+  label: string;
+  title: string;
+  tag: string;
+  summary: string;
+  deliverables: string[];
+  href: string;
+  cta: string;
+}
+
+interface Props {
+  services: Service[];
+}
+
+const { services } = Astro.props;
+---
+
+<ServiceHub services={services} client:visible />
