@@ -7,7 +7,6 @@ import emeliEvansImg from '../assets/images/staff/emeli-evans.png';
 import jonicaDavisImg from '../assets/images/staff/jonica-davis.png';
 import tiffanyRoundtreeImg from '../assets/images/staff/tiffany-roundtree.png';
 import samanthaRodarte from '../assets/images/staff/samantha-rodarte.png';
-import michaelBurnsImg from '../assets/images/staff/michael-burns.jpg';
 import ethanPuckettImg from '../assets/images/staff/ethan-puckett.png';
 import taylorPenningtonImg from '../assets/images/staff/taylor-pennington.png';
 import eliseVanMeterImg from '../assets/images/staff/elise-vanmeter.jpeg';
@@ -17,6 +16,8 @@ import ashleyPerkinsImg from '../assets/images/staff/ashley-perkins.jpeg';
 import sherGlaserImg from '../assets/images/staff/sher-glaser.png';
 import charletteVerkampImg from '../assets/images/staff/charlette-verkamp.jpeg';
 import danielleMorganImg from '../assets/images/staff/danielle-morgan.jpeg';
+import ashleyHaneyImg from '../assets/images/staff/ashley-haney.jpg';
+import oliviaWilliamsImg from '../assets/images/staff/olivia-williams.jpg';
 
 /** Broad age buckets for client-facing filtering */
 export const AGE_GROUPS = ["Child (3–11)", "Teen (12–17)", "Adult (18–64)", "Older Adult (65+)"] as const;
@@ -171,24 +172,6 @@ export const providers: Provider[] = [
     contact_url: 'https://twilightpsychology.clientsecure.me/contact-widget',
   },
   {
-    name: 'Michael Burns',
-    slug: 'michael-burns',
-    spec: 'Domestic Violence, Substance Use & Faith-Based Therapy',
-    image: michaelBurnsImg,
-    name_with_education: 'Michael Burns, PhD',
-    credential: 'T-LP, LPCC, LCADC, BIP',
-    service_categories: ['Therapy'],
-    services_offered: ['Therapy'],
-    out_of_pocket_rates: { therapy: SELF_PAY_RATES.therapy },
-    states_served: ['Kentucky', 'Tennessee'],
-    ins: ['Medicaid', 'Medicare', 'Aetna', 'UHC Community', 'Humana', 'Passport', 'Cigna', 'Anthem', 'Wellcare'],
-    wait_times: { therapy: 'Immediate openings' },
-    age_groups: ['Adult (18–64)', 'Older Adult (65+)'],
-    availability_note: 'Therapy: Immediate openings',
-    availability_status: 'open',
-    contact_url: 'https://twilightpsychology.clientsecure.me/contact-widget',
-  },
-  {
     name: 'Jonica Davis',
     slug: 'jonica-davis',
     spec: 'Therapy for Adults',
@@ -293,6 +276,65 @@ export const providers: Provider[] = [
     wait_times: { therapy: '6 weeks', testing_insurance: '16 weeks', testing_out_of_pocket: '3 weeks' },
     age_groups: ['Teen (12–17)', 'Adult (18–64)', 'Older Adult (65+)'],
     availability_note: 'Therapy: 6 weeks',
+    availability_status: 'waitlist',
+    contact_url: 'https://twilightpsychology.clientsecure.me/contact-widget',
+  },
+  {
+    name: 'Ashley Haney',
+    slug: 'ashley-haney',
+    spec: 'Child, Teen & Young Adult Therapy · Ages 8+',
+    image: ashleyHaneyImg,
+    name_with_education: 'Ashley Haney, MSW',
+    credential: 'CSW',
+    service_categories: ['Therapy'],
+    services_offered: [
+      'Child & Teen Individual Therapy',
+      'Family Therapy',
+      'Cognitive Behavioral Therapy',
+      'Trauma-Focused CBT',
+      'Motivational Interviewing',
+      'Trauma-Informed Therapy',
+      'Coping & Emotional Regulation',
+      'Anxiety & Depression Support',
+      'ADHD-Related Challenges',
+      'Support for Chronic Illness',
+      'LGBTQIA+ Affirming Therapy',
+    ],
+    out_of_pocket_rates: { therapy: SELF_PAY_RATES.therapy },
+    states_served: ['Kentucky'],
+    ins: ['Medicaid', 'Aetna', 'Humana', 'Passport', 'Cigna', 'Anthem', 'Wellcare'],
+    wait_times: { therapy: 'Immediate openings' },
+    age_groups: ['Child (3–11)', 'Teen (12–17)', 'Adult (18–64)'],
+    availability_note: 'Immediate openings',
+    availability_status: 'open',
+    contact_url: 'https://twilightpsychology.clientsecure.me/contact-widget',
+  },
+  {
+    name: 'Olivia Williams',
+    slug: 'olivia-williams',
+    spec: 'Psychological & Psychoeducational Assessments · All Ages',
+    image: oliviaWilliamsImg,
+    name_with_education: 'Olivia Williams, PhD',
+    credential: 'LPA',
+    service_categories: ['Psychological Testing'],
+    services_offered: [
+      'Psychological Evaluations (All Ages)',
+      'Psychoeducational Testing (All Ages)',
+      'Autism Testing',
+      'ADHD Testing',
+      'Dyslexia Testing',
+      'Personality Evaluations',
+      'IQ Testing',
+    ],
+    out_of_pocket_rates: {
+      testing_standard: SELF_PAY_RATES.psychologicalEvaluation,
+      testing_dyslexia: SELF_PAY_RATES.psychoeducationalEvaluation,
+    },
+    states_served: ['Kentucky'],
+    ins: ['Medicaid', 'Aetna', 'UHC Community', 'Humana', 'Passport', 'Cigna', 'Anthem', 'Wellcare'],
+    wait_times: { testing_insurance: '4 weeks', testing_out_of_pocket: '4 weeks' },
+    age_groups: ['Child (3–11)', 'Teen (12–17)', 'Adult (18–64)', 'Older Adult (65+)'],
+    availability_note: 'Testing (insurance & self-pay): 4 weeks',
     availability_status: 'waitlist',
     contact_url: 'https://twilightpsychology.clientsecure.me/contact-widget',
   },

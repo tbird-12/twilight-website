@@ -10,15 +10,38 @@ import { getClinicianPageData } from "../../../data/clinicianProfiles";
 
 const therapyClinicians = [
   {
+    slug: "ashley-haney",
+    fit:
+      "Best for children ages 8–12, teens, and young adults seeking therapy for anxiety, depression, trauma, ADHD-related challenges, chronic illness, and family concerns. Immediate openings available — no waitlist. LGBTQIA+ affirming.",
+    waitlist: "Immediate openings — accepting new clients now.",
+    frameworks: [
+      "Trauma-Focused CBT",
+      "Cognitive Behavioral Therapy (CBT)",
+      "Motivational Interviewing",
+      "Strength-Based Therapy",
+    ],
+  },
+  {
     slug: "ethan-puckett",
     fit:
-      "Best for neurodivergent children and adolescents ages 3-18, with strongest fit for ages 7-16, who need therapy for autism, ADHD, anxiety, depression, trauma, behavioral concerns, and school-related stress. Older teens can be seen in person or virtually.",
+      "Best for neurodivergent children and adolescents ages 3–18, with strongest fit for ages 7–16, who need therapy for autism, ADHD, anxiety, depression, trauma, behavioral concerns, and school-related stress. Older teens can be seen in person or virtually.",
     waitlist: "8 weeks for therapy; 3 weeks for self-pay evaluations.",
     frameworks: [
       "Behavioral Therapy",
       "Cognitive Behavioral Therapy (CBT)",
       "Acceptance and Commitment Therapy (ACT)",
       "Person-Centered Therapy",
+    ],
+  },
+  {
+    slug: "tiffany-roundtree",
+    fit:
+      "Best for adolescents, emerging adults, and parents who need supportive therapy around anxiety, self-worth, school stress, developmental transitions, and school-based support.",
+    waitlist: "3 weeks for therapy appointments.",
+    frameworks: [
+      "Person-Centered Therapy",
+      "Cognitive Behavioral Therapy (CBT)",
+      "Strengths-Based Therapy",
     ],
   },
   {
@@ -36,14 +59,14 @@ const therapyClinicians = [
       "Older teen and adult individual therapy may use Danielle's accepted insurance plans or self-pay. Adult couples counseling is self-pay.",
   },
   {
-    slug: "michael-burns",
+    slug: "emeli-evans",
     fit:
-      "Best for adults seeking therapy for substance use disorders, domestic violence recovery, PTSD, and relationship challenges. Also works with adolescents and clients seeking faith-integrated Christian counseling. Part-time schedule — limited weekly slots available.",
-    waitlist: "Immediate openings for therapy appointments (part-time schedule; limited slots).",
+      "Best for neurodivergent older teens and adults seeking affirming therapy around PDA, high-masking experiences, regulation, ADHD coaching, and intimacy therapy. Emeli's primary focus is psychological testing — contact the office for current therapy openings.",
+    waitlist: "Therapy availability varies — contact the office. Testing (self-pay): 4 weeks. Testing (insurance): 20 weeks.",
     frameworks: [
-      "Cognitive Behavioral Therapy (CBT)",
-      "Motivational Interviewing",
-      "Rational Emotive Behavior Therapy (REBT)",
+      "Person-Centered Therapy",
+      "ADHD Coaching",
+      "Intimacy Therapy",
     ],
   },
   {
@@ -68,17 +91,6 @@ const therapyClinicians = [
     ],
   },
   {
-    slug: "tiffany-roundtree",
-    fit:
-      "Best for adolescents, emerging adults, and parents who need supportive therapy around anxiety, self-worth, school stress, developmental transitions, and school-based support.",
-    waitlist: "4 weeks for therapy appointments.",
-    frameworks: [
-      "Person-Centered Therapy",
-      "Cognitive Behavioral Therapy (CBT)",
-      "Strengths-Based Therapy",
-    ],
-  },
-  {
     slug: "heather-cornett",
     fit:
       "Best for adults who want insight-oriented therapy tied to complex identity questions, late-diagnosed neurodivergence, adult autism, or longer-term diagnostic clarification.",
@@ -89,18 +101,6 @@ const therapyClinicians = [
       "Cognitive Behavioral Therapy (CBT)",
     ],
   },
-  {
-    slug: "emeli-evans",
-    fit:
-      "Best for neurodivergent kids, teens, and adults seeking affirming therapy around PDA, high-masking experiences, regulation, ADHD coaching, intimacy therapy, and everyday accommodation needs.",
-    waitlist: "Therapy availability varies. Contact the office for Emeli's current openings.",
-    frameworks: [
-      "Person-Centered Therapy",
-      "ADHD Coaching",
-      "Intimacy Therapy",
-    ],
-  },
-
 ].map((entry) => {
   const clinician = getClinicianPageData(entry.slug);
 
@@ -130,15 +130,16 @@ const cliniciansSchema = {
   keywords: [
     "Kentucky therapy clinicians",
     "Lexington therapists",
+    "child therapist Lexington KY immediate opening",
+    "teen therapist Kentucky",
     "ADHD coaching Kentucky",
     "neurodivergent therapist Kentucky",
+    "child therapist accepts Medicaid Kentucky",
     "group therapy Kentucky",
-    "substance use therapist Kentucky",
-    "domestic violence counseling Kentucky",
-    "faith-based therapy Kentucky",
+    "adolescent therapist Lexington KY",
   ],
   description:
-    "Compare Twilight Psychology therapy clinicians in Kentucky by fit, specialty, age group, insurance, waitlist, and approach for children age 3+, teens, and adults.",
+    "Compare Twilight Psychology therapy clinicians in Kentucky by fit, specialty, age group, insurance, waitlist, and approach. Immediate openings for child and teen therapy.",
   provider: {
     "@type": "MedicalOrganization",
     name: "Twilight Psychology",
@@ -160,8 +161,8 @@ const cliniciansSchema = {
 ---
 
 <Layout
-  title="Kentucky Therapists for Neurodivergence"
-  description="Compare Kentucky therapists by specialty, age range, insurance fit, and neuro-affirming focus before requesting therapy at Twilight Psychology."
+  title="Child & Teen Therapists in Lexington, KY — Immediate Openings"
+  description="Compare Kentucky therapists by age range, specialty, and availability. Immediate openings for child and teen therapy in Lexington, KY. Medicaid accepted."
 >
   <Schema slot="page-schema" schema={cliniciansSchema} />        <PageHeroWrapper
           title="Therapy Clinicians"

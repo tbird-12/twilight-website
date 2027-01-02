@@ -39,18 +39,31 @@ describe("clinician profile data", () => {
     expect(combined).toMatch(/40\+|40 \+|forty/);
   });
 
-  it("Burns profile reflects Tennessee dual licensure", () => {
-    const profile = clinicianProfiles.find((p) => p.slug === "michael-burns");
-    expect(profile).toBeDefined();
-    const combined = `${profile!.pageTitle} ${profile!.pageDescription}`.toLowerCase();
-    expect(combined).toContain("tennessee");
-  });
-
   it("provider states_served aligns with clinician profile coverage claims", () => {
     const cornett = getClinicianPageData("heather-cornett");
     expect(cornett?.provider.states_served.some((s) => /psypact/i.test(s))).toBe(true);
+  });
 
-    const burns = getClinicianPageData("michael-burns");
-    expect(burns?.provider.states_served).toContain("Tennessee");
+  it("Haney profile is available for child, teen, and young adult therapy in Kentucky", () => {
+    const haney = getClinicianPageData("ashley-haney");
+
+    expect(haney).toBeDefined();
+    expect(haney?.profile.badge).toBe("Clinical Social Worker");
+    expect(haney?.profile.pageTitle).toContain("— KY");
+    expect(haney?.profile.pageDescription.length).toBeGreaterThanOrEqual(140);
+    expect(haney?.profile.pageDescription.length).toBeLessThanOrEqual(160);
+    expect(haney?.provider.age_groups).toEqual(["Child (3–11)", "Teen (12–17)", "Adult (18–64)"]);
+  });
+
+  it("Williams profile covers psychological and psychoeducational testing for all ages", () => {
+    const williams = getClinicianPageData("olivia-williams");
+
+    expect(williams).toBeDefined();
+    expect(williams?.profile.badge).toContain("Part-Time");
+    expect(williams?.profile.pageTitle).toContain("Kentucky");
+    expect(williams?.profile.pageDescription.length).toBeGreaterThanOrEqual(140);
+    expect(williams?.profile.pageDescription.length).toBeLessThanOrEqual(160);
+    expect(williams?.provider.wait_times.testing_insurance).toBe("4 weeks");
+    expect(williams?.provider.wait_times.testing_out_of_pocket).toBe("4 weeks");
   });
 });

@@ -52,15 +52,6 @@ describe("staff provider data", () => {
     expect(hasPsypact).toBe(true);
   });
 
-  it("Burns is dual-licensed in Tennessee", () => {
-    const burns = providers.find((p) => p.slug === "michael-burns");
-    expect(burns).toBeDefined();
-    expect(burns!.states_served).toContain("Tennessee");
-    expect(burns!.service_categories).toEqual(["Therapy"]);
-    expect(burns!.services_offered).toEqual(["Therapy"]);
-    expect(burns!.wait_times.testing_insurance).toBeUndefined();
-    expect(burns!.wait_times.testing_out_of_pocket).toBeUndefined();
-  });
 
   it("Glaser has immediate openings for medication management", () => {
     const glaser = providers.find((p) => p.slug === "sher-glaser");
@@ -107,6 +98,22 @@ describe("staff provider data", () => {
     expect(morgan!.age_groups).toContain("Older Adult (65+)");
   });
 
+  it("Haney offers immediate child and teen therapy openings", () => {
+    const haney = providers.find((p) => p.slug === "ashley-haney");
+
+    expect(haney).toBeDefined();
+    expect(haney!.credential).toBe("CSW");
+    expect(haney!.service_categories).toEqual(["Therapy"]);
+    expect(haney!.services_offered).toContain("Child & Teen Individual Therapy");
+    expect(haney!.services_offered).toContain("Family Therapy");
+    expect(haney!.wait_times.therapy).toBe("Immediate openings");
+    expect(haney!.availability_note).toBe("Immediate openings");
+    expect(haney!.availability_status).toBe("open");
+    expect(haney!.age_groups).toEqual(["Child (3–11)", "Teen (12–17)", "Adult (18–64)"]);
+    expect(haney!.ins).not.toContain("Medicare");
+    expect(haney!.ins).not.toContain("UHC Community");
+  });
+
   it("Puckett lists current therapy and self-pay testing waits", () => {
     const puckett = providers.find((p) => p.slug === "ethan-puckett");
 
@@ -116,6 +123,29 @@ describe("staff provider data", () => {
     expect(puckett!.availability_note).toBe(
       "Therapy: 8 weeks · Testing (self-pay): 3 weeks",
     );
+  });
+
+  it("Williams offers part-time all-age testing with four-week waits", () => {
+    const williams = providers.find((p) => p.slug === "olivia-williams");
+    const puckett = providers.find((p) => p.slug === "ethan-puckett");
+
+    expect(williams).toBeDefined();
+    expect(williams!.service_categories).toEqual(["Psychological Testing"]);
+    expect(williams!.services_offered).toContain("Psychological Evaluations (All Ages)");
+    expect(williams!.services_offered).toContain("Psychoeducational Testing (All Ages)");
+    expect(williams!.wait_times).toEqual({
+      testing_insurance: "4 weeks",
+      testing_out_of_pocket: "4 weeks",
+    });
+    expect(williams!.availability_note).toBe("Testing (insurance & self-pay): 4 weeks");
+    expect(williams!.availability_status).toBe("waitlist");
+    expect(williams!.age_groups).toEqual([
+      "Child (3–11)",
+      "Teen (12–17)",
+      "Adult (18–64)",
+      "Older Adult (65+)",
+    ]);
+    expect(williams!.ins).toEqual(puckett!.ins);
   });
 
   it("Pennington offers psychological evaluations across all age groups", () => {

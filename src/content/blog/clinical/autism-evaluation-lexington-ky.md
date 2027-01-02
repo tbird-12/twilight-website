@@ -90,7 +90,7 @@ What the evaluation ends with — beyond a diagnostic conclusion — is a set of
 
 If you are looking for **autism testing in Lexington, KY**, our [autism testing service page](/services/autism-testing) has a full overview of what we offer. Our [new client guide](/resources/new-client) explains the intake process.
 
-If you live outside Lexington, autism evaluations are also available via **telehealth across Kentucky**. Dr. Cornett's PSYPACT certificate extends that availability to clients in 40+ states nationwide, and Dr. Burns serves clients in Tennessee. See our [telehealth services page](/services/telehealth) for more details on statewide and multi-state availability.
+If you live outside Lexington, autism evaluations are also available via **telehealth across Kentucky**. Dr. Cornett's PSYPACT certificate extends that availability to clients in 40+ states nationwide. See our [telehealth services page](/services/telehealth) for more details on statewide and multi-state availability.
 
 If you have questions about age, insurance, or which clinician is the right fit for your situation, our intake team can help before you schedule.
 

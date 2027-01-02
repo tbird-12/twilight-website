@@ -143,7 +143,6 @@ Do not cross-link to every tangentially related page. Remove any link that a rea
 - Primary geography: **Lexington, KY** (in-person) + **Kentucky statewide** (telehealth + in-person).
 - Extended telehealth coverage:
   - Dr. Heather Cornett — **PSYPACT** (40+ states); reference as "40+ states via PSYPACT."
-  - Dr. Michael Burns — **Kentucky + Tennessee**.
   - Jatana Boggs — **Kentucky + Ohio**.
 - Never claim a state for a clinician who is not licensed there.
 - Page copy for telehealth services should mention Kentucky first, then the extended reach — not the reverse.
@@ -239,7 +238,7 @@ Do not leave phone links with generic visible text as the only label — screen 
 ### High-impression opportunities to target with blog content
 These queries appear regularly in impressions but have 0 clicks, signalling a content gap. Each is a strong candidate for a blog post or service-page section update:
 - `aetna neuropsychological testing` — 173 impressions, position ~11 (needs in-body Aetna + testing mention on ADHD/autism pages or a blog post)
-- `adolescent therapist near me` — 108 impressions, position ~37 (child/teen therapy page needs stronger ranking signals)
+- `adolescent therapist near me` — 108 impressions, position ~37 (**Ashley Haney now has immediate openings** — child/teen therapy page and clinicians page now lead with this; monitor for CTR improvement)
 - `adhd treatment lexington ky` — 54 impressions, position ~16 (ADHD page or blog post)
 - `adhd assessment for adults near me` — 54 impressions, position ~13.5
 
@@ -248,4 +247,49 @@ These queries appear regularly in impressions but have 0 clicks, signalling a co
 
 ### `/welcome` landing page
 This page currently receives organic impressions (`/welcome/` — 28 impressions, 1 click, position 6.46). It is a paid-ad landing page and **must** be `robots="noindex, follow"`. Verify it remains excluded from the sitemap filter in `astro.config.mjs`.
+
+---
+
+## SEO Strategy Priorities (updated January 2027)
+
+### Local SEO — high-competition, revenue-critical services
+These services have direct local competitors and require strong geographic and availability signals in titles, descriptions, body copy, and schema:
+
+- **Child and teen therapy** — most in-demand, most waitlisted service. Ashley Haney (CSW) has immediate openings for ages 8+. Every mention of child/teen therapy on service pages, clinician pages, and blog content must note current availability prominently. Do not bury the availability signal below the fold.
+- **Adult therapy** — multiple clinicians with 3–8 week waits. Keep waitlist copy current in `src/data/staff.ts` and propagate through clinician profiles.
+- **Medication management** — Sher Glaser and Charlette Verkamp have immediate openings. Highlight in service page copy and schema.
+
+**Rules for local SEO pages (therapy + medication management):**
+- Title must include `KY`, `Kentucky`, or `Lexington, KY`.
+- Meta description must reference Medicaid acceptance on any page where Medicaid is accepted.
+- Above-the-fold content must include current availability language (immediate openings or specific wait time).
+- Schema keywords must include availability signals and geo qualifiers.
+- When a clinician has immediate openings, that should appear in the meta description of any page that surfaces that clinician.
+
+### Organic SEO — near-exclusive Kentucky testing services
+Psychological and psychoeducational testing at Twilight's rates and scope is rare in Kentucky. Compete organically on depth, specificity, and clinical detail rather than local "near me" signals:
+
+- **ADHD testing** (`/services/adhd-testing/`) — owns the transactional intent; blog posts own "what is ADHD testing like", "how long does ADHD testing take", etc.
+- **Autism testing** (`/services/autism-testing/`) — owns the transactional intent; blog posts own informational angles.
+- **Psychoeducational evaluations** — rare at insurance rates in KY; emphasize insurance acceptance and competitive self-pay pricing in body copy and schema.
+- **PSYPACT coverage** — Dr. Cornett's 40+ state telehealth authority is a genuine differentiator; emphasize on the evaluations and telehealth pages.
+
+**Rules for organic SEO pages (testing + evaluations):**
+- Do NOT use generic local-signal phrases ("near me") as the primary hook — compete on clinical depth, credentials, and specificity.
+- Every testing page must explain what the evaluation covers, who it is for, what the report includes, and how insurance or self-pay works — in body copy, not just bullet points.
+- Cross-link testing → specialty pages (dyslexia, IEE, adoption, guardianship) to capture niche long-tail queries.
+- Keep self-pay turnaround and waitlist data current via `src/data/resource.ts` — these are competitive differentiators.
+
+### Child/teen therapy clinician age-range mapping (current as of January 2027)
+Use this mapping for all page copy, blog content, and internal linking decisions:
+
+| Clinician | Primary age focus | Availability |
+|---|---|---|
+| Ashley Haney, CSW | Ages 8+ children, teens, young adults | **Immediate openings** |
+| Ethan Puckett, Psy.D., LPA | Ages 3–18, strongest fit 7–16 | 8-week wait |
+| Tiffany Roundtree, LPCA | Adolescents + adults | 3-week wait |
+| Danielle Morgan, LCSW | Older teens (15+) + adults | 3-week wait |
+| Emeli Evans, LPA | Older teens + adults (testing primary) | Varies |
+
+Do not describe Emeli as a primary child therapist — her clinical capacity is primarily psychological testing. Do not describe Danielle or Tiffany as child therapists for ages under 13 without verifying fit with the intake team.
 

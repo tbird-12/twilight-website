@@ -455,89 +455,6 @@ export const clinicianProfiles: ClinicianProfile[] = [
     },
   },
   {
-    slug: "michael-burns",
-    pageTitle: "Dr. Michael Burns, PhD | Substance Use & DV Therapy — KY & TN",
-    pageDescription:
-      "Dr. Michael Burns, T-LP, LPCC, LCADC, BIP — substance use, domestic violence, PTSD, and faith-integrated counseling at Twilight Psychology, serving clients in Kentucky and Tennessee.",
-    jobTitle: "Temporary Licensed Psychologist",
-    badge: "PhD · T-LP · LPCC · LCADC · BIP",
-    headingPrimary: "Michael Burns,",
-    headingAccent: "PhD, T-LP, LPCC, LCADC, BIP.",
-    intro:
-      "Bringing over two decades of real-world clinical experience to substance use, trauma, domestic violence recovery, and faith-integrated counseling for adolescents and adults in Kentucky and Tennessee.",
-    specialties: [
-      "Substance Use & Addiction",
-      "Domestic Violence Recovery",
-      "Faith-Integrated Counseling",
-      "PTSD & Trauma",
-      "Adolescents & Adults",
-    ],
-    contentBlocks: [
-      {
-        type: "paragraphs",
-        title: "Meeting you wherever you are.",
-        paragraphs: [
-          "Hi, I'm Michael and also go by Mike. I've spent 24 years working alongside people in some of the most difficult chapters of their lives — in drug rehabilitation centers, domestic abuse shelters, inpatient psychiatric settings, adolescent group homes, and outpatient therapy. That experience has taught me that healing rarely looks the same twice, and that meeting someone with genuine warmth and honesty matters as much as any clinical technique.",
-          "I specialize in substance use disorders, domestic violence recovery, relationships, PTSD, and therapy for adolescents and adults. My LCADC credential reflects specialized training in alcohol and drug counseling, and my BIP certification means I can work thoughtfully with both survivors of domestic violence and those seeking accountability and lasting personal change.",
-        ],
-      },
-      {
-        type: "quote",
-        quote:
-          "People often tell me I'm easy to talk to. I take that seriously — good therapy starts with feeling safe enough to be honest.",
-        variant: "accent",
-      },
-      {
-        type: "paragraphs",
-        title: "A grounded, humanistic approach.",
-        paragraphs: [
-          "I draw on CBT, Rational Emotive Behavior Therapy, motivational interviewing, and psychoanalytic thinking — always through a humanistic lens that keeps the whole person in focus. For clients who want to weave their Christian faith into the work, I offer a nonjudgmental and informed space to do exactly that.",
-          "Outside the office, I'm originally from Ohio, married to a wonderful person from Indonesia, and we're raising a curious teenage son together. I enjoy music, the outdoors, baseball, reading, and good coffee — and I'm active in my church community.",
-        ],
-      },
-    ],
-    sidebarCards: [
-      {
-        title: "Credentials & Supervision",
-        eyebrow: "Background",
-        variant: "soft",
-        items: [
-          {
-            title: "Temporary Licensed Psychologist (T-LP)",
-            subtitle: "Supervised by Dr. Heather Cornett, PhD",
-          },
-          {
-            title: "LPCC — Licensed Professional Clinical Counselor",
-          },
-          {
-            title: "LCADC — Licensed Clinical Alcohol & Drug Counselor",
-          },
-          {
-            title: "BIP — Batterers Intervention Program Certified",
-          },
-        ],
-      },
-      {
-        title: "Clinical Settings",
-        eyebrow: "24 Years of Practice",
-        variant: "surface-2",
-        body: [
-          "Michael has worked across drug rehabilitation, domestic abuse shelters, inpatient psychiatric care, adolescent group homes, and outpatient therapy — experience that spans the full continuum of mental health care.",
-        ],
-      },
-    ],
-    primaryPanel: {
-      eyebrow: "Availability",
-      title: "Immediate Therapy Openings",
-      description:
-        "Michael offers individual therapy in Kentucky and Tennessee, including telehealth across both states, with availability for new clients.",
-      items: [{ label: "Individual Therapy", value: "Immediate openings" }],
-      ctaLabel: "Request Appointment",
-      ctaHref: requestAppointmentPhoneHref,
-      variant: "surface",
-    },
-  },
-  {
     slug: "taylor-pennington",
     pageTitle: "Taylor Pennington, MS, T-LPA | Psychological Evaluations — KY",
     pageDescription:
@@ -1139,6 +1056,176 @@ export const clinicianProfiles: ClinicianProfile[] = [
         "Learn about our intake process and what to expect as a new client at Twilight Psychology.",
       ctaLabel: "New Client Guide",
       ctaHref: "/resources/new-client",
+      variant: "surface",
+    },
+  },
+  {
+    slug: "ashley-haney",
+    pageTitle: "Ashley Haney, CSW | Child & Young Adult Therapy — KY",
+    pageDescription:
+      "Ashley Haney, CSW provides trauma-informed therapy in Lexington, KY for children ages 8+, teens, young adults, and people living with chronic illness.",
+    jobTitle: "Clinical Social Worker",
+    badge: "Clinical Social Worker",
+    headingPrimary: "Ashley Haney,",
+    headingAccent: "MSW, CSW.",
+    intro:
+      "A trauma-informed, strengths-based approach for children ages 8+, teens, young adults, and individuals navigating chronic illness in Lexington, KY.",
+    specialties: [
+      "Child & Teen Therapy",
+      "Young Adult Therapy",
+      "Anxiety & Depression",
+      "ADHD-Related Challenges",
+      "Trauma Support",
+      "Chronic Illness",
+      "LGBTQIA+ Affirming Therapy",
+      "Cognitive Behavioral Therapy",
+      "Trauma-Focused CBT",
+    ],
+    contentBlocks: [
+      {
+        type: "paragraphs",
+        title: "A safe, supportive approach for children and families.",
+        paragraphs:
+          [
+            "Hello! I am Ashley Haney, a clinical social worker who believes everyone deserves a safe, welcoming space where they feel heard, understood, and supported. I meet clients where they are, recognize their individual strengths, and work collaboratively toward personal goals.",
+            "I provide individual and family therapy for anxiety, depression, trauma, ADHD-related challenges, and the emotional demands of living with chronic illness. As an LGBTQIA+ ally, I offer a respectful environment for clients of varied identities and experiences.",
+          ],
+      },
+      {
+        type: "quote",
+        quote:
+          "Everyone deserves a safe, welcoming space where they feel heard, understood, supported, and empowered throughout their treatment journey.",
+        variant: "accent",
+      },
+      {
+        type: "paragraphs",
+        title: "Experience supporting children and families.",
+        paragraphs:
+          [
+            "Ashley has experience supporting individuals as they navigate trauma and life's challenges. Her approach may include Cognitive Behavioral Therapy, insight-oriented therapy, motivational interviewing, strength-based therapy, client-centered approaches, and Trauma-Focused CBT techniques.",
+            "Ashley also brings extensive experience working with children and families through Kentucky DCBS/CHFS, including home visits, case planning, family team meetings, school and court collaboration, and connections to community resources.",
+          ],
+      },
+    ],
+    sidebarCards: [
+      {
+        title: "Education & Credentials",
+        eyebrow: "Background",
+        variant: "soft",
+        items: [
+          {
+            title: "Master of Social Work (MSW)",
+            subtitle: "University of Kentucky",
+            meta: "2022–2024",
+          },
+          {
+            title: "B.A. in Psychology and Sociology",
+            subtitle: "University of Kentucky",
+            meta: "2017–2020",
+          },
+          {
+            title: "Certified Social Worker (CSW)",
+            subtitle: "Kentucky",
+          },
+          {
+            title: "Certificate in Clinical Therapy and Child Welfare",
+          },
+        ],
+      },
+      {
+        title: "Who Ashley Works With",
+        eyebrow: "Ideal Clients",
+        variant: "surface-2",
+        body:
+          [
+            "Children ages 8 and older, teens, young adults, and individuals of all ages seeking supportive, trauma-informed therapy for anxiety, depression, trauma, ADHD-related challenges, chronic illness, emotional regulation, or family relationships.",
+          ],
+      },
+    ],
+    primaryPanel: {
+      title: "Therapy Availability",
+      description:
+        "Ashley provides individual and family therapy for children ages 8+, teens, and young adults in Lexington, KY.",
+      items:
+        [
+          { label: "Child & Teen Therapy", value: "Immediate openings" },
+          { label: "Family Therapy", value: "Immediate openings" },
+        ],
+      ctaLabel: "Schedule an Intake",
+      ctaHref: WIDGET_LINK,
+      variant: "surface",
+    },
+  },
+  {
+    slug: "olivia-williams",
+    pageTitle: "Olivia Williams, PhD, LPCC, LPA | Testing in Kentucky",
+    pageDescription:
+      "Olivia Williams, PhD, LPCC, LPA provides psychological and psychoeducational testing for all ages in Kentucky, with four-week insurance and self-pay waits.",
+    jobTitle: "Licensed Psychological Associate",
+    badge: "Part-Time Licensed Psychological Associate",
+    headingPrimary: "Olivia Williams,",
+    headingAccent: "Ph.D., LPCC, LPA.",
+    intro:
+      "Part-time psychological and psychoeducational assessments for children, teens, and adults across Kentucky.",
+    specialties: [
+      "Psychological Evaluations",
+      "Psychoeducational Testing",
+      "Autism & ADHD Testing",
+      "Dyslexia Testing",
+      "Personality Evaluations",
+      "IQ & Cognitive Testing",
+    ],
+    contentBlocks: [
+      {
+        type: "paragraphs",
+        title: "Assessment with clarity, warmth, and practical next steps.",
+        paragraphs: [
+          "Olivia provides psychological and psychoeducational assessments for young children, adolescents, and adults who need a more complete understanding of learning, attention, autism, and related developmental differences.",
+          "Her goal is to turn testing into something useful: clear findings, thoughtful interpretation, and recommendations that make sense for real life at home, school, and work.",
+          "Olivia values careful listening and a thorough review of developmental history, not just test scores in isolation. Whether a family is seeking school-based support or an adult is looking for diagnostic clarity, she aims to make the process feel respectful, organized, and easy to understand from start to finish.",
+        ],
+      },
+    ],
+    sidebarCards: [
+      {
+        title: "Testing Scope",
+        eyebrow: "Part-Time Clinician",
+        variant: "soft",
+        items: [
+          {
+            title: "Psychological evaluations",
+            subtitle: "All ages",
+          },
+          {
+            title: "Psychoeducational testing",
+            subtitle: "Learning, attention, and school-related needs",
+          },
+          {
+            title: "Licensed Psychological Associate",
+            subtitle: "Kentucky",
+          },
+        ],
+      },
+      {
+        title: "Who Olivia Works With",
+        eyebrow: "Clinical Fit",
+        variant: "surface-2",
+        body: [
+          "Children, teens, and adults seeking psychological or psychoeducational testing for autism, ADHD, dyslexia, cognitive functioning, personality patterns, learning concerns, or broader diagnostic clarification.",
+        ],
+      },
+    ],
+    primaryPanel: {
+      title: "Part-Time Testing Availability",
+      description:
+        "Olivia offers psychological and psychoeducational testing for all ages in Kentucky, with part-time appointments and the same four-week wait for insurance and self-pay referrals.",
+      items: [
+        { label: "Insurance Testing", value: "4 weeks" },
+        { label: "Self-Pay Testing", value: "4 weeks" },
+        { label: "Ages", value: "All ages" },
+      ],
+      ctaLabel: "Request an Evaluation",
+      ctaHref: WIDGET_LINK,
       variant: "surface",
     },
   },

@@ -88,7 +88,7 @@ If therapy is part of the next step, Twilight Psychology also offers individual 
 
 If you are looking for **ADHD testing in Lexington, KY**, reviewing our [ADHD testing service page](/services/adhd-testing) is a good starting point. You can also visit our [new client guide](/resources/new-client) to understand the intake process.
 
-If you live outside Lexington, all ADHD evaluation services are also available via **telehealth across Kentucky**. Dr. Cornett's PSYPACT authority extends telehealth availability to clients in 40+ states, and Dr. Burns serves clients in Tennessee. See our [telehealth services page](/services/telehealth) for details.
+If you live outside Lexington, all ADHD evaluation services are also available via **telehealth across Kentucky**. Dr. Cornett's PSYPACT authority extends telehealth availability to clients in 40+ states. See our [telehealth services page](/services/telehealth) for details.
 
 If you have questions about age, insurance, or which clinician is the right fit, our intake team can help before you schedule.
 
