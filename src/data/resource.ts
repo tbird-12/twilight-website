@@ -46,3 +46,7 @@ export const SELF_PAY_PAYMENT_PLAN_INTERVAL_WEEKS = 2;
 // — Medicaid does NOT cover documentation outside the psychological evaluation itself, so this
 //   fee applies to all payers for non-evaluation documentation.
 export const DOCUMENTATION_MAX_TURNAROUND_DAYS = 15;
+
+// Specialty-specific waitlists — track independently from SELF_PAY_WAITLIST_WEEKS
+// because specialty evaluations have different demand and staffing pipelines.
+export const PDA_WAITLIST_MONTHS = 2;

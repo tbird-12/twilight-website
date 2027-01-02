@@ -18,6 +18,7 @@ import {
   SELF_PAY_PAYMENT_PLAN_MAX_PAYMENTS,
   SELF_PAY_PAYMENT_PLAN_INTERVAL_WEEKS,
   DOCUMENTATION_MAX_TURNAROUND_DAYS,
+  PDA_WAITLIST_MONTHS,
 } from "../../src/data/resource";
 
 describe("resource constants", () => {
@@ -54,6 +55,10 @@ describe("resource constants", () => {
   it("self-pay benchmarks are positive integers", () => {
     expect(SELF_PAY_REPORT_TURNAROUND_DAYS).toBe(7);
     expect(SELF_PAY_WAITLIST_WEEKS).toBe(3);
+  });
+
+  it("specialty waitlist constants are positive integers", () => {
+    expect(PDA_WAITLIST_MONTHS).toBeGreaterThan(0);
   });
 
   it("self-pay payment track constants are positive integers", () => {

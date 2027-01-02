@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
-import { PHONE_NUMBER, PHONE_NUMBER_FORMATTED, EMAIL_ADDRESS } from '../../data/resource';
+import { PHONE_NUMBER, PHONE_NUMBER_FORMATTED, EMAIL_ADDRESS, PDA_WAITLIST_MONTHS } from '../../data/resource';
 import emeliPhoto from '../../assets/images/staff/emeli-evans.png';
 ---
 
@@ -9,10 +9,10 @@ import emeliPhoto from '../../assets/images/staff/emeli-evans.png';
   title="PDA Profile Evaluations in Kentucky"
   description="PDA profile evaluations in Kentucky — in-house specialty for demand-avoidant, high-masking autism presentations most practices cannot assess. Self-pay only."
 >
-  <section class="max-w-4xl mx-auto px-4 py-24 space-y-24">
+  <section aria-labelledby="pda-page-heading" class="max-w-4xl mx-auto px-4 py-24 space-y-24">
         <div class="space-y-8 text-center md:text-left">
           <span class="text-cta font-black tracking-[0.3em] uppercase text-xs block">Self-Pay Specialty</span>
-          <h1 class="font-serif text-5xl md:text-7xl font-black text-site-text tracking-tight">
+          <h1 id="pda-page-heading" class="font-serif text-5xl md:text-7xl font-black text-site-text tracking-tight">
             PDA <span class="text-cta">Profile</span> Evaluations
           </h1>
           <p class="text-site-sub text-lg leading-relaxed max-w-3xl mx-auto md:mx-0">
@@ -70,7 +70,7 @@ import emeliPhoto from '../../assets/images/staff/emeli-evans.png';
             <p class="text-site-sub leading-relaxed">
               Emeli provides neuro-affirming care specifically for the AuDHD and PDA community, bringing both clinical expertise and lived experience to a specialty autism evaluation area that many families struggle to find in general practice.
             </p>
-            <a href="/about/clinicians/emeli-evans" class="inline-block text-xs font-black uppercase text-cta hover:text-site-text transition-colors">
+            <a href="/about/clinicians/emeli-evans/" class="inline-block text-xs font-black uppercase text-cta hover:text-site-text transition-colors" data-astro-prefetch="viewport">
               Read Full Bio →
             </a>
           </div>
@@ -79,11 +79,11 @@ import emeliPhoto from '../../assets/images/staff/emeli-evans.png';
         <div class="text-center space-y-16 pb-12">
           <div class="space-y-2">
             <h3 class="font-serif text-4xl font-black text-site-text tracking-tighter">Ready to pursue specialty-level clarity?</h3>
-            <p class="text-site-sub font-medium">Current waitlist for this specialty evaluation: <span class="text-site-text">Approx. 2 Months</span></p>
+            <p class="text-site-sub font-medium">Current waitlist for this specialty evaluation: <span class="text-site-text">Approx. {PDA_WAITLIST_MONTHS} Months</span></p>
           </div>
 
           <div class="flex flex-col sm:flex-row justify-center gap-4">
-            <a href={`mailto:${EMAIL_ADDRESS}`} class="px-10 py-5 bg-cta text-cta-fg font-black rounded-full hover:bg-cta/80 transition-all uppercase tracking-widest text-xs">
+            <a href={`mailto:${EMAIL_ADDRESS}`} aria-label="Email Twilight Psychology about a PDA profile evaluation" class="px-10 py-5 bg-cta text-cta-fg font-black rounded-full hover:bg-cta/80 transition-all uppercase tracking-widest text-xs">
               Email Our Office
             </a>
             <a href={`tel:${PHONE_NUMBER}`} aria-label="Call Twilight Psychology to discuss a PDA profile evaluation" class="px-10 py-5 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all uppercase tracking-widest text-xs">
@@ -92,10 +92,10 @@ import emeliPhoto from '../../assets/images/staff/emeli-evans.png';
           </div>
 
           <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4">
-            <a href="/services/psychological-evaluations" class="px-8 py-4 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all text-sm">
+            <a href="/services/psychological-evaluations/" class="px-8 py-4 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all text-sm" data-astro-prefetch="viewport">
               Psychological Evaluations
             </a>
-            <a href="/services/autism-testing" class="px-8 py-4 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all text-sm">
+            <a href="/services/autism-testing/" class="px-8 py-4 theme-surface-soft border theme-border text-site-text font-black rounded-full theme-hover-surface transition-all text-sm" data-astro-prefetch="viewport">
               Autism Testing
             </a>
           </div>
@@ -103,7 +103,7 @@ import emeliPhoto from '../../assets/images/staff/emeli-evans.png';
       </section>
 
       <nav class="max-w-4xl mx-auto px-6 mt-12 mb-4">
-        <a href="/specialties" class="inline-flex items-center gap-2 text-sm font-bold text-cta hover:text-cta/80 transition-colors">
+        <a href="/specialties/" class="inline-flex items-center gap-2 text-sm font-bold text-cta hover:text-cta/80 transition-colors">
           <svg class="w-4 h-4 rotate-180" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
           View All Specialties
         </a>

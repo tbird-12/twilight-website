@@ -293,3 +293,80 @@ Use this mapping for all page copy, blog content, and internal linking decisions
 
 Do not describe Emeli as a primary child therapist — her clinical capacity is primarily psychological testing. Do not describe Danielle or Tiffany as child therapists for ages under 13 without verifying fit with the intake team.
 
+---
+
+## Statewide Geographic SEO Strategy (updated January 2027)
+
+### Philosophy: Organic Depth Over Hyper-Local Signals
+The site's SEO strategy intentionally separates by service type:
+
+- **Evaluation and testing pages** compete on Kentucky-wide organic authority — clinical depth, specificity, differentiators, and statewide geographic framing. Do not lead with hyper-local "near me" signals on testing pages; compete on substance.
+- **Therapy and medication management pages** require local signals (Lexington, KY + statewide availability) because they compete against direct local providers.
+- Lexington, KY is always present as the practice's in-person home base across all pages. Frame telehealth-eligible services around Kentucky-wide accessibility without obscuring the physical location.
+- Telehealth scope: Kentucky statewide for all providers; 40+ states via PSYPACT for Dr. Cornett; Kentucky + Ohio for Jatana Boggs. Never claim a state for a provider not licensed there.
+
+### Service Hierarchy in Copy and Schema
+- **Primary identity:** Comprehensive psychological and psychoeducational testing practice.
+- **Secondary identity:** Therapy and psychiatric medication management — positioned as supporting or follow-up services, not prerequisites for testing.
+- Never frame therapy or medication management as a prerequisite for testing. Cross-link them as next steps after evaluation, not as gates before it.
+- When describing the practice's overall services, lead with evaluation and testing breadth; follow with therapy and medication management as complementary pathways.
+
+### Core Differentiators — Signal on Every Relevant Page
+1. **Short testing waitlists:** Always reference `SELF_PAY_WAITLIST_WEEKS` and `SELF_PAY_REPORT_TURNAROUND_DAYS` from `src/data/resource.ts`. Never hardcode these values in prose. Self-pay turnaround is a rare competitive advantage in Kentucky.
+2. **PDA and high-masking expertise:** Explicitly name PDA (Pathological Demand Avoidance / Pervasive Drive for Autonomy) and high-masking autism on all autism and evaluation pages. This is a genuine clinical specialty area in Kentucky — most practices cannot assess this profile in-house.
+3. **Medicaid and Medicare acceptance for testing:** Every testing service page meta description must include "Insurance and Kentucky Medicaid accepted" (or equivalent). Do not rely on the `/resources/insurances-accepted/` page to carry this signal independently.
+4. **Specialty breadth:** Distinguish insurance-funded and self-pay evaluations by scope, authorization, and documentation purpose — not by clinical quality. Both tracks receive the same clinical rigor.
+5. **PDA waitlist:** Use `PDA_WAITLIST_MONTHS` from `src/data/resource.ts` for any copy referencing the PDA evaluation waitlist. Do not hardcode this value in page copy.
+
+---
+
+## Copy Consistency Requirements
+
+These rules prevent content inconsistencies that confuse readers, undermine trust, or create compliance risk.
+
+- **Never hardcode operational data** (waitlist weeks, turnaround days, fees, session counts). Always reference the `src/data/resource.ts` constants.
+- **Clinician availability claims** must align with `src/data/staff.ts` wait times. When a sidebar or page says "immediate openings," the clinician's `wait_times` in `staff.ts` must support that claim.
+- **"From Our Blog" sections** must only contain blog post links (`/blog/...`). If a sidebar section mixes specialty pages (`/specialties/...`) and blog posts, rename the heading to "Related Resources."
+- **Insurance claims** must be consistent with `src/data/insurances.ts`. Never claim coverage for a plan the practice does not accept.
+- **Specialty page payment path:** All pages under `/specialties/` are self-pay only unless explicitly verified otherwise. Never imply insurance covers specialty evaluations without confirmation.
+- **Em dash:** Always use — (the em dash character) for punctuation. Never use `--` (double hyphen) anywhere in prose or HTML content.
+- **Therapy and testing are distinct pathways.** Do not present therapy, evaluation, and medication management as interchangeable. Cross-link when services overlap and clearly state the boundary.
+
+---
+
+## Internal Link Trailing Slash Rule
+
+All internal `href` values in `.astro` files and data arrays must include a trailing slash:
+
+```
+✅ /services/adhd-testing/
+✅ /blog/clinical/my-post/
+✅ /specialties/pda-profile/
+✗  /services/adhd-testing
+✗  /blog/clinical/my-post
+```
+
+This applies to every `<a href>` in `.astro`, `.tsx`, and data-array files. Fragment URLs (e.g. `/specialties/documentation-evaluations/#adoption`) do not need a trailing slash before the `#`. The build does not enforce this automatically — review manually before commit.
+
+---
+
+## Mobile-First Layout Rules
+
+- All grids start at `grid-cols-1` on mobile and expand: `sm:grid-cols-2 lg:grid-cols-3`.
+- Sidebar layouts use `lg:grid-cols-3` with `lg:col-span-2` for main content — sidebar renders **below** main content on mobile.
+- Hero text uses fluid sizing or responsive steps (`text-4xl sm:text-5xl md:text-6xl lg:text-7xl`). Never start at a large fixed desktop size.
+- CTA buttons in hero sections: `block w-full` on mobile.
+- Minimum touch target: 44×44 px. All card, nav, and CTA links must have sufficient padding (at minimum `p-5` on cards).
+- Do not use `overflow-hidden` on a container that clips focusable content — keyboard users and mobile virtual keyboards may be cut off.
+
+---
+
+## Dark/Light Mode Token Rules
+
+- Use `bg-surface-soft`, `bg-surface`, `bg-surface-2` for backgrounds — or the equivalent `theme-surface-soft`, `theme-surface`, `theme-surface-2` utilities. Both naming conventions are valid and respond correctly to the dark/light mode toggle.
+- Use `border-border`, `border-border-strong` or `theme-border`, `theme-border-strong` for borders.
+- **Never** use raw hex values (`bg-[#f0f0f0]`) or generic Tailwind palette classes (`bg-slate-100`, `bg-gray-50`) — they will not respond to dark/light mode.
+- **CTA surfaces:** `bg-cta` auto-inverts (dark mode: white; light mode: brand purple). Text inside CTA card backgrounds must use `text-cta-fg`, not hardcoded `text-black` or `text-white`.
+- **Insurance and partner logo cards:** Always keep on a light neutral surface (`bg-white` or `bg-slate-50`) in both modes — logos require high-contrast light backgrounds to remain legible.
+- **Critical clinical or pricing information:** Never use `text-site-sub` (muted text) on a dark surface for critical clinical copy. Muted text on dark surfaces may fail WCAG contrast at smaller font sizes.
+

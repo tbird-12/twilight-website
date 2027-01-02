@@ -11,25 +11,25 @@ const evaluationTypes = [
     title: "Diagnostic Clarity",
     detail:
       "Distinguishing between complex presentations of Anxiety, Depression, Bipolar Disorder, and PTSD.",
-    link: "/services/personality-profiles",
+    link: "/services/personality-profiles/",
   },
   {
     title: "Learning & Cognitive",
     detail:
       "Identifying dyslexia, giftedness, and psychoeducational needs when school and accommodation decisions depend on depth.",
-    link: "/specialties/psychoeducational-evaluations",
+    link: "/specialties/psychoeducational-evaluations/",
   },
   {
     title: "Personality Profiles",
     detail:
       "Exploring long-term patterns of relating to the self and others for therapeutic breakthroughs.",
-    link: "/services/personality-profiles",
+    link: "/services/personality-profiles/",
   },
   {
     title: "Treatment Planning",
     detail:
       "Providing the clinical documentation needed for specialized therapy or workplace accommodations.",
-    link: "/services/therapy",
+    link: "/services/therapy/",
   },
 ];
 
@@ -66,17 +66,17 @@ const evalSchema = {
 
 const specialtyEvaluationLinks = [
   {
-    href: "/specialties/psychoeducational-evaluations",
+    href: "/specialties/psychoeducational-evaluations/",
     label: "Psychoeducational evaluations",
     description: "School, accommodation, and gifted/2e testing for documentation-heavy referrals.",
   },
   {
-    href: "/specialties/dyslexia-testing",
+    href: "/specialties/dyslexia-testing/",
     label: "Learning disability testing",
     description: "Clarify dyslexia, dysgraphia, dyscalculia, and overlapping school concerns.",
   },
   {
-    href: "/specialties/iee",
+    href: "/specialties/iee/",
     label: "IEE in Kentucky",
     description: "Independent Educational Evaluations for families seeking a second school opinion.",
   },
@@ -135,6 +135,7 @@ const specialtyEvaluationLinks = [
             evaluationTypes.map((item) => (
               <a
                 href={item.link}
+                aria-label={item.title}
                 class="group p-8 bg-surface-soft hover:bg-surface-2/50 border border-border hover:border-cta/30 rounded-3xl transition-all duration-300 block"
               >
                 <div class="w-10 h-10 rounded-xl bg-cta sm:bg-surface-2 flex items-center justify-center mb-6 border border-border sm:group-hover:bg-cta transition-all">
@@ -241,19 +242,19 @@ const specialtyEvaluationLinks = [
         <h3 class="font-serif text-xl font-black text-site-text mb-6">Related Services</h3>
         <nav class="space-y-4">
           <a
-            href="/services/autism-testing"
+            href="/services/autism-testing/"
             class="flex items-center justify-between p-4 bg-surface-soft rounded-2xl hover:bg-surface-2/30 transition-colors text-site-text text-sm font-bold"
           >
             Autism Evaluations <span class="text-cta">→</span>
           </a>
           <a
-            href="/services/adhd-testing"
+            href="/services/adhd-testing/"
             class="flex items-center justify-between p-4 bg-surface-soft rounded-2xl hover:bg-surface-2/30 transition-colors text-site-text text-sm font-bold"
           >
             ADHD Evaluations <span class="text-cta">→</span>
           </a>
           <a
-            href="/services/personality-profiles"
+            href="/services/personality-profiles/"
             class="flex items-center justify-between p-4 bg-surface-soft rounded-2xl hover:bg-surface-2/30 transition-colors text-site-text text-sm font-bold"
           >
             Personality Evaluations <span class="text-cta">→</span>
@@ -280,15 +281,15 @@ const specialtyEvaluationLinks = [
         <h3 class="font-serif text-lg font-black text-site-text mb-4">From Our Blog</h3>
         <ul class="space-y-3 text-sm">
           <li>
-            <a href="/blog/clinical/neuropsychological-vs-psychoeducational-evaluation" class="text-cta hover:underline font-semibold">Neuropsychological vs. Psychoeducational Evaluation — What's the Difference?</a>
+            <a href="/blog/clinical/neuropsychological-vs-psychoeducational-evaluation/" class="text-cta hover:underline font-semibold">Neuropsychological vs. Psychoeducational Evaluation — What's the Difference?</a>
             <p class="text-site-sub text-xs mt-0.5">How to choose the right evaluation type for your referral question and documentation needs.</p>
           </li>
           <li>
-            <a href="/blog/clinical/adhd-testing-lexington-ky" class="text-cta hover:underline font-semibold">ADHD Testing in Lexington, KY</a>
+            <a href="/blog/clinical/adhd-testing-lexington-ky/" class="text-cta hover:underline font-semibold">ADHD Testing in Lexington, KY</a>
             <p class="text-site-sub text-xs mt-0.5">What a comprehensive ADHD evaluation covers, from intake through the feedback session.</p>
           </li>
           <li>
-            <a href="/blog/clinical/autism-evaluation-lexington-ky" class="text-cta hover:underline font-semibold">Autism Evaluation in Lexington, KY — Children and Adults</a>
+            <a href="/blog/clinical/autism-evaluation-lexington-ky/" class="text-cta hover:underline font-semibold">Autism Evaluation in Lexington, KY — Children and Adults</a>
             <p class="text-site-sub text-xs mt-0.5">What autism evaluation involves at Twilight, including high-masking adults and AuDHD presentations.</p>
           </li>
         </ul>
@@ -311,12 +312,12 @@ const specialtyEvaluationLinks = [
       </div>
       <div class="flex flex-wrap gap-4">
         <a
-          href="/services/therapy"
+          href="/services/therapy/"
           class="px-6 py-3 bg-surface-soft border border-border text-site-text font-black rounded-xl hover:bg-surface-2/50 transition-all"
           >Find a Therapist</a
         >
         <a
-          href="/services/medication-management"
+          href="/services/medication-management/"
           class="px-6 py-3 bg-surface-soft border border-border text-site-text font-black rounded-xl hover:bg-surface-2/50 transition-all"
           >Medication Support</a
         >
